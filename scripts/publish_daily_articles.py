@@ -170,13 +170,15 @@ def publish():
     today = datetime.now(JST).date().isoformat()
     queue = ROOT / "editorial/pending-article-editions.json"
     pending = json.loads(queue.read_text(encoding="utf-8")) if queue.exists() else {}
-    if args.retry_only and not pending:
-        print("No language editions awaiting a retry.")
-        return
     records = list(article_files())
     already_started = any(item["date"] == today for item in pending.values()) or any(
         str(meta.get("automation_publish_date")) == today for _, meta, _ in records
     )
+    if not args.retry_only and already_started and pending:
+        args.retry_only = True
+    if args.retry_only and not pending:
+        print("No language editions awaiting a retry.")
+        return
     if not args.retry_only and already_started:
         print(f"{today}: a topic is already scheduled or published.")
         return
