@@ -1,7 +1,7 @@
 ---
 title: "英國配偶簽證的總費用：申請費、IHS，以及算在外面的金額"
 date: "2026-11-14"
-status: draft
+status: published
 category: guide
 lang: "zh-tw"
 description: "從日本以配偶身分申請家庭簽證時，2026 年 11 月 14 日查核的政府金額是申請費 £2,064，以及 2 年 9 個月的 IHS £3,105，合計 £5,169。翻譯和英語考試在這個合計之外。"

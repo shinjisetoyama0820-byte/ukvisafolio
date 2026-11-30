@@ -1,7 +1,7 @@
 ---
 title: "Spouse visa refusal: missing papers, income evidence, and figures that do not match"
 date: "2026-11-14"
-status: draft
+status: published
 category: guide
 lang: en
 description: "The GOV.UK pages checked do not rank spouse visa refusal reasons for Japanese applicants. The partner page names a marriage recognised in the UK, English, and income as what you prove. Checked 14 November 2026."

@@ -1,7 +1,7 @@
 ---
 title: "UK spouse visa total cost: the fee, the IHS, and the amounts that sit outside"
 date: "2026-11-14"
-status: draft
+status: published
 category: guide
 lang: "en"
 description: "For a spouse applying for a family visa from Japan, the government amounts checked on 14 November 2026 are an application fee of £2,064 and, for 2 years and 9 months, an IHS of £3,105, together £5,169. Translation and the English test sit outside that sum."

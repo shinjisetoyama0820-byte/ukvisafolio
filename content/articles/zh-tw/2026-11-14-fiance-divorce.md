@@ -1,7 +1,7 @@
 ---
 title: "未婚夫簽證的離婚證明：顯示先前的婚姻已經結束"
 date: "2026-11-14"
-status: draft
+status: published
 category: guide
 lang: "zh-tw"
 description: "以未婚夫、未婚妻申請時，GOV.UK 要求證明先前的婚姻或民事伴侶關係已經結束。2026 年 11 月 14 日查核的頁面沒有指定那是哪一種日本文件。不是英文或威爾斯文時，要求認證翻譯。"

@@ -1,7 +1,7 @@
 ---
 title: "영국 배우자 비자 심사 기간: 몇 주인지와 출국일을 두는 곳"
 date: "2026-11-14"
-status: draft
+status: published
 category: guide
 lang: ko
 description: "영국 밖 Family visa는 보통 12주 이내. 영국 안에서 소득과 영어를 충족하는 신청은 보통 8주 이내. 충족하지 않는 영국 안 신청은 약 12개월. 확인일은 2026년 11월 14일."

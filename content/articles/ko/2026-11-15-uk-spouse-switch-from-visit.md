@@ -1,7 +1,7 @@
 ---
 title: "방문자 배우자 비자 전환: 영국에 있는 동안 바꿀 수 있는지"
 date: "2026-11-15"
-status: draft
+status: published
 category: guide
 lang: ko
 description: "방문자로서의 체류 허가, 또는 6개월 이하 비자를 가진 사람은 보통 영국을 나간 뒤 가족 비자를 낸다고 GOV.UK가 적습니다. 페이지가 예외로 드는 것은 약혼자로서의 6개월 가족 비자 등입니다. 확인일 2026-11-15."

@@ -1,7 +1,7 @@
 ---
 title: "英國配偶簽證可以工作嗎？核准之後的受僱、額外工作和自營"
 date: "2026-11-14"
-status: draft
+status: published
 category: guide
 lang: zh-tw
 description: "以配偶或伴侶身分獲准 Family visa 的人可以工作和學習。未婚夫或未婚妻的六個月許可不能工作，也不能學習。通常不能領取公共資金。確認日為 2026 年 11 月 14 日。"

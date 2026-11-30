@@ -1,7 +1,7 @@
 ---
 title: "Long distance spouse visa: showing the relationship after you marry"
 date: "2026-11-14"
-status: draft
+status: published
 category: guide
 lang: en
 description: "A long distance spouse visa for a couple who are already married. GOV.UK and the Stratovisa document list ask for evidence the relationship continues, as well as the marriage certificate. Checked 14 November 2026."

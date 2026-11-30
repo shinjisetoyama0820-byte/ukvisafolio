@@ -1,7 +1,7 @@
 ---
 title: "영국 배우자 비자 서류: 호적등본, 주민표, 혼인 증명은 어떻게 준비하나"
 date: "2026-11-13"
-status: draft
+status: published
 category: guide
 lang: ko
 description: "일본에서 Family visa(배우자·파트너)를 준비할 때 GOV.UK가 이름을 적은 서류와, 호적등본·주민표가 항목명에 없는 이유. 확인일은 2026년 11월 12일입니다."

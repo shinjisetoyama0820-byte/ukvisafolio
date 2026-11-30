@@ -1,7 +1,7 @@
 ---
 title: "영국 배우자 비자 소득 요건: 영국인 파트너의 급여가 부족할 때"
 date: "2026-11-13"
-status: draft
+status: published
 category: guide
 lang: ko
 description: "Family visa 파트너 신청에서 보통 요청되는 합산 연소득 £29,000, 저축 계산식, 급여에 따른 예외, 2024년 4월 11일보다 전의 연장. 확인일은 2026년 11월 12일입니다."

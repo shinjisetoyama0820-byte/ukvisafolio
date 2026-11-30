@@ -1,7 +1,7 @@
 ---
 title: "配偶簽證申請常犯的錯誤：把線上表格和護照對齊"
 date: "2026-11-14"
-status: draft
+status: published
 category: guide
 lang: "zh-tw"
 description: "GOV.UK 列出的提交資訊包括所有姓名、護照、過去的申請、刑事定罪，從英國境外申請時還有父母的出生日期與國籍，以及電子郵件和認證翻譯。欄位名稱不在該頁。查核日為 2026 年 11 月 14 日。"

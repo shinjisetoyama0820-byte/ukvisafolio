@@ -1,7 +1,7 @@
 ---
 title: "Fiancé visa refusal: what the partner page asks you to prove"
 date: "2026-11-14"
-status: draft
+status: published
 category: guide
 lang: "en"
 description: "A ranking of fiancé visa refusal reasons for Japanese applicants is not published on the GOV.UK pages checked on 14 November 2026. Those pages ask a fiancé to prove a marriage within 6 months of arrival, English, and income."

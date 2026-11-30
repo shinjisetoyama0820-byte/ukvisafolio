@@ -1,7 +1,7 @@
 ---
 title: "Relationship evidence photos for a UK spouse visa: messages and travel records"
 date: "2026-11-14"
-status: draft
+status: published
 category: guide
 lang: en
 description: "Relationship evidence photos, message screenshots and travel records sit beside the marriage certificate. The checked GOV.UK page gives no photo count. Official papers less than 4 years old come first. Checked 14 November 2026."

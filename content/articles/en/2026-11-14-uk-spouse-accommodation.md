@@ -1,7 +1,7 @@
 ---
 title: "UK spouse visa accommodation requirements: a rental, a mortgage, or a relative's house"
 date: "2026-11-14"
-status: draft
+status: published
 category: guide
 lang: en
 description: "The document list asks for proof of adequate accommodation in the UK. A tenancy, a mortgage statement, an owner's letter, or a land registry title can show the address, the rooms, and who lives there. It does not pass or fail a parental home as a category. Checked on 14 November 2026."

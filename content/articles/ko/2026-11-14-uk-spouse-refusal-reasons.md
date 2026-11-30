@@ -1,7 +1,7 @@
 ---
 title: "영국 배우자 비자 거절 사유: 서류, 소득 증명, 설명이 어긋날 때"
 date: "2026-11-14"
-status: draft
+status: published
 category: guide
 lang: ko
 description: "일본인 신청의 거절 순위는 확인한 GOV.UK에 없습니다. 파트너 페이지가 증명으로 드는 것은 영국에서 인정되는 혼인, 영어, 소득입니다. 확인일 2026-11-14."

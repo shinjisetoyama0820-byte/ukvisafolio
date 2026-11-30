@@ -1,7 +1,7 @@
 ---
 title: "配偶簽證的英語 A1 與 A2：GOV.UK 在各階段寫的等級"
 date: "2026-11-15"
-status: draft
+status: published
 category: guide
 lang: zh-tw
 description: "GOV.UK 將第一次 SELT 寫成至少 CEFR A1。若第一次結果是 A1，兩年半後的延期在口說與聽力寫成至少 A2。日本不在免證明英語的國籍名單上。確認日 2026-11-15。"

@@ -1,7 +1,7 @@
 ---
 title: "영국 약혼 비자 비용: 한국에서 내는 수수료와 결혼 후 전환"
 date: "2026-11-14"
-status: draft
+status: published
 category: guide
 lang: "ko"
 description: "영국 밖에서 약혼자로 내는 신청은 1인 £2,064이고, 6개월 안이므로 IHS는 £0입니다. 결혼 후 영국 안의 전환은 £1,407에, 성인 2년 6개월의 IHS £2,587.50이 붙습니다. 확인일 2026-11-14."

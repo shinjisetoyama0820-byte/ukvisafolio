@@ -1,7 +1,7 @@
 ---
 title: "英國配偶簽證的住宿要求：租屋、房貸，或親戚的房子"
 date: "2026-11-14"
-status: draft
+status: published
 category: guide
 lang: zh-tw
 description: "文件清單要求證明英國有適當的住所。租約、房貸明細、所有人的信，或土地登記權狀可以顯示地址、房間數和居住者。清單不以父母家這一類別來判定通過或不通過。確認日為 2026 年 11 月 14 日。"

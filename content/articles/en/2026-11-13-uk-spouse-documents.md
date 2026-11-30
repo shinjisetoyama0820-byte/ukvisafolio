@@ -1,7 +1,7 @@
 ---
 title: "UK spouse visa documents: a family register, a residence record, and marriage evidence"
 date: "2026-11-13"
-status: draft
+status: published
 category: guide
 lang: en
 description: "Which papers GOV.UK names for a partner Family visa, and where a Japanese family register and residence record sit when they are not headings on the page. Checked on 12 November 2026."

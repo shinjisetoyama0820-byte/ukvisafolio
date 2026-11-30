@@ -1,7 +1,7 @@
 ---
 title: "영국 배우자 비자 신청 실수: 온라인 양식을 여권과 맞추기"
 date: "2026-11-14"
-status: draft
+status: published
 category: guide
 lang: "ko"
 description: "GOV.UK가 제출할 정보로 드는 것은 모든 성명, 여권, 과거 신청, 유죄 판결, 영국 밖 신청이라면 부모의 생년월일과 국적, 이메일, 인증 번역입니다. 칸의 이름은 이 페이지에 없습니다. 확인일은 2026년 11월 14일입니다."

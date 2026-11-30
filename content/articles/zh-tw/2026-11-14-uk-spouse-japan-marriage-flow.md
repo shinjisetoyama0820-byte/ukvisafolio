@@ -1,7 +1,7 @@
 ---
 title: "在日本結婚與英國配偶簽證：從婚姻屆到提出申請"
 date: "2026-11-14"
-status: "draft"
+status: published
 category: "guide"
 lang: "zh-tw"
 description: "在日本提出婚姻屆之後，GOV.UK 要求的是這段婚姻在英國被承認的證明。戶籍謄本可以用。頁面沒有把它寫成每一件申請都要交的文件名稱。英國境外的申請在出發前提出。查核日為 2026 年 11 月 14 日。"

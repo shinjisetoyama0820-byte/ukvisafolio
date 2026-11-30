@@ -1,7 +1,7 @@
 ---
 title: "영국 배우자 비자 관계 증거 사진: 메시지와 출입국 기록"
 date: "2026-11-14"
-status: draft
+status: published
 category: guide
 lang: ko
 description: "관계 증거 사진, 메시지 화면, 출입국 기록은 혼인 증명서와 다른 묶음입니다. 확인한 GOV.UK 페이지에는 사진 장수가 없습니다. 4년보다 새로운 공적 서류가 먼저입니다. 확인일 2026-11-14."

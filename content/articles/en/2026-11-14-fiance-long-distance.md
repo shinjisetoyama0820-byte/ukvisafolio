@@ -1,7 +1,7 @@
 ---
 title: "Fiancé visa long distance: living apart in Japan and the UK"
 date: "2026-11-14"
-status: draft
+status: published
 category: guide
 lang: "en"
 description: "A fiancé visa long distance couple proves a marriage or civil partnership within 6 months of arrival, plus English and income. The partner page does not ask a fiancé to prove 2 years of living together. Checked 14 November 2026."

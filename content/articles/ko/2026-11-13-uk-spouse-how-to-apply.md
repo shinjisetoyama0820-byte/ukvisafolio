@@ -1,7 +1,7 @@
 ---
 title: "영국 배우자 비자 신청 방법: 일본에서 준비하는 서류, 비용, 절차"
 date: "2026-11-13"
-status: draft
+status: published
 category: guide
 lang: ko
 description: "일본에 사는 사람이 영국에서 인정되는 배우자와 살기 위해, Family visa 파트너 신청을 영국 밖에서 내는 절차. 2026년 11월 12일 GOV.UK에서 확인한 신청처, 기간, 비용, 영어와 소득의 위치."

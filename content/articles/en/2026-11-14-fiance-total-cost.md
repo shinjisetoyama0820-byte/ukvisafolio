@@ -1,7 +1,7 @@
 ---
 title: "Fiancé visa cost from outside the UK, and the fee after you marry"
 date: "2026-11-14"
-status: draft
+status: published
 category: guide
 lang: "en"
 description: "On 14 November 2026, a fiancé visa cost from outside the UK is £2,064 per person, and the IHS is £0 because the stay is within 6 months. Switching inside the UK after the marriage is a separate £1,407 plus adult IHS of £2,587.50 for 2 years and 6 months."

@@ -1,7 +1,7 @@
 ---
 title: "英國配偶簽證的關係證據照片：訊息與旅行紀錄"
 date: "2026-11-14"
-status: draft
+status: published
 category: guide
 lang: zh-tw
 description: "關係證據照片、訊息截圖和旅行紀錄，與結婚證書分開放。查過的 GOV.UK 頁面沒有照片張數。未滿 4 年的官方文件先放。查核日 2026-11-14。"

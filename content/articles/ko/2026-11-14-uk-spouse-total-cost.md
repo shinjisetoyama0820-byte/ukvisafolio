@@ -1,7 +1,7 @@
 ---
 title: "영국 배우자 비자 총비용, 신청비와 IHS와 그 밖의 돈"
 date: "2026-11-14"
-status: draft
+status: published
 category: guide
 lang: "ko"
 description: "한국에서 배우자로 Family visa를 내는 경우, 2026년 11월 14일 기준 정부 비용은 신청료 £2,064와 2년 9개월 IHS £3,105로 합계 £5,169입니다. 번역과 시험은 별도입니다."

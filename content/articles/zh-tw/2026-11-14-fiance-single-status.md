@@ -1,7 +1,7 @@
 ---
 title: "未婚夫簽證的單身證明：伴侶頁面沒有使用的文件名稱"
 date: "2026-11-14"
-status: draft
+status: published
 category: guide
 lang: "zh-tw"
 description: "日本的單身證明或婚姻要件具備證明這些名稱，不在未婚夫簽證的伴侶頁面上。GOV.UK 寫的是證明任何先前的婚姻或民事伴侶關係已經結束，以及抵達後 6 個月內結婚。查核日 2026 年 11 月 14 日。"

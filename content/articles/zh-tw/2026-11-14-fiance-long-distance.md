@@ -1,7 +1,7 @@
 ---
 title: "未婚夫簽證遠距：人在日本、另一人在英國"
 date: "2026-11-14"
-status: draft
+status: published
 category: guide
 lang: "zh-tw"
 description: "未婚夫簽證的遠距伴侶要證明的是抵達後 6 個月內結婚或成立民事伴侶，以及英語和收入。伴侶頁面沒有要求未婚夫、未婚妻證明同居 2 年。查核日 2026 年 11 月 14 日。"

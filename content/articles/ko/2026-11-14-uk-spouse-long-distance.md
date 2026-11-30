@@ -1,7 +1,7 @@
 ---
 title: "영국 배우자 비자 장거리: 결혼한 뒤의 관계를 보여주는 방법"
 date: "2026-11-14"
-status: draft
+status: published
 category: guide
 lang: ko
 description: "이미 결혼한 부부가 떨어져 있던 시기의 관계를 어떻게 보여 주는지. GOV.UK와 Stratovisa 서류 목록은 혼인 증명서와 별도로, 관계가 이어지고 있다는 증거를 구합니다. 확인일 2026-11-14."

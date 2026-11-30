@@ -1,7 +1,7 @@
 ---
 title: "영국 배우자 비자 소득: 일본 급여, 해외 근무, 저축은 어느 칸에 넣나"
 date: "2026-11-14"
-status: "draft"
+status: published
 category: "guide"
 lang: "ko"
 description: "영국 밖 첫 신청에서 고용 소득으로 Appendix FM이 먼저 적는 것은 파트너의 소득입니다. 신청자 본인의 소득은, 영국에서 합법적으로 일하는 경우가 따로입니다. 저축은 6개월입니다. 확인일 2026년 11월 14일."

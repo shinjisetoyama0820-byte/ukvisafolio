@@ -1,7 +1,7 @@
 ---
 title: "配偶簽證審理時間：GOV.UK 上的週數，以及何時安排行程"
 date: "2026-11-14"
-status: draft
+status: published
 category: guide
 lang: zh-tw
 description: "從英國境外申請的配偶簽證審理時間通常在 12 週以內。在英國境內，符合收入與英文時通常 8 週以內，不符合則約 12 個月。查核日 2026-11-14。"

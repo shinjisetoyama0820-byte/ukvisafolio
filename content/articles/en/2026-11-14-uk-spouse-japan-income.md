@@ -1,7 +1,7 @@
 ---
 title: "UK spouse visa income from Japan: overseas work, a new job, and a return"
 date: "2026-11-14"
-status: "draft"
+status: published
 category: "guide"
 lang: "en"
 description: "For a first application from outside the UK, the employment income Appendix FM lists is the partner's. The applicant's own pay is written up separately, for someone in the UK who is working legally. Savings run for 6 months. Checked 14 November 2026."

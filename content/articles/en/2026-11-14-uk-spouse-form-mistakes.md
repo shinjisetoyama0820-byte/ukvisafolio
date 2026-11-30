@@ -1,7 +1,7 @@
 ---
 title: "Spouse visa application mistakes: lining the form up with the passport"
 date: "2026-11-14"
-status: draft
+status: published
 category: guide
 lang: "en"
 description: "GOV.UK lists every name, the passport, past applications, criminal convictions, and, from outside the UK, parents’ dates of birth and nationalities, plus an email address and certified translations. Field labels are not on that page. Checked 14 November 2026."

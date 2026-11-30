@@ -1,7 +1,7 @@
 ---
 title: "영국 배우자 비자 서류, 직접 준비할 때 정리하는 일"
 date: "2026-11-14"
-status: draft
+status: published
 category: guide
 lang: "ko"
 description: "Family visa 서류를 직접 모을 때 Stratovisa가 하는 일은 목록, 질문으로 좁히기, 형식과 크기 확인, 커버 레터와 Personal statement, LINE 정리, ZIP입니다. 서비스 요금의 금액은 적지 않았습니다. 확인일은 2026년 11월 14일입니다."

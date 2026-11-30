@@ -1,7 +1,7 @@
 ---
 title: "未婚夫簽證費用：英國境外的申請費，以及結婚後的費用"
 date: "2026-11-14"
-status: draft
+status: published
 category: guide
 lang: "zh-tw"
 description: "2026 年 11 月 14 日，從英國境外提出的未婚夫簽證費用是每人 £2,064，停留在 6 個月內，IHS 為 £0。結婚後在英國境內轉換是另外的 £1,407，加上成人 2 年 6 個月的 IHS £2,587.50。"

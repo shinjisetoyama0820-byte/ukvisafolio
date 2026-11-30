@@ -1,7 +1,7 @@
 ---
 title: "영국 약혼 비자 장거리: 한국과 영국에서 따로 사는 경우"
 date: "2026-11-14"
-status: draft
+status: published
 category: guide
 lang: "ko"
 description: "약혼자 페이지는 2년 동거를 증명하라고 적지 않습니다. 증명하는 것은 도착 후 6개월 안의 결혼, 관계, 영어, 소득입니다. 확인일 2026-11-14."

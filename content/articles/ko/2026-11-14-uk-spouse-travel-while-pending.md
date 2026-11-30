@@ -1,7 +1,7 @@
 ---
 title: "영국 배우자 비자 신청 중 여행, 승인 전의 영국행"
 date: "2026-11-14"
-status: draft
+status: published
 category: guide
 lang: "ko"
 description: "영국 밖 신청에 대해 GOV.UK는 승인 전 영국 여행을 하지 말라고 적고 있습니다. ETA는 방문의 허가이고, 심사 중인 배우자 신청을 대신하지 않습니다. 확인일은 2026년 11월 14일입니다."

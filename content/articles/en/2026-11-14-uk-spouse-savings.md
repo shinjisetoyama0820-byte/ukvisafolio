@@ -1,7 +1,7 @@
 ---
 title: "UK spouse visa savings: the balance, the six months, and the statements"
 date: "2026-11-14"
-status: draft
+status: published
 category: guide
 lang: "en"
 description: "Cash savings of the applicant and the partner can be used toward the financial requirement. Add £16,000 to 2.5 times the shortfall. Hold at least that sum for the six months before the application. With no specified income, the figure is £88,500. Checked on 14 November 2026."

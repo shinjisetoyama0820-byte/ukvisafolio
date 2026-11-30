@@ -1,7 +1,7 @@
 ---
 title: "UK spouse visa extension: timing, papers, and applying again from overseas"
 date: "2026-11-14"
-status: draft
+status: published
 category: guide
 lang: "en"
 description: "A UK spouse visa extension with the same partner can be sent any time before permission ends. Up to 28 days carry over, and the next grant is up to 2 years and 6 months. Inside the UK, the fee checked on 14 November 2026 was £1,407, and the adult IHS for 2 years and 6 months was £2,587.50."

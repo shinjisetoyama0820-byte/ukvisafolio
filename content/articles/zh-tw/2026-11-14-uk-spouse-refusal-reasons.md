@@ -1,7 +1,7 @@
 ---
 title: "配偶簽證被拒：缺件、收入證明，以及對不上的數字"
 date: "2026-11-14"
-status: draft
+status: published
 category: guide
 lang: zh-tw
 description: "查過的 GOV.UK 頁面沒有把日本人配偶申請的配偶簽證被拒原因排成名次。伴侶頁面點名的證明是英國承認的婚姻、英文和收入。查核日 2026-11-14。"

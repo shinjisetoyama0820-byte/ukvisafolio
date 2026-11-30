@@ -1,7 +1,7 @@
 ---
 title: "A1 A2 English spouse visa: the level GOV.UK describes at each stage"
 date: "2026-11-15"
-status: draft
+status: published
 category: guide
 lang: en
 description: "GOV.UK describes at least CEFR A1 for a first SELT, and at least A2 in speaking and listening at the extension after two and a half years if the first result was A1. Japan is not on the nationality list. Checked 15 November 2026."

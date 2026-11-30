@@ -1,7 +1,7 @@
 ---
 title: "Travel while your spouse visa application is pending"
 date: "2026-11-14"
-status: draft
+status: published
 category: guide
 lang: "en"
 description: "For an application from outside the UK, GOV.UK says not to travel to the UK before the visa is approved. An ETA is permission for a visit. It does not stand in for a spouse application that is still being decided. Checked on 14 November 2026."

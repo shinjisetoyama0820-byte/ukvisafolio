@@ -1,7 +1,7 @@
 ---
 title: "UK spouse visa English language requirement: what a Japanese passport holder shows"
 date: "2026-11-14"
-status: draft
+status: published
 category: guide
 lang: en
 description: "Japanese nationality is not on the list of nationalities exempt from English. A first application uses an approved test at CEFR A1 or above, a UK degree, or an overseas degree through Ecctis. Someone who passed at A1 is asked for A2 at extension. Checked on 14 November 2026."

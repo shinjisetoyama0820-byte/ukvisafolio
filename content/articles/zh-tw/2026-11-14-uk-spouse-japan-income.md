@@ -1,7 +1,7 @@
 ---
 title: "英國配偶簽證與日本的收入：海外工作、換工作，以及回英國的打算"
 date: "2026-11-14"
-status: "draft"
+status: published
 category: "guide"
 lang: "zh-tw"
 description: "在英國境外的第一次申請，Appendix FM 列出的受僱收入是伴侶的收入。申請人自己的薪資另寫，對象是已在英國合法工作的人。存款看 6 個月。查核日為 2026 年 11 月 14 日。"

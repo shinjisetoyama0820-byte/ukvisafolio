@@ -1,7 +1,7 @@
 ---
 title: "영국 배우자 비자 취업: 허가 뒤의 고용, 부업, 자영"
 date: "2026-11-14"
-status: draft
+status: published
 category: guide
 lang: ko
 description: "배우자 또는 파트너로 Family visa가 허가되면 일과 공부를 할 수 있습니다. 약혼자로 받은 6개월에는 일도 공부도 할 수 없습니다. 공적 급여는 보통 받지 못합니다. 확인일은 2026년 11월 14일입니다."

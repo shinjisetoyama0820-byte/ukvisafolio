@@ -1,7 +1,7 @@
 ---
 title: "英國配偶簽證的財務要求：伴侶薪水不夠時"
 date: "2026-11-13"
-status: draft
+status: published
 category: guide
 lang: zh-tw
 description: "GOV.UK 通常為伴侶 Family visa 所寫的合計年收入 £29,000、儲蓄公式、給付例外，以及 2024 年 4 月 11 日之前申請的延長。查核日為 2026 年 11 月 12 日。"

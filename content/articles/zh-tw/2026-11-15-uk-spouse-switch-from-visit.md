@@ -1,7 +1,7 @@
 ---
 title: "從訪客身分轉配偶簽證：家庭簽證頁面怎麼寫"
 date: "2026-11-15"
-status: draft
+status: published
 category: guide
 lang: zh-tw
 description: "GOV.UK 寫，持有訪客停留許可，或簽證為六個月以下的人，通常先離開英國再申請家庭簽證。頁面點名的例外包括以未婚夫、未婚妻或預定民事伴侶身分取得的六個月家庭簽證。確認日 2026-11-15。"

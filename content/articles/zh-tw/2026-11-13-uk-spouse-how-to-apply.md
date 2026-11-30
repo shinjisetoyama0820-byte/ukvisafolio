@@ -1,7 +1,7 @@
 ---
 title: "如何從英國境外申請英國配偶簽證"
 date: "2026-11-13"
-status: draft
+status: published
 category: guide
 lang: zh-tw
 description: "配偶住在日本時，從英國境外線上申請伴侶 Family visa 的步驟。申請途徑、時間、費用、英語與收入，依 2026 年 11 月 12 日 GOV.UK 的說明。"

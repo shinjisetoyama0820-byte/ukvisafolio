@@ -1,7 +1,7 @@
 ---
 title: "英國配偶簽證文件：自己申請時怎麼整理檔案"
 date: "2026-11-14"
-status: draft
+status: published
 category: guide
 lang: "zh-tw"
 description: "自己準備家庭簽證檔案時，Stratovisa 提供清單、用問題縮小範圍、檢查格式與大小、封面信與 personal statement、把 LINE 紀錄整理成日期，以及 ZIP。這裡不寫服務費金額。查核日為 2026 年 11 月 14 日。"

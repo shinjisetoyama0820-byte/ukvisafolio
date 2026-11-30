@@ -1,7 +1,7 @@
 ---
 title: "Switch from visitor permission to a spouse visa: what the family visa page says"
 date: "2026-11-15"
-status: draft
+status: published
 category: guide
 lang: en
 description: "GOV.UK says a person with permission as a visitor, or a visa of 6 months or less, usually leaves the UK and then applies for a family visa. The exceptions the page names include a 6-month family visa as a fiancé, fiancée, or proposed civil partner. Checked 15 November 2026."

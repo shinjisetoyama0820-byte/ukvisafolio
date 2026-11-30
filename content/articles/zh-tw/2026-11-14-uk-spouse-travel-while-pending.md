@@ -1,7 +1,7 @@
 ---
 title: "配偶簽證申請審理中的旅行"
 date: "2026-11-14"
-status: draft
+status: published
 category: guide
 lang: "zh-tw"
 description: "對英國境外的申請，GOV.UK 寫明簽證核准前不要前往英國。ETA 是訪客旅行用的。它不能代替仍在審理中的配偶申請。查核日為 2026 年 11 月 14 日。"

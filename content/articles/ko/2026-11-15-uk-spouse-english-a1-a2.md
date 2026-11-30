@@ -1,7 +1,7 @@
 ---
 title: "배우자 비자 영어 A1 A2: GOV.UK가 단계마다 적는 수준"
 date: "2026-11-15"
-status: draft
+status: published
 category: guide
 lang: ko
 description: "GOV.UK는 첫 SELT를 CEFR A1 이상으로 적고, 처음이 A1이면 2년 반 뒤 연장에서 말하기와 듣기 A2 이상으로 적습니다. 일본은 영어 증명을 면제하는 국적 목록에 없습니다. 확인일 2026-11-15."

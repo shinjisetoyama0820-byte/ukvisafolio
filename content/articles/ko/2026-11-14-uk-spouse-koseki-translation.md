@@ -1,7 +1,7 @@
 ---
 title: "영국 배우자 비자 호적, 일본 호적등본 번역에 적는 것과 내는 방법"
 date: "2026-11-14"
-status: "draft"
+status: published
 category: "guide"
 lang: "ko"
 description: "Family visa는 영어와 웨일스어가 아닌 서류에 인증 번역을 요구합니다. Home Office가 번역에 적도록 보여주는 4가지와, 호적이 항목 이름에 없는 것을 구분합니다. 확인일은 2026년 11월 14일입니다."

@@ -1,7 +1,7 @@
 ---
 title: "Fiancé visa divorce certificate: showing a previous marriage has ended"
 date: "2026-11-14"
-status: draft
+status: published
 category: guide
 lang: "en"
 description: "On a fiancé application, GOV.UK asks for proof that any previous marriage or civil partnership has ended. The page checked on 14 November 2026 does not name which Japanese paper that is. If it is not in English or Welsh, GOV.UK asks for a certified translation."

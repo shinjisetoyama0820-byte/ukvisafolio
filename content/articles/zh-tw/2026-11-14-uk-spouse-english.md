@@ -1,7 +1,7 @@
 ---
 title: "英國配偶簽證的英語要求：日本護照持有人要出示什麼"
 date: "2026-11-14"
-status: draft
+status: published
 category: guide
 lang: zh-tw
 description: "日本國籍不在英語免除國的名單上。首次申請使用核准考試的 CEFR A1 或以上、英國學位，或經 Ecctis 的海外學位。以 A1 通過的人，延長時要 A2。確認日為 2026 年 11 月 14 日。"

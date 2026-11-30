@@ -1,7 +1,7 @@
 ---
 title: "Marriage in Japan and a UK spouse visa: from the notification to the application"
 date: "2026-11-14"
-status: "draft"
+status: published
 category: "guide"
 lang: "en"
 description: "After a marriage notification in Japan, GOV.UK asks for proof that the marriage is recognised in the UK. A family register can be used. It is not named as a document every application sends. You apply from outside the UK before you travel. Checked 14 November 2026."

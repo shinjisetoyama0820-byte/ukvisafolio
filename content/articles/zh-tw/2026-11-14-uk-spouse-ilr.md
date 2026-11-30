@@ -1,7 +1,7 @@
 ---
 title: "配偶簽證的 ILR：以伴侶身分連續五年、延期，以及要準備的事"
 date: "2026-11-14"
-status: draft
+status: published
 category: guide
 lang: "zh-tw"
 description: "在伴侶頁面上，最早的定居是以伴侶身分的 family visa 連續 5 年。其他簽證的時間，以及未婚夫、未婚妻期間，不算進去。2026 年 11 月 14 日查核的申請費為每人 £3,226。Life in the UK 測驗為 £50。"

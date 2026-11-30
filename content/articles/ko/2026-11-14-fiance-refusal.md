@@ -1,7 +1,7 @@
 ---
 title: "영국 약혼 비자 거절: 페이지가 증명으로 드는 항목"
 date: "2026-11-14"
-status: draft
+status: published
 category: guide
 lang: "ko"
 description: "국적별 거절 순위는 확인한 GOV.UK에 없습니다. 약혼자 페이지가 증명으로 드는 것은 도착 후 6개월 안의 결혼, 영어, 소득입니다. 확인일 2026-11-14."

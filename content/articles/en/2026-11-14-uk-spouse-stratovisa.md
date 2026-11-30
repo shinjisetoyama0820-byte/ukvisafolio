@@ -1,7 +1,7 @@
 ---
 title: "UK spouse visa documents: organising the file when you apply yourself"
 date: "2026-11-14"
-status: draft
+status: published
 category: guide
 lang: "en"
 description: "When you gather a family visa file yourself, Stratovisa provides a list, questions that narrow it, a format and size check, a cover letter and a personal statement, a LINE history set out in dates, and a ZIP. No service-fee amount is stated here. Checked on 14 November 2026."

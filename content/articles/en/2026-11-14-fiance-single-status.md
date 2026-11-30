@@ -1,7 +1,7 @@
 ---
 title: "Fiancé visa single status: names the partner page does not use"
 date: "2026-11-14"
-status: draft
+status: published
 category: guide
 lang: "en"
 description: "A fiancé visa single status paper, under a Japanese name such as a certificate of being unmarried or a certificate of legal capacity to marry, is not named on the partner page. GOV.UK asks you to prove that any previous marriage or civil partnership has ended, and that you will marry within 6 months of arriving. Checked 14 November 2026."

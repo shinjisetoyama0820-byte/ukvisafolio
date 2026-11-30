@@ -1,7 +1,7 @@
 ---
 title: "Extend spouse visa from inside the UK: the expiry, 28 days, and the fee"
 date: "2026-11-15"
-status: draft
+status: published
 category: guide
 lang: en
 description: "GOV.UK says a person already in the UK on a family visa can apply to extend at any time before the current permission ends. With the same family member, only up to 28 days left on the current stay are added. The fee inside the UK is £1,407 per person. Checked 15 November 2026."

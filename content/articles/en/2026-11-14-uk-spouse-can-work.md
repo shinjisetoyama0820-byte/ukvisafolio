@@ -1,7 +1,7 @@
 ---
 title: "Can I work on a UK spouse visa? Employment, extra work, and self-employment after a grant"
 date: "2026-11-14"
-status: draft
+status: published
 category: guide
 lang: en
 description: "A person granted a Family visa as a spouse or partner can work and study. A fiancé grant of six months does not allow work or study. Public funds are not usually available. Checked on 14 November 2026."

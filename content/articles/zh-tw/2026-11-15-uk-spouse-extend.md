@@ -1,7 +1,7 @@
 ---
 title: "在英國境內延長配偶簽證：期限、28 天與費用"
 date: "2026-11-15"
-status: draft
+status: published
 category: guide
 lang: zh-tw
 description: "GOV.UK 寫，已在英國持有家庭簽證的人，可以在目前許可結束前隨時申請延期。與同一位家人繼續停留時，目前剩下的時間最多只有 28 天會加到新簽證。英國境內申請費一人 £1,407。確認日 2026-11-15。"

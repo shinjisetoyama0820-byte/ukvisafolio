@@ -1,7 +1,7 @@
 ---
 title: "영국 배우자 비자 영어: 일본 국적은 어떤 시험으로 보나"
 date: "2026-11-14"
-status: draft
+status: published
 category: guide
 lang: ko
 description: "일본 국적은 영어 요건의 면제 국가가 아닙니다. 첫 신청은 승인된 시험에서 CEFR A1 이상, 영국 학위, 또는 Ecctis를 거친 해외 학위입니다. 연장 때 A1이었다면 A2를 묻습니다. 확인일은 2026년 11월 14일입니다."

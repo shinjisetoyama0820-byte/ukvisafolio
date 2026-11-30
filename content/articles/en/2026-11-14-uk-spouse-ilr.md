@@ -1,7 +1,7 @@
 ---
 title: "ILR spouse visa: five years as a partner, the extension, and what to prepare"
 date: "2026-11-14"
-status: draft
+status: published
 category: guide
 lang: "en"
 description: "On the partner page, the earliest settlement is 5 continuous years on a family visa as a partner. Time on other visas, and time as a fiancé, is not counted. The fee checked on 14 November 2026 was £3,226 per person. The Life in the UK test was £50."

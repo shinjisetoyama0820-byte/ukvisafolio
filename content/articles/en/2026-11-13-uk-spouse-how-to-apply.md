@@ -1,7 +1,7 @@
 ---
 title: "How to apply for a UK spouse visa from outside the UK"
 date: "2026-11-13"
-status: draft
+status: published
 category: guide
 lang: en
 description: "The outside-the-UK online steps for a Family visa as a partner, for a spouse living in Japan. Application route, timing, fees, English, and income, as described on GOV.UK on 12 November 2026."

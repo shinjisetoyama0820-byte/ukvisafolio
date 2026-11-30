@@ -1,7 +1,7 @@
 ---
 title: "Koseki translation for a UK spouse visa: the translator, the certificate, and how you file it"
 date: "2026-11-14"
-status: "draft"
+status: published
 category: "guide"
 lang: "en"
 description: "The family visa asks for a certified translation of any document that is not in English or Welsh. The Home Office visitor guide lists four items for a translation. The family register is not a heading on the GOV.UK page. Checked 14 November 2026."

@@ -1,7 +1,7 @@
 ---
 title: "Spouse visa processing time: the weeks on GOV.UK, and when to plan travel"
 date: "2026-11-14"
-status: draft
+status: published
 category: guide
 lang: en
 description: "Spouse visa processing time from outside the UK is usually within 12 weeks. Inside the UK, usually within 8 weeks if income and English are met, and about 12 months if they are not. Checked 14 November 2026."

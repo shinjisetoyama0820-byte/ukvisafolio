@@ -1,7 +1,7 @@
 ---
 title: "UK spouse visa financial requirement: when the partner's salary falls short"
 date: "2026-11-13"
-status: draft
+status: published
 category: guide
 lang: en
 description: "The combined £29,000 a year that GOV.UK usually describes for a Family visa as a partner, the savings formula, the benefit exception, and extensions of applications made before 11 April 2024. Checked on 12 November 2026."

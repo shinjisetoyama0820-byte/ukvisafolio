@@ -1,7 +1,7 @@
 ---
 title: "未婚夫簽證被拒：伴侶頁面要求證明的事項"
 date: "2026-11-14"
-status: draft
+status: published
 category: guide
 lang: "zh-tw"
 description: "日本人申請未婚夫簽證被拒的排名，不在 2026 年 11 月 14 日查核的 GOV.UK 頁面上。那些頁面要求證明抵達後 6 個月內結婚、英語和收入。"

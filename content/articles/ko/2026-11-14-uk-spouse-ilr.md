@@ -1,7 +1,7 @@
 ---
 title: "영국 배우자 비자 영주권: 체류 연수, 연장, 준비의 순서"
 date: "2026-11-14"
-status: draft
+status: published
 category: guide
 lang: "ko"
 description: "파트너로서의 family visa로 연속 5년이, 파트너 페이지에서 가장 이른 영주권입니다. 다른 비자와 약혼자로 있던 기간은 세지 않습니다. 신청 수수료는 1인 £3,226. Life in the UK는 £50. 확인일은 2026년 11월 14일입니다."

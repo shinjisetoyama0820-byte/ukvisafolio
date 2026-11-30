@@ -1,7 +1,7 @@
 ---
 title: "英國配偶簽證的戶籍謄本翻譯：譯者、翻譯證明，以及怎麼繳交"
 date: "2026-11-14"
-status: "draft"
+status: published
 category: "guide"
 lang: "zh-tw"
 description: "家庭簽證要求，不是英文或威爾斯文的文件附上認證翻譯。內政部的訪客證據指引列出翻譯的四項。戶籍本身不是 GOV.UK 頁面上的項目名稱。查核日為 2026 年 11 月 14 日。"

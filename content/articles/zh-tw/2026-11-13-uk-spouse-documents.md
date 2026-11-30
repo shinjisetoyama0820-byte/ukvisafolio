@@ -1,7 +1,7 @@
 ---
 title: "英國配偶簽證文件：戶籍謄本、住民票與婚姻證明"
 date: "2026-11-13"
-status: draft
+status: published
 category: guide
 lang: zh-tw
 description: "GOV.UK 為伴侶 Family visa 點名的文件，以及日本戶籍謄本和住民票為何不是該頁的項目名稱。查核日為 2026 年 11 月 12 日。"

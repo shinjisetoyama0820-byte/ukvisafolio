@@ -1,7 +1,7 @@
 ---
 title: "遠距離配偶簽證：結婚之後如何說明關係仍在持續"
 date: "2026-11-14"
-status: draft
+status: published
 category: guide
 lang: zh-tw
 description: "遠距離配偶簽證給已經結婚的夫妻。GOV.UK 和 Stratovisa 文件清單除了結婚證書，還要求關係持續的證據。查核日 2026-11-14。"
