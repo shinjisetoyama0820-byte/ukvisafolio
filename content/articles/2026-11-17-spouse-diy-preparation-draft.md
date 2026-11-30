@@ -1,7 +1,7 @@
 ---
 title: "【英国配偶者ビザ】自分で申請準備を進める方法｜Stratovisaの役割と使い分け"
-date: "2026-11-17"
-status: "draft"
+date: "2026-11-30"
+status: published
 category: "guide"
 lang: "ja"
 description: "英国配偶者ビザを自分で準備する手順を、公式条件の確認・証拠の収集・翻訳・オンライン申請に分けて解説。Stratovisaの無料と有料の範囲、専門家への相談との違いを整理します。"
@@ -12,6 +12,7 @@ qa_native: "BLOCKED"
 qa_citation: "BLOCKED"
 qa_similarity: "BLOCKED"
 qa_compliance: "BLOCKED"
+free_publish_topic_date: "2026-11-30"
 ---
 
 **英国配偶者ビザは、GOV.UKのオンライン手続きから本人が申請できます。** 書類整理ツールを使う場合も、資格の確認、入力内容の確認、正式な申請・本人確認は分けて考えます。Stratovisaは必要な資料を整理するツールであり、個別の移民助言や承認保証を行うサービスではありません。

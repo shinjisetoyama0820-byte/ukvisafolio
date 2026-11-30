@@ -1,7 +1,7 @@
 ---
 title: "【英国配偶者ビザ】住居要件｜実家・賃貸・同居予定の資料をどう整理する？"
-date: "2026-11-17"
-status: "draft"
+date: "2026-11-29"
+status: published
 category: "guide"
 lang: "ja"
 description: "英国配偶者ビザの住居要件を、公的ガイダンスに沿って説明。賃貸、持ち家、親族宅での同居を分け、居住権限、人数、住所、契約や所有資料の確認事項を整理します。"
@@ -12,6 +12,7 @@ qa_native: "BLOCKED"
 qa_citation: "BLOCKED"
 qa_similarity: "BLOCKED"
 qa_compliance: "BLOCKED"
+free_publish_topic_date: "2026-11-29"
 ---
 
 **英国配偶者ビザの住居は、「持ち家か賃貸か」だけで判断するものではありません。** Home Officeは、家族に適切な住居があり、合法的に居住でき、過密や公衆衛生上の問題がないこと等を確認する規定を示しています。親族宅への同居も、住所だけで十分と決めず、実際の居住条件を整理します。
