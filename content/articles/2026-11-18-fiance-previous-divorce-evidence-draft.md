@@ -1,7 +1,7 @@
 ---
 title: "【英国婚約者ビザ】離婚歴があるときの離婚証明｜戸籍謄本と英訳の確認"
 date: "2026-12-01"
-status: "draft"
+status: published
 category: "guide"
 lang: "ja"
 description: "英国婚約者ビザで過去の婚姻が終了したことを示すには。戸籍謄本、離婚届受理証明書、裁判書類、旧姓と英訳の整理方法を解説。"
@@ -12,6 +12,7 @@ qa_native: "PASS"
 qa_citation: "PASS"
 qa_similarity: "PASS"
 qa_compliance: "PASS"
+free_publish_topic_date: "2026-12-01"
 ---
 
 英国で結婚するための婚約者ビザを準備するとき、[GOV.UK](https://www.gov.uk/uk-family-visa/partner-spouse)では過去の婚姻やシビルパートナーシップが終了していることを示すよう求めています。まず確認するのは、どの国・地域で、どの手続きによって婚姻が終了したかです。[英国の指定証拠の規則](https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-fm-se-family-members-specified-evidence)には、英国外の離婚について、現地法上有効で英国の証明に相当する資料を用いる考え方が示されています。

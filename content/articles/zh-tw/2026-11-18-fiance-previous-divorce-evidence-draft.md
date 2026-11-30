@@ -1,7 +1,7 @@
 ---
 title: "英國未婚夫／妻簽證｜有離婚紀錄，怎麼準備離婚證明與翻譯？"
 date: "2026-12-01"
-status: "draft"
+status: published
 category: "guide"
 lang: "zh-tw"
 description: "從台灣準備英國未婚夫／妻簽證時，如何核對離婚證明書、法院文件、舊姓、日期，以及認證譯本。"
@@ -12,6 +12,7 @@ qa_native: "PASS"
 qa_citation: "PASS"
 qa_similarity: "PASS"
 qa_compliance: "PASS"
+free_publish_topic_date: "2026-12-01"
 ---
 
 如果你或伴侶以前結過婚，[英國政府的未婚夫／妻簽證說明](https://www.gov.uk/uk-family-visa/partner-spouse)要求提出先前婚姻或民事伴侶關係已經終止的證明。先確認離婚在哪個國家或地區依法生效、採取哪種程序，再看當地主管機關核發的文件。[英國的證據規則](https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-fm-se-family-members-specified-evidence)也說明了境外離婚文件可用的當地有效等效證明。

@@ -1,7 +1,7 @@
 ---
 title: "영국 약혼자 비자, 이혼 이력이 있다면? 혼인관계증명서와 번역 준비"
 date: "2026-12-01"
-status: "draft"
+status: published
 category: "guide"
 lang: "ko"
 description: "영국 약혼자 비자에 앞서 이전 혼인의 종료를 확인하는 방법과 한국의 혼인관계증명서, 판결 서류, 번역 준비를 정리했습니다."
@@ -12,6 +12,7 @@ qa_native: "PASS"
 qa_citation: "PASS"
 qa_similarity: "PASS"
 qa_compliance: "PASS"
+free_publish_topic_date: "2026-12-01"
 ---
 
 영국에서 결혼하기 위해 약혼자 비자를 준비한다면 [GOV.UK 안내](https://www.gov.uk/uk-family-visa/partner-spouse)에서 이전 혼인이나 시민결합이 종료됐음을 보여 달라고 안내합니다. 두 사람 중 이혼 이력이 있는 쪽이 어느 나라에서 어떤 절차로 혼인을 종료했는지부터 확인하세요. [영국의 증빙 규정](https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-fm-se-family-members-specified-evidence)은 외국 이혼의 경우 현지 법에 따라 유효하고 영국의 증명에 상응하는 자료를 다룹니다.

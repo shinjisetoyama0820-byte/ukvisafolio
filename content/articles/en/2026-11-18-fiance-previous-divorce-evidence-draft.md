@@ -1,7 +1,7 @@
 ---
 title: "UK fiancé visa after divorce: which documents show a previous marriage ended?"
 date: "2026-12-01"
-status: "draft"
+status: published
 category: "guide"
 lang: "en"
 description: "Check the divorce evidence for a UK fiancé visa, including final orders, overseas records, names and certified translations."
@@ -12,6 +12,7 @@ qa_native: "PASS"
 qa_citation: "PASS"
 qa_similarity: "PASS"
 qa_compliance: "PASS"
+free_publish_topic_date: "2026-12-01"
 ---
 
 If you or your partner has been married before, [GOV.UK’s fiancé visa guidance](https://www.gov.uk/uk-family-visa/partner-spouse) asks for proof that previous marriages or civil partnerships have ended. Start with where and how the divorce took legal effect. The country that issued the evidence matters, even if both of you now live in the UK. [Appendix FM-SE](https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-fm-se-family-members-specified-evidence)

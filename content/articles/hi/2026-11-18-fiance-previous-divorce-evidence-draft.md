@@ -1,7 +1,7 @@
 ---
 title: "यूके फ़ियांसे वीज़ा: पहले तलाक़ हुआ हो तो कौन-सा दस्तावेज़ देखें?"
 date: "2026-12-01"
-status: "draft"
+status: published
 category: "guide"
 lang: "hi"
 description: "यूके फ़ियांसे वीज़ा के लिए भारत की तलाक़ की डिक्री, नाम और तारीख़ का मिलान तथा प्रमाणित अनुवाद कैसे व्यवस्थित करें।"
@@ -12,6 +12,7 @@ qa_native: "PASS"
 qa_citation: "PASS"
 qa_similarity: "PASS"
 qa_compliance: "PASS"
+free_publish_topic_date: "2026-12-01"
 ---
 
 यूके में शादी करने के लिए फ़ियांसे वीज़ा की तैयारी कर रहे हैं और आप दोनों में से किसी की पहले शादी हुई थी? [GOV.UK की गाइड](https://www.gov.uk/uk-family-visa/partner-spouse) के मुताबिक पिछली शादी या सिविल पार्टनरशिप ख़त्म होने का सबूत देना होता है। पहले उस देश और प्रक्रिया की पहचान करें जहाँ तलाक़ प्रभावी हुआ। विदेश में जारी दस्तावेज़ के लिए [यूके की साक्ष्य संबंधी गाइड](https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-fm-se-family-members-specified-evidence) स्थानीय क़ानून के तहत मान्य, समकक्ष प्रमाण की बात करती है।
