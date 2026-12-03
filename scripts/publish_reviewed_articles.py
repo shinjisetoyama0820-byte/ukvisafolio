@@ -1,8 +1,8 @@
-"""Publish one topic a day, including the days the schedule missed."""
+"""Publish at most one new topic per Japan calendar day."""
 
 import argparse
 import re
-from datetime import datetime, timedelta
+from datetime import datetime
 
 from publish_daily_articles import COLLECTION, JST, PRIORITY, article_files, official
 
@@ -30,22 +30,6 @@ def publish_file(path, day):
     path.write_text(front + "\n---\n" + body, encoding="utf-8")
 
 
-def missing_days(records, today):
-    start = datetime(2026, 11, 29, tzinfo=JST).date()
-    published_days = set()
-    for _, meta, _ in records:
-        raw = str(meta.get("free_publish_topic_date") or "")
-        if meta.get("status") == "published" and re.fullmatch(r"\d{4}-\d{2}-\d{2}", raw):
-            published_days.add(datetime.fromisoformat(raw).date())
-    days = []
-    day = start
-    while day <= today:
-        if day not in published_days:
-            days.append(day.isoformat())
-        day += timedelta(days=1)
-    return days
-
-
 def choose(records, today, retry_only):
     published = [(path, meta) for path, meta, _ in records if meta.get("status") == "published"]
     already_published = {(path.stem, meta.get("lang", "ja")) for path, meta in published}
@@ -65,15 +49,16 @@ def choose(records, today, retry_only):
             drafts.setdefault(path.stem, []).append(path)
 
     selected = [(path, active[stem]) for stem, paths in drafts.items() if stem in active for path in paths]
-    if retry_only:
+    publication_date = today.isoformat()
+    if retry_only or publication_date in active.values():
         return selected
-    days = missing_days(records, today)
-    candidates = [
+    candidates = (
         stem for route in PRIORITY for stem in drafts
         if stem not in active and re.match(rf"^\d{{4}}-\d{{2}}-\d{{2}}-{route}-", stem)
-    ]
-    for day, stem in zip(days, candidates):
-        selected.extend((path, day) for path in drafts[stem])
+    )
+    next_topic = next(candidates, None)
+    if next_topic is not None:
+        selected.extend((path, publication_date) for path in drafts[next_topic])
     return selected
 
 
