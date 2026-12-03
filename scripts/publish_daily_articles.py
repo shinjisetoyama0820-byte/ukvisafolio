@@ -18,8 +18,8 @@ COLLECTION = ROOT / "content/articles"
 JST = timezone(timedelta(hours=9), "JST")
 EDITIONS = {
     "ja": "Japanese for applicants living in Japan",
-    "en": "British English for applicants living in the UK",
     "ko": "Korean for applicants living in South Korea",
+    "en": "British English for applicants living in the UK",
     "hi": "Hindi for applicants living in India",
     "zh-tw": "Traditional Chinese for applicants living in Taiwan",
 }
@@ -140,7 +140,7 @@ def validate(article):
     if re.search(r"<\s*[!/a-zA-Z]|!\[|\]\[", body):
         raise ValueError("Raw HTML, images and reference-style links are forbidden.")
     links = re.findall(r"\]\(([^)]+)\)", body)
-    if article["source_url"] not in links or any(not official(link) for link in links):
+    if article["source_url"] not in links or any(not official(link, uk_only=True) for link in links):
         raise ValueError("The article must cite its main source and use official links only.")
     if re.search(r"<|\[|\n\s*#|https?://|35\s*[%％]", article["stratovisa_intro"]):
         raise ValueError("The product introduction must be plain text without links or discounts.")
@@ -166,14 +166,22 @@ def publish():
     parser = argparse.ArgumentParser()
     parser.add_argument("--preview", action="store_true")
     parser.add_argument("--retry-only", action="store_true")
+    parser.add_argument("--scheduled-sweep", action="store_true")
     args = parser.parse_args()
-    today = datetime.now(JST).date().isoformat()
+    current = datetime.now(JST)
+    today = current.date().isoformat()
+    if args.scheduled_sweep and current.hour < 20:
+        args.retry_only = True
     queue = ROOT / "editorial/pending-article-editions.json"
     pending = json.loads(queue.read_text(encoding="utf-8")) if queue.exists() else {}
     records = list(article_files())
     already_started = any(item["date"] == today for item in pending.values()) or any(
-        str(meta.get("automation_publish_date")) == today for _, meta, _ in records
+        meta.get("status") == "published" and (str(meta.get("automation_publish_date")) == today
+        or str(meta.get("free_publish_topic_date")) == today) for _, meta, _ in records
     )
+    if not args.retry_only and not args.preview and current.hour < 20:
+        print("New topics are prepared from 20:00 JST.")
+        return
     if not args.retry_only and already_started and pending:
         args.retry_only = True
     if args.retry_only and not pending:
@@ -257,7 +265,7 @@ def review_edition(manual, title, original, code, today, existing, feedback, cam
     material = {"audience": EDITIONS[code], "language": code, "date": today, "draft_title": title,
                 "draft": original, "published": previous, "previous_review_feedback": feedback}
     draft = call_editor(
-        manual + "\nYou are the writer. Search for reader phrasing and current official sources. "
+        manual + "\nYou are the writer. Search for reader phrasing, and cite GOV.UK only for factual claims. Omit unverified local facts. "
         "Use ordinary Markdown with inline links. Address any previous review feedback. "
         "Return the product introduction only in stratovisa_intro, in the article language. "
         "A verified promotion will be inserted separately. Do not put the product promotion or any code in body. "
