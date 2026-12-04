@@ -512,6 +512,10 @@ for path, forced in source_files():
     title = str(meta.get('title') or '').strip()
     if not title:
         continue
+    # The layout also renders the frontmatter title as the article heading.
+    leading_heading = re.match(r'\A(?:[ \t]*\n)* {0,3}#[ \t]+([^\n]+)\n?', body)
+    if leading_heading and leading_heading.group(1).strip() == title:
+        body = body[leading_heading.end():].lstrip('\n')
     raw_lang = str(meta.get('lang') or '').strip().lower()
     lang = forced or (raw_lang if raw_lang in LANGS else 'ja')
     if lang != 'ja' and any(
