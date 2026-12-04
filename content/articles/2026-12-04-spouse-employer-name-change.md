@@ -1,7 +1,9 @@
 ---
 title: "【英国配偶者ビザ】勤務先が社名を変更したら、給与明細と雇用証明書をどう照合する？"
 date: 2026-12-04
-status: draft
+status: published
+free_publish_topic_date: "2026-12-04"
+last_verified_at: "2026-12-04"
 category: guide
 description: "勤務先の社名変更をまたぐ給与明細について、発行元と対象期間を雇用証明書や銀行明細と見比べる方法を紹介します。"
 source_url: https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-fm-se-family-members-specified-evidence
@@ -15,7 +17,7 @@ source_url: https://www.gov.uk/guidance/immigration-rules/immigration-rules-appe
 
 英国での給与所得を示す一般的なケースでは、GOV.UKの Appendix FM-SE 第2項は、給与明細、それを発行した雇用主による書面、同じ期間の給与入金が分かる個人の銀行明細を求めています。雇用主の書面では、雇用の事実、総年収、雇用期間、申請に用いる給与水準が支払われた期間、雇用形態を確認します。 [GOV.UKの給与所得に関する書類要件](https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-fm-se-family-members-specified-evidence)
 
-## 肩書きや社名より先に、発行元と対象月を確認する
+## 社名変更前後の給与明細と銀行明細を照合する
 
 たとえば、4月の給与明細には旧社名、5月の給与明細には新社名が載り、雇用証明書は新社名で発行されたとします。これは架空の例です。次のように書類を並べると、勤務先の人事や給与担当に確認する点が見えます。
 
