@@ -1,6 +1,7 @@
 from hashlib import sha256
 from pathlib import Path
 import re, html, datetime
+from urllib.parse import urlsplit, urlunsplit
 from urllib.parse import urlparse
 try:
     import yaml
@@ -166,20 +167,20 @@ def add_currency_converter(markdown_html, lang='ja'):
 def new_badge(timestamp, label):
     return f'<span class="new-badge" data-new-since="{esc(timestamp)}" aria-label="{esc(label)}">NEW</span>' if timestamp else ''
 
-OFFER_BLOCK = re.compile(r'^\[\[STRATOVISA_OFFER\]\][ \t]*\n(.*?)^\[\[/STRATOVISA_OFFER\]\][ \t]*(?:\n|$)', re.M | re.S)
-
-
-def render_article_body(body, lang):
-    parts = OFFER_BLOCK.split(body)
-    rendered = []
-    for index, part in enumerate(parts):
-        markup = mistune.html(html.escape(part))
-        if index % 2:
-            markup = f'<section class="stratovisa-offer">{markup}</section>'
-        rendered.append(markup)
-    return add_currency_converter(''.join(rendered), lang)
-
-
+OFFER_BLOCK = re.compile(r'^\[\[STRATOVISA_OFFER\]\][ \t]*\n(.*?)^\[\[/STRATOVISA_OFFER\]\][ \t]*(?:\n|$)', re.M | re.S)
+
+
+def render_article_body(body, lang):
+    parts = OFFER_BLOCK.split(body)
+    rendered = []
+    for index, part in enumerate(parts):
+        markup = mistune.html(html.escape(part))
+        if index % 2:
+            markup = f'<section class="stratovisa-offer">{markup}</section>'
+        rendered.append(markup)
+    return add_currency_converter(''.join(rendered), lang)
+
+
 SITE_STYLE = r"""
 :root{color-scheme:light;--navy:#102b47;--ink:#233448;--gold:#b18a4c;--line:#dce4ea;--muted:#5c6b7a}
 *{box-sizing:border-box}body{margin:0;font:16px/1.85 system-ui,-apple-system,"Hiragino Kaku Gothic ProN","Noto Sans JP",sans-serif;background:#f5f7fa;color:var(--ink)}
@@ -207,8 +208,6 @@ p,li{overflow-wrap:anywhere}ul,ol{padding-left:1.5em}li{margin:9px 0}.muted{colo
 .info-panel{margin-top:32px;background:#f6f8fa;border:1px solid var(--line);border-left:3px solid var(--gold);border-radius:7px;padding:20px 24px;font-size:.9rem}
 .info-panel strong{color:var(--navy)}.info-panel p{margin:7px 0 0}
 .empty-state{padding:40px 24px;border:1px dashed #becbd5;border-radius:12px;text-align:center;background:#fafbfd;color:var(--muted)}
-.article-detail{max-width:820px;margin:auto}.article-detail h1{font-size:clamp(1.55rem,3vw,2.15rem)}
-.article-detail p{margin:1.1em 0}.article-detail img{max-width:100%;height:auto}
 .stratovisa-offer{background:#fff8e8;border:1px solid #e0c489;border-left:4px solid #9b691d;border-radius:12px;padding:clamp(16px,4vw,28px);margin:2rem 0;color:#102b47}
 .stratovisa-offer h2{margin:0 0 1rem;border-bottom:1px solid #dec690;padding-bottom:.6rem}
 .stratovisa-offer h3{margin:1.1rem 0 .45rem}
@@ -218,6 +217,8 @@ p,li{overflow-wrap:anywhere}ul,ol{padding-left:1.5em}li{margin:9px 0}.muted{colo
 .stratovisa-offer a[href^="https://stratovisa.com/"]:hover{background:#254d73}
 .stratovisa-offer a[href^="https://stratovisa.com/"]:focus-visible{outline:3px solid #9b691d;outline-offset:3px}
 .stratovisa-offer>:last-child{margin-bottom:0}
+.article-detail{max-width:820px;margin:auto}.article-detail h1{font-size:clamp(1.55rem,3vw,2.15rem)}
+.article-detail p{margin:1.1em 0}.article-detail img{max-width:100%;height:auto}
 .notice{background:#f2f7f8;padding:16px 20px;border-left:3px solid #28788a;border-radius:4px}
 .site-footer{text-align:center;color:#667586;font-size:.8rem;padding:0 20px 36px}
 .site-header .lang-select[data-lang-select]{appearance:none;-webkit-appearance:none;-moz-appearance:none;background-color:#fff;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 14 14'%3E%3Cg fill='none' stroke='%23102b47' stroke-width='1'%3E%3Ccircle cx='7' cy='7' r='6'/%3E%3Cellipse cx='7' cy='7' rx='2.6' ry='6'/%3E%3Cline x1='1' y1='7' x2='13' y2='7'/%3E%3C/g%3E%3C/svg%3E"),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6' viewBox='0 0 10 6'%3E%3Cpath fill='none' stroke='%23102b47' stroke-width='1.5' d='M1 1l4 4 4-4'/%3E%3C/svg%3E");background-repeat:no-repeat,no-repeat;background-position:left 6px center,right 6px center;border:1px solid #d6dee7;border-radius:8px;padding:3px 20px 3px 24px;font-size:12px;font-weight:500;color:#102b47;cursor:pointer;font-family:inherit;line-height:1.4;flex-shrink:0}
@@ -274,7 +275,7 @@ LANGS = {
         'source_missing': 'A link to the official page has not been added yet.',
         'change_notice': 'Visa rules can change. Check the latest UK government information before you apply.',
         'footer': 'UK VISA FOLIO. Plain-language information for preparing a UK visa application.',
-        'disclaimer': 'Stratovisa is a document-organisation tool and is not an immigration adviser. It does not decide whether you qualify, and it does not give immigration advice. Document requirements follow published GOV.UK guidance.',
+        'disclaimer': 'Stratovisa organises your documents using published GOV.UK guidance. You submit your application, and the Home Office decides. An IAA-regulated adviser or a solicitor can review your situation.',
         'kind_news': 'Rule changes and updates',
         'kind_guide': 'Application guide',
         'read': 'Read the article →',
@@ -411,7 +412,7 @@ def href(lang, leaf):
     return f'/{lang}/' + leaf if leaf else f'/{lang}/'
 
 def absolute(lang, leaf):
-    return 'https://ukvisafolio.com' + href(lang, leaf)
+    return 'https://ukvisafolio.com' + href(lang, leaf.removesuffix('.html'))
 
 def alt_links(pairs):
     def hreflang(code):
@@ -462,8 +463,25 @@ def source_files():
         if folder.is_dir():
             yield from ((path, code) for path in sorted(folder.glob('*.md')))
 
+# Stable URL aliases for older imports whose original titles were lost in the slug.
+LEGACY_SLUGS = {
+    '2026': '2026-10-25-spouse-documents-japan',
+    '2026-1': '2026-10-27-spouse-diy-options',
+    '2026-2': '2026-10-29-spouse-japanese-civil-documents',
+    '2026-3': '2026-10-29-spouse-certified-translations',
+    '2026-4': '2026-10-31-spouse-processing-time',
+    '2026-11-01-': '2026-11-01-spouse-bank-balance-evidence',
+    '2026-11-04-': '2026-11-04-spouse-application-steps',
+}
+JAPAN_AUDIENCE = re.compile(
+    r'Japanese passport|living in Japan|Japan.resident|japan-income|japan-marriage|'
+    r'koseki|戸籍|戸籍謄本|日本護照|居住在日本|日本居住|'
+    r'जापानी पासपोर्ट|जापान में|일본 여권|일본에 거주|호적등본',
+    re.IGNORECASE,
+)
 items = []
 seen = set()
+redirects = {}
 for path, forced in source_files():
     if not re.fullmatch(r'[a-z0-9][a-z0-9-]*', path.stem):
         continue
@@ -482,12 +500,40 @@ for path, forced in source_files():
         continue
     raw_lang = str(meta.get('lang') or '').strip().lower()
     lang = forced or (raw_lang if raw_lang in LANGS else 'ja')
-    if (lang, path.stem) in seen:
+    if lang != 'ja' and any(
+        str(meta.get(check, '')).strip().upper() == 'BLOCKED'
+        for check in ('qa_native', 'qa_citation', 'qa_similarity', 'qa_compliance')
+    ):
         continue
-    seen.add((lang, path.stem))
+    if lang != 'ja' and JAPAN_AUDIENCE.search(f'{path.stem} {title} {meta.get("description", "")} {body}'):
+        if meta.get('audience_reviewed') is not True:
+            continue
+
+    if lang == 'en':
+        body = body.replace(
+            'A document tool does not replace checking the route, checking what you type, '
+            'or the official application and identity check. Stratovisa organises the papers. '
+            'It does not give personal immigration advice, and it does not promise a grant.',
+            'Stratovisa organises your documents using published GOV.UK guidance. '
+            'You check your application details, submit your own application and complete the '
+            'identity check. The Home Office makes the decision. For advice about your situation, '
+            'you can speak to an IAA-regulated adviser or a solicitor.',
+        )
+
+    slug = LEGACY_SLUGS.get(path.stem, path.stem) if lang == 'ja' else path.stem
+    slug = slug.removesuffix('-draft')
+    if slug != path.stem:
+        redirects[href(lang, f'articles/{path.stem}')] = (
+            href(lang, f'articles/{slug}'), 301
+        )
+    if (lang, slug) in seen:
+        if slug != path.stem:
+            continue
+        items = [item for item in items if (item['lang'], item['slug']) != (lang, slug)]
+    seen.add((lang, slug))
     items.append({
         'lang': lang,
-        'slug': path.stem,
+        'slug': slug,
         'title': title,
         'date': str(meta.get('date') or ''),
         'category': 'news' if meta.get('category') == 'news' else 'guide',
@@ -524,6 +570,10 @@ for item in items:
     md_footer = f'\n\n---\n{ui["md_change"]}\n' + (f'{ui["md_gov"]}: {item["source"]}\n' if item['source'] else '') + f'{ui["md_html"]}: {canonical}\n'
     (out_dir / f'{item["slug"]}.md').write_text(md_header + OFFER_BLOCK.sub(r'\1', item['body']).replace(GBP_JPY_SHORTCODE, ui['fx']).strip() + md_footer, encoding='utf-8')
 
+available_listings = {
+    (item['lang'], item['category']) for item in items
+}
+
 def listing(lang, group):
     ui = LANGS[lang]
     subset = [item for item in items if item['lang'] == lang and item['category'] == group]
@@ -553,15 +603,23 @@ def listing(lang, group):
             + '<aside class="info-panel"><strong>' + esc(ui['panel_title']) + '</strong><p>' + esc(panel)
             + ' <a href="https://www.gov.uk/browse/visas-immigration" rel="noopener noreferrer">' + esc(ui['gov_link']) + '</a></p>'
             + '<p>' + esc(ui['not_gov']) + '</p></aside>')
-    versions = [(code, absolute(code, leaf)) for code in LANGS]
+    versions = [
+        (code, absolute(code, leaf))
+        for code in LANGS if (code, group) in available_listings
+    ]
     page = layout(lang, heading, intro, body, absolute(lang, leaf), 'article-listing', alt_links(versions), crumb)
     dest = ROOT if lang == 'ja' else ROOT / lang
     dest.mkdir(parents=True, exist_ok=True)
     (dest / leaf).write_text(page, encoding='utf-8')
 
 for code in LANGS:
-    listing(code, 'guide')
-    listing(code, 'news')
+    for group, leaf in (('guide', 'articles.html'), ('news', 'visa-news.html')):
+        if (code, group) in available_listings:
+            listing(code, group)
+            continue
+        (ROOT / href(code, leaf).lstrip('/')).unlink(missing_ok=True)
+        destination = 'articles' if group == 'news' and (code, 'guide') in available_listings else ''
+        redirects[href(code, leaf.removesuffix('.html'))] = (href(code, destination), 302)
 
 (ROOT / 'article-updates.json').write_text(json.dumps({
     'news': max((item['timestamp'] for item in items if item['category'] == 'news' and item['timestamp']), default=''),
@@ -651,6 +709,46 @@ def build_korean_home():
 
 build_korean_home()
 
+CANONICAL_TAG = re.compile(
+    r"""<link\b(?=[^>]*\brel\s*=\s*(?:"canonical"|'canonical'|canonical\b))[^>]*>""",
+    re.IGNORECASE,
+)
+STRATOVISA_HREF = re.compile(
+    r"""(?P<prefix>\bhref\s*=\s*["'])(?P<url>https://stratovisa\.com(?:/[^"']*)?)(?=["'])""",
+    re.IGNORECASE,
+)
+LP_LOCALES = {'ja': 'ja', 'en': 'en', 'hi': 'hi', 'zh-tw': 'zh', 'ko': 'en'}
+
+def use_checklist_link(match, lang):
+    target = urlsplit(html.unescape(match['url']))
+    parts = target.path.strip('/').split('/')
+    if target.netloc != 'stratovisa.com' or not (
+        parts[-1] == 'signup' or len(parts) == 1 and parts[0] in ('', 'ja', 'en', 'hi', 'zh', 'ko')
+    ):
+        return match[0]
+    locale = 'zh' if parts[0] == 'zh' else LP_LOCALES[lang]
+    new_url = urlunsplit(('https', 'stratovisa.com', f'/{locale}/family', target.query, ''))
+    return match['prefix'] + esc(new_url)
+
+def update_public_html(page, lang, leaf):
+    text = page.read_text(encoding='utf-8')
+    canonical = f'<link rel="canonical" href="{esc(absolute(lang, leaf))}">'
+    result = CANONICAL_TAG.sub('', text)
+    result, head_count = re.subn(r'</head\s*>', lambda match: canonical + match[0],
+                                 result, count=1, flags=re.IGNORECASE)
+    if not head_count:
+        raise ValueError(f'Missing head in {page}')
+    result = STRATOVISA_HREF.sub(lambda match: use_checklist_link(match, lang), result)
+    if lang == 'ja':
+        for old, new in (
+            ('ビザ申請に使えるアプリ比較', 'ビザ書類作成ソフトの比較'),
+            ('ビザ申請補助アプリ', 'ビザ書類作成ソフト'),
+            ('ビザ申請アプリ', 'ビザ書類作成ソフト'),
+        ):
+            result = result.replace(old, new)
+    if result != text:
+        page.write_text(result, encoding='utf-8')
+
 # Static pages share the same script as the generated article pages.
 for code in LANGS:
     directory = ROOT if code == 'ja' else ROOT / code
@@ -663,14 +761,56 @@ for code in LANGS:
         )
         if refreshed != original:
             page.write_bytes(refreshed)
+        if page.name == 'index.html' or page.name in static_leaves:
+            update_public_html(page, code, '' if page.name == 'index.html' else page.name)
+    for item in items:
+        if item['lang'] == code:
+            leaf = f'articles/{item["slug"]}.html'
+            update_public_html(directory / leaf, code, leaf)
 
 locs = []
 for code in LANGS:
     for leaf in (('', 'articles.html', 'visa-news.html') if code == 'ko' else static_leaves):
-        locs.append(absolute(code, leaf))
+        if (ROOT / href(code, leaf or 'index.html').lstrip('/')).is_file():
+            locs.append(absolute(code, leaf))
     for item in items:
         if item['lang'] == code:
             locs.append(absolute(code, f'articles/{item["slug"]}.html'))
 (ROOT / 'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(f'<url><loc>{esc(loc)}</loc></url>\n' for loc in locs) + '</urlset>\n', encoding='utf-8')
 (ROOT / 'robots.txt').write_text('User-agent: *\nAllow: /\nSitemap: https://ukvisafolio.com/sitemap.xml\n', encoding='utf-8')
+# A top-level 404 disables Cloudflare Pages' fallback to the Japanese home page.
+not_found = ROOT / '404.html'
+if not not_found.exists():
+    not_found.write_text(
+        '<!doctype html><html lang="en"><meta charset="utf-8">'
+        '<title>Page not found | UK VISA FOLIO</title>'
+        '<h1>Page not found</h1><p><a href="/">UK VISA FOLIO</a></p></html>\n',
+        encoding='utf-8',
+    )
+
+redirect_file = ROOT / '_redirects'
+existing = redirect_file.read_text(encoding='utf-8') if redirect_file.exists() else ''
+start = '# BEGIN UKVF GENERATED REDIRECTS'
+end = '# END UKVF GENERATED REDIRECTS'
+existing = re.sub(rf'(?ms)^{start}\n.*?^{end}\n?', '', existing).rstrip()
+rules = '\n'.join(f'{old} {new} {status}' for old, (new, status) in sorted(redirects.items()))
+redirect_file.write_text(f'{start}\n{rules}\n{end}\n{existing}\n', encoding='utf-8')
+
+(ROOT / 'llms.txt').write_text(
+    '# UK VISA FOLIO\n\n'
+    '> UK visa guides and links to official GOV.UK guidance.\n\n'
+    '## Guides\n\n'
+    + ''.join(
+        f'- [{label}]({absolute(code, "articles.html")})\n'
+        for code, label in (
+            ('ja', '日本語'), ('en', 'English'), ('hi', 'हिन्दी'),
+            ('zh-tw', '繁體中文'), ('ko', '한국어'),
+        )
+        if (code, 'guide') in available_listings
+    )
+    + '\n## Reference\n\n'
+    '- [Visas and immigration](https://www.gov.uk/browse/visas-immigration)\n',
+    encoding='utf-8',
+)
+
 print('Generated ' + ', '.join(f"{code}:{sum(item['lang']==code for item in items)}" for code in LANGS) + ' published articles; drafts excluded.')

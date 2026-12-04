@@ -1,6 +1,6 @@
 # 【英国配偶者ビザ】Stratovisaの使い方と料金を解説｜書類準備をアプリで進める方法
 
-> 出典: UK VISA FOLIO | 正規記事: https://ukvisafolio.com/articles/2026-11-04-stratovisa.html
+> 出典: UK VISA FOLIO | 正規記事: https://ukvisafolio.com/articles/2026-11-04-stratovisa
 > 公開日: 2026-11-03
 > 記事の説明: 英国配偶者ビザの書類準備に使えるStratovisaの使い方と最新料金を解説。無料で始める方法、必要書類の整理、AIによる説明文作成、ZIP出力、割引コード、正式申請まで紹介します。
 
@@ -271,4 +271,4 @@ Stratovisaは、英国配偶者ビザの書類を整理するためのオンラ�
 
 ---
 英国ビザ制度は変更される場合があります。申請前に英国政府の最新情報を確認してください。
-HTML版: https://ukvisafolio.com/articles/2026-11-04-stratovisa.html
+HTML版: https://ukvisafolio.com/articles/2026-11-04-stratovisa
