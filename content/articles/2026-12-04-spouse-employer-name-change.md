@@ -54,7 +54,17 @@ source_url: https://www.gov.uk/guidance/immigration-rules/immigration-rules-appe
 
 Stratovisaの無料チェックリストでは、給与明細・銀行明細・雇用主の書面を分けて整理できます。たとえば、4月分は照合済み、5月分は振込名義を確認中、雇用証明書は人事からの回答待ち、と作業を区切れます。StratovisaはGOV.UKの公開案内に基づくビザ書類作成ソフトです。申請内容は本人が確認して提出し、審査はHome Officeが行います。雇用主の変更が経済要件にどう関わるかなど、個別の判断が必要な場合は、IAA登録のアドバイザーやソリシターに相談できます。
 
-[日本在住の方向けの無料チェックリストを開く（TABIDACHI）](https://stratovisa.com/ja/family?ref=TABIDACHI)
+給与明細・銀行明細・雇用証明書が別々に届いたら、StratovisaのFamilyチェックリストで該当する項目に分けて整理できます。まず手元にある月の明細を入れ、人事への確認が残る月や、まだ届いていない雇用証明書を見分けるところから始められます。
+
+[[STRATOVISA_OFFER]]
+## Stratovisaのサービス料金が35％OFFになる紹介コード
+
+日本在住の方向けの紹介コードは **TABIDACHI（旅立ち）** です。まず無料チェックリストを開き、手元の資料と次に集める資料を整理できます。
+
+[紹介コード付きで無料チェックリストを始める](https://stratovisa.com/ja/family?ref=TABIDACHI)
+
+完成パッケージなどの有料機能を使う場合は、お支払い前にコード **TABIDACHI** と、Stratovisaのサービス料金への35％OFFの反映をご確認ください。チェックリストと書類整理は無料で、カード登録は不要です。英国政府のビザ申請料とIHSは割引対象外です。
+[[/STRATOVISA_OFFER]]
 
 ## よくある質問
 
