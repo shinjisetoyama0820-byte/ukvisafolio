@@ -167,20 +167,34 @@ def add_currency_converter(markdown_html, lang='ja'):
 def new_badge(timestamp, label):
     return f'<span class="new-badge" data-new-since="{esc(timestamp)}" aria-label="{esc(label)}">NEW</span>' if timestamp else ''
 
-OFFER_BLOCK = re.compile(r'^\[\[STRATOVISA_OFFER\]\][ \t]*\n(.*?)^\[\[/STRATOVISA_OFFER\]\][ \t]*(?:\n|$)', re.M | re.S)
-
-
-def render_article_body(body, lang):
-    parts = OFFER_BLOCK.split(body)
-    rendered = []
-    for index, part in enumerate(parts):
-        markup = mistune.html(html.escape(part))
-        if index % 2:
-            markup = f'<section class="stratovisa-offer">{markup}</section>'
-        rendered.append(markup)
-    return add_currency_converter(''.join(rendered), lang)
-
-
+OFFER_BLOCK = re.compile(r'^\[\[STRATOVISA_OFFER\]\][ \t]*\n(.*?)^\[\[/STRATOVISA_OFFER\]\][ \t]*(?:\n|$)', re.M | re.S)
+
+
+
+
+
+def render_article_body(body, lang):
+
+    parts = OFFER_BLOCK.split(body)
+
+    rendered = []
+
+    for index, part in enumerate(parts):
+
+        markup = mistune.html(html.escape(part))
+
+        if index % 2:
+
+            markup = f'<section class="stratovisa-offer">{markup}</section>'
+
+        rendered.append(markup)
+
+    return add_currency_converter(''.join(rendered), lang)
+
+
+
+
+
 SITE_STYLE = r"""
 :root{color-scheme:light;--navy:#102b47;--ink:#233448;--gold:#b18a4c;--line:#dce4ea;--muted:#5c6b7a}
 *{box-sizing:border-box}body{margin:0;font:16px/1.85 system-ui,-apple-system,"Hiragino Kaku Gothic ProN","Noto Sans JP",sans-serif;background:#f5f7fa;color:var(--ink)}
@@ -793,7 +807,11 @@ existing = redirect_file.read_text(encoding='utf-8') if redirect_file.exists() e
 start = '# BEGIN UKVF GENERATED REDIRECTS'
 end = '# END UKVF GENERATED REDIRECTS'
 existing = re.sub(rf'(?ms)^{start}\n.*?^{end}\n?', '', existing).rstrip()
-rules = '\n'.join(f'{old} {new} {status}' for old, (new, status) in sorted(redirects.items()))
+rules = '\n'.join(
+    f'{alias} {new} {status}'
+    for old, (new, status) in sorted(redirects.items())
+    for alias in (old, old + '.html')
+)
 redirect_file.write_text(f'{start}\n{rules}\n{end}\n{existing}\n', encoding='utf-8')
 
 (ROOT / 'llms.txt').write_text(
