@@ -22,9 +22,9 @@ Suppose the venue cancels your May wedding and offers a date in July. The origin
 
 Start a timeline with the expiry date shown on your eVisa, the original wedding date, the date you learnt of the change and the proposed new date. Record any outstanding booking or registration steps. If permission is close to expiring, you can bring the timeline and the relevant documents to a [registered immigration adviser](https://www.gov.uk/find-an-immigration-adviser).
 
-## Organise your documents for a later partner application
+## Use Stratovisa to organise wedding postponement records and marriage documents
 
-When preparing a partner application after marriage, use Stratovisa’s family visa checklist to keep the final marriage certificate separate from the earlier postponement records. Keep originals and translations together and see which items are still outstanding. Stratovisa is a document organiser and does not assess eligibility or whether a reason will be accepted.
+When preparing a partner application after marriage, use **Stratovisa’s family visa checklist** to keep the final marriage certificate separate from the earlier postponement records. Keep originals and translations together and see which items are still outstanding. Stratovisa is a document organiser and does not assess eligibility or whether a reason will be accepted.
 
 [[STRATOVISA_OFFER]]
 Use [`ISSHONI`](https://stratovisa.com/ja/signup?ref=ISSHONI) before paying for 35% off Stratovisa service fees in the UK. The discount excludes UK government application fees and the immigration health surcharge.

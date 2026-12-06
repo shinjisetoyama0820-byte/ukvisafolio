@@ -37,7 +37,7 @@ For example, the final order may show your previous surname while your passport 
 
 ## Organise your divorce evidence with Stratovisa
 
-Use the Stratovisa checklist to keep the final record, any name-change evidence and certified translation together. You can see which documents are ready and which copies you still need to request.
+Use the **Stratovisa checklist** to keep the final record, any name-change evidence and certified translation together. You can see which documents are ready and which copies you still need to request.
 
 [[STRATOVISA_OFFER]]
 
