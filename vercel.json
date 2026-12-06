@@ -202,5 +202,7 @@
       "destination": "/zh-tw/articles",
       "statusCode": 302
     }
-  ]
+  ],
+  "buildCommand": "uv run --no-project --with-requirements requirements.txt python scripts/build_articles.py && python scripts/stage_vercel.py",
+  "outputDirectory": "out"
 }
