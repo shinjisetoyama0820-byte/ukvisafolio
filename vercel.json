@@ -1,0 +1,206 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "cleanUrls": true,
+  "redirects": [
+    {
+      "source": "/articles/2026",
+      "destination": "/articles/2026-10-25-spouse-documents-japan",
+      "statusCode": 301
+    },
+    {
+      "source": "/articles/2026-1",
+      "destination": "/articles/2026-10-27-spouse-diy-options",
+      "statusCode": 301
+    },
+    {
+      "source": "/articles/2026-11-01-",
+      "destination": "/articles/2026-11-01-spouse-bank-balance-evidence",
+      "statusCode": 301
+    },
+    {
+      "source": "/articles/2026-11-04-",
+      "destination": "/articles/2026-11-04-spouse-application-steps",
+      "statusCode": 301
+    },
+    {
+      "source": "/articles/2026-11-17-fiance-six-month-timeline-draft",
+      "destination": "/articles/2026-11-17-fiance-six-month-timeline",
+      "statusCode": 301
+    },
+    {
+      "source": "/articles/2026-11-17-spouse-accommodation-draft",
+      "destination": "/articles/2026-11-17-spouse-accommodation",
+      "statusCode": 301
+    },
+    {
+      "source": "/articles/2026-11-17-spouse-application-guide-draft",
+      "destination": "/articles/2026-11-17-spouse-application-guide",
+      "statusCode": 301
+    },
+    {
+      "source": "/articles/2026-11-17-spouse-diy-preparation-draft",
+      "destination": "/articles/2026-11-17-spouse-diy-preparation",
+      "statusCode": 301
+    },
+    {
+      "source": "/articles/2026-11-17-spouse-working-after-grant-draft",
+      "destination": "/articles/2026-11-17-spouse-working-after-grant",
+      "statusCode": 301
+    },
+    {
+      "source": "/articles/2026-11-18-fiance-marriage-delay-extension-draft",
+      "destination": "/articles/2026-11-18-fiance-marriage-delay-extension",
+      "statusCode": 301
+    },
+    {
+      "source": "/articles/2026-11-18-fiance-previous-divorce-evidence-draft",
+      "destination": "/articles/2026-11-18-fiance-previous-divorce-evidence",
+      "statusCode": 301
+    },
+    {
+      "source": "/articles/2026-11-18-unmarried-two-years-without-cohabitation-draft",
+      "destination": "/articles/2026-11-18-unmarried-two-years-without-cohabitation",
+      "statusCode": 301
+    },
+    {
+      "source": "/articles/2026-2",
+      "destination": "/articles/2026-10-29-spouse-japanese-civil-documents",
+      "statusCode": 301
+    },
+    {
+      "source": "/articles/2026-3",
+      "destination": "/articles/2026-10-29-spouse-certified-translations",
+      "statusCode": 301
+    },
+    {
+      "source": "/articles/2026-4",
+      "destination": "/articles/2026-10-31-spouse-processing-time",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/articles/2026-11-17-spouse-accommodation-draft",
+      "destination": "/en/articles/2026-11-17-spouse-accommodation",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/articles/2026-11-17-spouse-diy-preparation-draft",
+      "destination": "/en/articles/2026-11-17-spouse-diy-preparation",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/articles/2026-11-18-fiance-marriage-delay-extension-draft",
+      "destination": "/en/articles/2026-11-18-fiance-marriage-delay-extension",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/articles/2026-11-18-fiance-previous-divorce-evidence-draft",
+      "destination": "/en/articles/2026-11-18-fiance-previous-divorce-evidence",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/articles/2026-11-18-unmarried-two-years-without-cohabitation-draft",
+      "destination": "/en/articles/2026-11-18-unmarried-two-years-without-cohabitation",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/visa-news",
+      "destination": "/en/articles",
+      "statusCode": 302
+    },
+    {
+      "source": "/hi/articles/2026-11-17-spouse-accommodation-draft",
+      "destination": "/hi/articles/2026-11-17-spouse-accommodation",
+      "statusCode": 301
+    },
+    {
+      "source": "/hi/articles/2026-11-17-spouse-diy-preparation-draft",
+      "destination": "/hi/articles/2026-11-17-spouse-diy-preparation",
+      "statusCode": 301
+    },
+    {
+      "source": "/hi/articles/2026-11-18-fiance-marriage-delay-extension-draft",
+      "destination": "/hi/articles/2026-11-18-fiance-marriage-delay-extension",
+      "statusCode": 301
+    },
+    {
+      "source": "/hi/articles/2026-11-18-fiance-previous-divorce-evidence-draft",
+      "destination": "/hi/articles/2026-11-18-fiance-previous-divorce-evidence",
+      "statusCode": 301
+    },
+    {
+      "source": "/hi/articles/2026-11-18-unmarried-two-years-without-cohabitation-draft",
+      "destination": "/hi/articles/2026-11-18-unmarried-two-years-without-cohabitation",
+      "statusCode": 301
+    },
+    {
+      "source": "/hi/visa-news",
+      "destination": "/hi/articles",
+      "statusCode": 302
+    },
+    {
+      "source": "/ko/articles/2026-11-17-spouse-accommodation-draft",
+      "destination": "/ko/articles/2026-11-17-spouse-accommodation",
+      "statusCode": 301
+    },
+    {
+      "source": "/ko/articles/2026-11-17-spouse-diy-preparation-draft",
+      "destination": "/ko/articles/2026-11-17-spouse-diy-preparation",
+      "statusCode": 301
+    },
+    {
+      "source": "/ko/articles/2026-11-18-fiance-marriage-delay-extension-draft",
+      "destination": "/ko/articles/2026-11-18-fiance-marriage-delay-extension",
+      "statusCode": 301
+    },
+    {
+      "source": "/ko/articles/2026-11-18-fiance-previous-divorce-evidence-draft",
+      "destination": "/ko/articles/2026-11-18-fiance-previous-divorce-evidence",
+      "statusCode": 301
+    },
+    {
+      "source": "/ko/articles/2026-11-18-unmarried-two-years-without-cohabitation-draft",
+      "destination": "/ko/articles/2026-11-18-unmarried-two-years-without-cohabitation",
+      "statusCode": 301
+    },
+    {
+      "source": "/ko/visa-news",
+      "destination": "/ko/articles",
+      "statusCode": 302
+    },
+    {
+      "source": "/visa-news",
+      "destination": "/articles",
+      "statusCode": 302
+    },
+    {
+      "source": "/zh-tw/articles/2026-11-17-spouse-accommodation-draft",
+      "destination": "/zh-tw/articles/2026-11-17-spouse-accommodation",
+      "statusCode": 301
+    },
+    {
+      "source": "/zh-tw/articles/2026-11-17-spouse-diy-preparation-draft",
+      "destination": "/zh-tw/articles/2026-11-17-spouse-diy-preparation",
+      "statusCode": 301
+    },
+    {
+      "source": "/zh-tw/articles/2026-11-18-fiance-marriage-delay-extension-draft",
+      "destination": "/zh-tw/articles/2026-11-18-fiance-marriage-delay-extension",
+      "statusCode": 301
+    },
+    {
+      "source": "/zh-tw/articles/2026-11-18-fiance-previous-divorce-evidence-draft",
+      "destination": "/zh-tw/articles/2026-11-18-fiance-previous-divorce-evidence",
+      "statusCode": 301
+    },
+    {
+      "source": "/zh-tw/articles/2026-11-18-unmarried-two-years-without-cohabitation-draft",
+      "destination": "/zh-tw/articles/2026-11-18-unmarried-two-years-without-cohabitation",
+      "statusCode": 301
+    },
+    {
+      "source": "/zh-tw/visa-news",
+      "destination": "/zh-tw/articles",
+      "statusCode": 302
+    }
+  ]
+}
