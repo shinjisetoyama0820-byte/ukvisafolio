@@ -1,7 +1,8 @@
 ---
 title: "英國未婚伴侶簽證申請永居（ILR）｜搬家前後的同居證明怎麼整理？"
 date: "2026-12-09"
-status: draft
+status: published
+editorial_extra_publication: true
 category: guide
 lang: zh-tw
 description: "準備英國家庭簽證五年路線的永居申請時，從上次獲准居留的日期整理共同住址，核對租約、帳單及銀行對帳單。"

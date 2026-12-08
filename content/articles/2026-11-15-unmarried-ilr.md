@@ -1,7 +1,8 @@
 ---
 title: "【英国未婚パートナービザ】永住申請（ILR）で同居をどう示す？引っ越し前後の書類の整理"
 date: "2026-12-09"
-status: draft
+status: published
+editorial_extra_publication: true
 category: guide
 lang: ja
 description: "未婚パートナーとして英国に住み、5年ルートの永住申請を準備する方へ。前回の許可日と住所の履歴を照合し、引っ越し前後の同居記録を整理します。"

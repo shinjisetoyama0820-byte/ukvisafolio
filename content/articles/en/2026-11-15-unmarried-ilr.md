@@ -1,7 +1,8 @@
 ---
 title: "UK unmarried partner ILR after moving house: how to organise your cohabitation evidence"
 date: "2026-12-09"
-status: draft
+status: published
+editorial_extra_publication: true
 category: guide
 lang: en
 description: "Applying for settlement on the five-year family route as an unmarried partner? Match your last grant to your shared addresses, tenancy dates and bills."

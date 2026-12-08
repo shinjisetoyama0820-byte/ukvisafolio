@@ -1,7 +1,8 @@
 ---
 title: "영국 미혼 파트너 비자 영주권 신청, 이사 전후 동거 증빙은 어떻게 준비할까?"
 date: "2026-12-09"
-status: draft
+status: published
+editorial_extra_publication: true
 category: guide
 lang: ko
 description: "영국 가족 비자 5년 경로로 영주권을 준비할 때 최근 허가일부터 주소 이력을 정리하고 임대차계약서와 고지서의 이름, 주소, 기간을 대조하는 방법입니다."

@@ -1,7 +1,8 @@
 ---
 title: "यूके में अविवाहित पार्टनर का ILR: घर बदलने पर साथ रहने के दस्तावेज़ कैसे जुटाएँ?"
 date: "2026-12-09"
-status: draft
+status: published
+editorial_extra_publication: true
 category: guide
 lang: hi
 description: "फ़ैमिली वीज़ा के 5 साल वाले रूट पर ILR की तैयारी में पिछली अनुमति, पुराने और नए पते, किराये के समझौते और बिलों की तारीख़ें मिलाएँ।"
