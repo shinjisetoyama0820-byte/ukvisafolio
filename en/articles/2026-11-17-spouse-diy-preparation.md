@@ -101,7 +101,7 @@ Use the link to apply the code automatically when you sign up. If you type it, u
 
 **The saving applies to Stratovisa’s paid service fee.** UK government visa fees and the immigration health surcharge are excluded.
 
-Stratovisa is a document-organisation tool and is not an immigration adviser. It does not decide whether you qualify, and it does not give immigration advice. Document requirements follow published GOV.UK guidance. It is not a partner of the UK government or UKVI.
+Stratovisa is a document-organisation tool. Document requirements follow published GOV.UK guidance. It is not a partner of the UK government or UKVI.
 
 
 ## Official source

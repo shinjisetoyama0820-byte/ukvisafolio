@@ -73,7 +73,7 @@ The checklist and the work (questions, uploads, personal statement) are free, an
 
 Seeing how far the documents have come, on one screen, is the set of features above. When you register, the code below is available.
 
-Stratovisa is a document-organisation tool, not an immigration adviser. It does not assess eligibility or give immigration advice. Document requirements follow published GOV.UK guidance. Not affiliated with the UK government or UKVI.
+Stratovisa is a document-organisation tool. Document requirements follow published GOV.UK guidance. Not affiliated with the UK government or UKVI.
 
 [[STRATOVISA_OFFER]]
 

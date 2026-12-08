@@ -58,7 +58,7 @@ UK fiance visa financial requirement 不會因為儀式還沒舉行就改到以�
 
 Stratovisa 會在你回答問題後，把不適用的文件從清單拿掉，檢查上傳檔案的格式和大小，並能做出 cover letter 和 Personal statement。Family 申請可以把 LINE 或 WhatsApp 的紀錄整理成帶日期的記錄，再收成一個 ZIP。檢查清單和作業免費，不需要信用卡。完成的套件是這張簽證的一次性付費。整理的是薪資單那一套。沒有一個畫面會決定收入是否達到那個數字。
 
-Stratovisa 是整理文件的工具，不是移民顧問。它不判斷申請資格，也不提供移民建議。文件要件遵循已公開的 GOV.UK 指引。與英國政府或 UKVI 沒有關係。
+Stratovisa 是整理文件的工具。它文件要件遵循已公開的 GOV.UK 指引。與英國政府或 UKVI 沒有關係。
 
 ### 給在台灣的讀者
 

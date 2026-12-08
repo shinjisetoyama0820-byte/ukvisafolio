@@ -80,7 +80,7 @@ Open the link and the code is applied. You can also type ISSHONI in the field th
 
 The 35% applies to Stratovisa’s service fee only. It does not apply to UK government visa fees or to the immigration health surcharge (IHS).
 
-Stratovisa is a document-organisation tool, not an immigration adviser. It does not assess eligibility or give immigration advice. Document requirements follow published GOV.UK guidance. Not affiliated with the UK government or UKVI.
+Stratovisa is a document-organisation tool. Document requirements follow published GOV.UK guidance. Not affiliated with the UK government or UKVI.
 
 [[/STRATOVISA_OFFER]]
 

@@ -12,7 +12,6 @@ LANGS = {
         'source_missing': '公式情報へのリンクは未設定です。公開前に一次情報を確認してください。',
         'change_notice': 'ビザ制度は変更される場合があります。申請前に英国政府の最新情報を確認してください。',
         'footer': 'UK VISA FOLIO. 英国ビザ申請に役立つ情報を分かりやすく。',
-        'disclaimer': 'Stratovisa は書類整理ツールであり、移民アドバイザーではありません。申請資格の判断や移民に関する助言は行いません。書類の要件はすべて GOV.UK の公開ガイダンスに基づいています。',
         'kind_news': '制度変更・最新情報',
         'kind_guide': '申請ガイド',
         'read': '記事を読む →',
@@ -47,7 +46,6 @@ LANGS = {
         'source_missing': 'A link to the official page has not been added yet.',
         'change_notice': 'Visa rules can change. Check the latest UK government information before you apply.',
         'footer': 'UK VISA FOLIO. Plain-language information for preparing a UK visa application.',
-        'disclaimer': 'Stratovisa is a document-organisation tool and is not an immigration adviser. It does not decide whether you qualify, and it does not give immigration advice. Document requirements follow published GOV.UK guidance.',
         'kind_news': 'Rule changes and updates',
         'kind_guide': 'Application guide',
         'read': 'Read the article →',
@@ -82,7 +80,6 @@ LANGS = {
         'source_missing': 'आधिकारिक पृष्ठ की लिंक अभी नहीं जोड़ी गई है।',
         'change_notice': 'वीज़ा के नियम बदल सकते हैं। आवेदन से पहले यूके सरकार की ताज़ा जानकारी देखें।',
         'footer': 'UK VISA FOLIO. यूके वीज़ा की तैयारी के लिए सरल जानकारी।',
-        'disclaimer': 'Stratovisa दस्तावेज़ व्यवस्थित करने का टूल है। यह आप्रवासन सलाहकार नहीं है। यह पात्रता तय नहीं करता और आप्रवासन सलाह नहीं देता। दस्तावेज़ों की शर्तें GOV.UK की सार्वजनिक गाइड पर आधारित हैं।',
         'kind_news': 'नियमों में बदलाव',
         'kind_guide': 'आवेदन गाइड',
         'read': 'लेख पढ़ें →',
@@ -127,7 +124,7 @@ def alt_links(pairs):
 
 def layout(lang, title, desc, body, canonical, page_class, alt_html, crumb):
     ui = LANGS[lang]
-    return f'''<!doctype html><html lang="{lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{esc(title)} | UK VISA FOLIO</title><meta name="description" content="{esc(desc)}"><link rel="canonical" href="{esc(canonical)}">{alt_html}<script src="/assets/site.js?v=20261115" defer></script><style>{SITE_STYLE}</style>{NEW_ASSETS}</head><body><header class="site-header"><div class="site-header-inner"><a class="brand" href="{href(lang, '')}">UK VISA FOLIO</a><nav class="site-nav" aria-label="{esc(ui['nav_label'])}"><a href="{href(lang, '')}">{esc(ui['nav_home'])}</a><a href="{href(lang, 'visa-news.html')}">NEWS</a><a href="{href(lang, 'articles.html')}">{esc(ui['nav_guides'])}</a></nav>{SWITCH}</div></header><div class="page-wrap"><main class="page-surface {esc(page_class)}"><nav class="breadcrumb" aria-label="{esc(ui['crumb'])}">{crumb}</nav>{body}</main></div><footer class="site-footer">{esc(ui['footer'])}<br>{esc(ui['disclaimer'])}</footer></body></html>'''
+    return f'''<!doctype html><html lang="{lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{esc(title)} | UK VISA FOLIO</title><meta name="description" content="{esc(desc)}"><link rel="canonical" href="{esc(canonical)}">{alt_html}<script src="/assets/site.js?v=20261115" defer></script><style>{SITE_STYLE}</style>{NEW_ASSETS}</head><body><header class="site-header"><div class="site-header-inner"><a class="brand" href="{href(lang, '')}">UK VISA FOLIO</a><nav class="site-nav" aria-label="{esc(ui['nav_label'])}"><a href="{href(lang, '')}">{esc(ui['nav_home'])}</a><a href="{href(lang, 'visa-news.html')}">NEWS</a><a href="{href(lang, 'articles.html')}">{esc(ui['nav_guides'])}</a></nav>{SWITCH}</div></header><div class="page-wrap"><main class="page-surface {esc(page_class)}"><nav class="breadcrumb" aria-label="{esc(ui['crumb'])}">{crumb}</nav>{body}</main></div><footer class="site-footer">{esc(ui['footer'])}</footer></body></html>'''
 
 def clean_output(path):
     path.mkdir(parents=True, exist_ok=True)

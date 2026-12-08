@@ -99,7 +99,7 @@
 
 - 準備済み・未準備の書類を確認する
 
-- 整理した書類一式をダウンロードする自分で一つずつ書類を管理することもできますが、準備の進み具合をまとめて確認したい方は、こうしたツールを利用する方法もあります。※Stratovisaは書類整理のためのサービスです。ビザの申請資格の判断や移民法上の助言は行わず、英国政府・UKVIとも提携していません。## Stratovisa 35％OFFキャンペーン英国ビザの書類準備を始める方に向けて、Stratovisaのサービス料金が**35％OFFになる紹介コード**をご案内しています。お住まいの国に合わせて、次のコードをご利用ください。### 日本在住の方**紹介コード：TABIDACHI（旅立ち）**[35％OFFでStratovisaに登録する]([https://stratovisa.com/ja/signup?ref=TABIDACHI)###](https://stratovisa.com/ja/signup?ref=TABIDACHI)###) 英国在住の方**紹介コード：ISSHONI（一緒に）**[35％OFFでStratovisaに登録する]([https://stratovisa.com/ja/signup?ref=ISSHONI)###](https://stratovisa.com/ja/signup?ref=ISSHONI)###) 紹介コードの使い方と注意点専用リンクから登録すると、紹介コードが自動的に適用されます。コードを直接入力する場合は、登録画面またはお支払い画面の「紹介コードをお持ちですか？」の欄に入力してください。- 日本在住者は「TABIDACHI」、英国在住者は「ISSHONI」をご利用ください。
+- 整理した書類一式をダウンロードする自分で一つずつ書類を管理することもできますが、準備の進み具合をまとめて確認したい方は、こうしたツールを利用する方法もあります。※Stratovisaは書類整理のためのサービスです。英国政府・UKVIとも提携していません。## Stratovisa 35％OFFキャンペーン英国ビザの書類準備を始める方に向けて、Stratovisaのサービス料金が**35％OFFになる紹介コード**をご案内しています。お住まいの国に合わせて、次のコードをご利用ください。### 日本在住の方**紹介コード：TABIDACHI（旅立ち）**[35％OFFでStratovisaに登録する]([https://stratovisa.com/ja/signup?ref=TABIDACHI)###](https://stratovisa.com/ja/signup?ref=TABIDACHI)###) 英国在住の方**紹介コード：ISSHONI（一緒に）**[35％OFFでStratovisaに登録する]([https://stratovisa.com/ja/signup?ref=ISSHONI)###](https://stratovisa.com/ja/signup?ref=ISSHONI)###) 紹介コードの使い方と注意点専用リンクから登録すると、紹介コードが自動的に適用されます。コードを直接入力する場合は、登録画面またはお支払い画面の「紹介コードをお持ちですか？」の欄に入力してください。- 日本在住者は「TABIDACHI」、英国在住者は「ISSHONI」をご利用ください。
 
 - 登録後でも、お支払い前であればコードを追加できます。
 

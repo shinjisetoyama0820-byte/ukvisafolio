@@ -54,7 +54,7 @@ keyword: "UK fiancé visa immigration health surcharge"
 
 Stratovisa 在你回答問題之後拿掉無關的文件，檢查上傳檔案的格式與大小，並可以準備封面信和 personal statement。Family 可以把 LINE 或 WhatsApp 的紀錄做成帶日期的記錄，檔案可以收成一個 ZIP。檢查清單和作業免費，不需要卡片。完成的包裹是這個簽證的一次付費。能不能接受診療，在這一頁之外。
 
-Stratovisa 是文件整理工具，不是移民顧問。它不評估申請資格，也不提供移民建議。文件要件依 GOV.UK 公開的指引。與英國政府或 UKVI 沒有關係。
+Stratovisa 是文件整理工具。它文件要件依 GOV.UK 公開的指引。與英國政府或 UKVI 沒有關係。
 
 [[STRATOVISA_OFFER]]
 

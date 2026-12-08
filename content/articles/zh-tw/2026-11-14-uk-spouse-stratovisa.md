@@ -73,7 +73,7 @@ keyword: "UK spouse visa documents"
 
 在同一個畫面上看文件走到哪一步，就是上面那些功能。註冊時可以用下面的代碼。
 
-Stratovisa 是文件整理工具，不是移民顧問。它不評估申請資格，也不提供移民建議。文件要件依 GOV.UK 公開的指引。與英國政府或 UKVI 沒有關係。
+Stratovisa 是文件整理工具。它文件要件依 GOV.UK 公開的指引。與英國政府或 UKVI 沒有關係。
 
 [[STRATOVISA_OFFER]]
 

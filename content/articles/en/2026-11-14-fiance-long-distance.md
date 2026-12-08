@@ -70,7 +70,7 @@ Opening the link applies the code. You can also type it into the "referral code"
 
 The 35% applies to the Stratovisa service fee only. It does not apply to the UK government visa fee or the IHS.
 
-Stratovisa is a document-organisation tool, not an immigration adviser. It does not assess eligibility or give immigration advice. Document requirements follow published GOV.UK guidance. Not affiliated with the UK government or UKVI.
+Stratovisa is a document-organisation tool. Document requirements follow published GOV.UK guidance. Not affiliated with the UK government or UKVI.
 
 [[/STRATOVISA_OFFER]]
 

@@ -54,7 +54,7 @@ The test date, the 12-week decision, and the travel date are separate. If you mo
 
 Stratovisa removes documents that do not apply once you answer its questions, checks the format and size of files you upload, and can produce a cover letter and a Personal statement. For a Family application it can turn LINE or WhatsApp history into dated records, then pack the file into one ZIP. The checklist and the work are free, and you do not need a card. The finished package is a one-off payment for this visa. What you organise is the bundle of certificates. There is no screen that decides whether the English level is enough.
 
-Stratovisa is a document-organisation tool, not an immigration adviser. It does not assess eligibility or give immigration advice. Document requirements follow published GOV.UK guidance. Not affiliated with the UK government or UKVI.
+Stratovisa is a document-organisation tool. Document requirements follow published GOV.UK guidance. Not affiliated with the UK government or UKVI.
 
 ### A code for readers in the UK
 

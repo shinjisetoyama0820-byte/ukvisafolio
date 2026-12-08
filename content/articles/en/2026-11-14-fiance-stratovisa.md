@@ -57,7 +57,7 @@ The checklist and the work do not need a card. The finished pack is a one-off pa
 
 The plan, the translation, the statements and the test arrive in different weeks. Marking only what has come back makes it harder to build the ZIP while an item is still empty.
 
-Stratovisa is a document-organisation tool, not an immigration adviser. It does not assess eligibility or give immigration advice. Document requirements follow published GOV.UK guidance. Not affiliated with the UK government or UKVI.
+Stratovisa is a document-organisation tool. Document requirements follow published GOV.UK guidance. Not affiliated with the UK government or UKVI.
 
 [[STRATOVISA_OFFER]]
 

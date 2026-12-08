@@ -50,7 +50,7 @@ If a job-offer email sits in the same folder as the papers for the wedding, the 
 
 Stratovisa removes documents that do not apply once you answer its questions, checks the format and size of files you upload, and can produce a cover letter and a Personal statement. For a Family application it can turn LINE or WhatsApp history into dated records, then pack the file into one ZIP. The checklist and the work are free, and you do not need a card. The finished package is a one-off payment for this visa. What it lines up are the documents for the application. It has no screen that decides whether someone may take a job.
 
-Stratovisa is a document-organisation tool, not an immigration adviser. It does not assess eligibility or give immigration advice. Document requirements follow published GOV.UK guidance. Not affiliated with the UK government or UKVI.
+Stratovisa is a document-organisation tool. Document requirements follow published GOV.UK guidance. Not affiliated with the UK government or UKVI.
 
 ### A code for readers in the UK
 

@@ -92,7 +92,7 @@ The saving is 35% off the Stratovisa service fee. It does not cover UK governmen
 
 For a reader in the UK, the code is [ISSHONI](https://stratovisa.com/ja/signup?ref=ISSHONI).
 
-Stratovisa is a document-organisation tool and is not an immigration adviser. It does not assess eligibility or give immigration advice. Document requirements follow published GOV.UK guidance. Not affiliated with the UK government or UKVI.
+Stratovisa is a document-organisation tool. Document requirements follow published GOV.UK guidance. Not affiliated with the UK government or UKVI.
 
 ## Frequently asked questions
 

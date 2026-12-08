@@ -72,7 +72,7 @@ Stratovisa 會依你的回答拿掉清單上無關的文件，檢查上傳檔案
 
 65折（省 35%）只適用於 Stratovisa 的服務費。不包括英國政府的簽證費和 IHS。
 
-Stratovisa 是文件整理工具，不是移民顧問。它不評估申請資格，也不提供移民建議。文件要求依循已公開的 GOV.UK 指引。與英國政府或 UKVI 沒有關係。
+Stratovisa 是文件整理工具。它文件要求依循已公開的 GOV.UK 指引。與英國政府或 UKVI 沒有關係。
 
 [[/STRATOVISA_OFFER]]
 

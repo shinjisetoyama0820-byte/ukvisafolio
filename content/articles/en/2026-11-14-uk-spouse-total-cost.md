@@ -68,7 +68,7 @@ The application fee paid to the government, and the translation or test fee you 
 
 Stratovisa drops documents that the answers show are unrelated, checks the format and size of files you upload, and can prepare a cover letter and a personal statement. For Family, it can turn a LINE or WhatsApp history into dated records, and put the file into one ZIP. The checklist and the work are free, and no card is required. The finished pack is a one-off payment for this visa.
 
-Stratovisa is a document-organisation tool, not an immigration adviser. It does not assess eligibility or give immigration advice. Document requirements follow published GOV.UK guidance. Not affiliated with the UK government or UKVI.
+Stratovisa is a document-organisation tool. Document requirements follow published GOV.UK guidance. Not affiliated with the UK government or UKVI.
 
 [[STRATOVISA_OFFER]]
 

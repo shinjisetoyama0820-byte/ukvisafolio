@@ -54,7 +54,7 @@ The £0 application and the application after the ceremony, which has an IHS, ar
 
 Stratovisa drops documents that do not relate once you answer the questions, checks the format and size of an uploaded file, and can prepare a cover letter and a personal statement. On Family, a LINE or WhatsApp history can be set out as a dated record, and the files can be packed into one ZIP. The checklist and the work are free, and no card is required. The finished pack is a one-off payment for this visa. Whether treatment is available sits outside this page.
 
-Stratovisa is a document-organisation tool, not an immigration adviser. It does not assess eligibility or give immigration advice. Document requirements follow published GOV.UK guidance. Not affiliated with the UK government or UKVI.
+Stratovisa is a document-organisation tool. Document requirements follow published GOV.UK guidance. Not affiliated with the UK government or UKVI.
 
 [[STRATOVISA_OFFER]]
 

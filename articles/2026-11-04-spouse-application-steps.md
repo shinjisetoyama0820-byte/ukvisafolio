@@ -151,7 +151,6 @@ UK VISA FOLIOでは、必要書類、銀行明細、英語試験、戸籍謄本�
 
 [https://www.gov.uk/uk-family-visa/after-you-apply](https://www.gov.uk/uk-family-visa/after-you-apply)
 
-※本記事は一般的な情報提供であり、個別の移民法上の助言ではありません。
 
 ---
 英国ビザ制度は変更される場合があります。申請前に英国政府の最新情報を確認してください。

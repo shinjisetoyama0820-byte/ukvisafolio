@@ -235,7 +235,6 @@ TEXT = {
 "申請予定のビザに対応しているか": ("Whether it covers the visa you plan to apply for", "क्या यह उस वीज़ा को कवर करता है जिसके लिए आप आवेदन करना चाहते हैं"),
 "必要な機能・言語が提供されているか": ("Whether the features and language you want are available", "जो सुविधा और भाषा आप चाहते हैं, वह उपलब्ध है या नहीं"),
 "どの作業まで支援されるか": ("Which tasks it helps with", "यह किन कामों में मदद करता है"),
-"法的助言や申請代行を含むかどうか": ("Whether it includes legal advice or submitting the application for you", "क्या इसमें कानूनी सलाह या आपकी तरफ़ से आवेदन जमा करना शामिल है"),
 "Stratovisa公式サイトで確認する ↗": ("Check on the Stratovisa site ↗", "Stratovisa की साइट पर देखें ↗"),
 "UK VISA FOLIOはStratovisaへの送客を目的とする情報メディアです。公式サービスそのものではありません。": ("UK VISA FOLIO is an information site that introduces people to Stratovisa. It is not the service itself.", "UK VISA FOLIO एक जानकारी साइट है, जो लोगों को Stratovisa तक पहुँचाती है। यह सेवा खुद नहीं है।"),
 "配偶者・家族ビザのイメージ写真": ("Photo suggesting a spouse or family visa", "जीवनसाथी या परिवार वीज़ा का चित्र"),
