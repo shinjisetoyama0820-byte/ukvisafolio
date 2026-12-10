@@ -1,7 +1,7 @@
 ---
 title: "英國未婚伴侶簽證要附幾張合照？核對拍攝日期與見面紀錄"
-date: "2026-12-10"
-status: draft
+date: "2026-12-11"
+status: published
 category: guide
 lang: zh-tw
 description: "英國未婚伴侶簽證有規定合照張數嗎？說明怎麼搭配行程、LINE 訊息，以及照片日期不明時如何註記。"
@@ -13,6 +13,7 @@ qa_citation: PASS
 qa_similarity: PASS
 qa_compliance: PASS
 qa_review: AI
+free_publish_topic_date: "2026-12-11"
 ---
 
 GOV.UK 和英國內政部的審查指引都沒有規定英國未婚伴侶簽證的關係佐證照片至少要附幾張。先看每張合照能說明哪一次見面。如果手機裡有很多同一趟旅行的照片，可以先把它們歸在同一次見面，再看看其他時段有哪些紀錄。 [GOV.UK 的關係證明說明](https://www.gov.uk/uk-family-visa/partner-spouse)、[英國內政部審查指引第 7.7 節](https://www.gov.uk/government/publications/family-life-as-a-partner-or-parent-private-life-and-exceptional-circumstance/family-life-as-a-partner-or-parent-and-exceptional-circumstances-accessible#supporting-document-tiers)

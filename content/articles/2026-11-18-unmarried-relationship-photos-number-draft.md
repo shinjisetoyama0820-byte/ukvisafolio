@@ -1,7 +1,7 @@
 ---
 title: "【英国未婚パートナービザ】関係を示す写真は何枚？撮影日が曖昧なときの整理方法"
-date: "2026-12-10"
-status: draft
+date: "2026-12-11"
+status: published
 category: guide
 lang: ja
 description: "未婚パートナービザの写真に公式の最低枚数はある？面会写真と渡航記録の見比べ方、日付の分からない写真の扱いを解説します。"
@@ -13,6 +13,7 @@ qa_citation: PASS
 qa_similarity: PASS
 qa_compliance: PASS
 qa_review: AI
+free_publish_topic_date: "2026-12-11"
 ---
 
 GOV.UKの案内とHome Officeの審査ガイダンスには、英国未婚パートナービザの関係証明に使う写真の最低枚数は示されていません。写真で説明しやすいのは、いつ、どこで二人が会ったかです。たとえば同じ旅行の写真が何枚もあるなら、まずその旅行を一つの出来事としてまとめ、ほかの時期の記録も見渡します。[GOV.UKの関係証明の案内](https://www.gov.uk/uk-family-visa/partner-spouse)、[Home Officeの審査ガイダンス第7.7節](https://www.gov.uk/government/publications/family-life-as-a-partner-or-parent-private-life-and-exceptional-circumstance/family-life-as-a-partner-or-parent-and-exceptional-circumstances-accessible#supporting-document-tiers)

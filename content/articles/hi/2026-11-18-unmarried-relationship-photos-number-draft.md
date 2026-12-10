@@ -1,7 +1,7 @@
 ---
 title: "यूके अनमैरिड पार्टनर वीज़ा: रिश्ते के सबूत के लिए कितनी फ़ोटो चाहिए?"
-date: "2026-12-10"
-status: draft
+date: "2026-12-11"
+status: published
 category: guide
 lang: hi
 description: "जानें कि फ़ोटो की कोई तय न्यूनतम संख्या है या नहीं, तारीख़ की पुष्टि कैसे करें और फ़ोटो को मुलाक़ात के रिकॉर्ड के साथ कैसे रखें।"
@@ -13,6 +13,7 @@ qa_citation: PASS
 qa_similarity: PASS
 qa_compliance: PASS
 qa_review: AI
+free_publish_topic_date: "2026-12-11"
 ---
 
 यूके अनमैरिड पार्टनर वीज़ा में रिश्ते का सबूत देने के लिए GOV.UK और होम ऑफ़िस की गाइड में फ़ोटो की कोई तय न्यूनतम संख्या नहीं दी गई है। पहले यह देखें कि हर फ़ोटो किस मुलाक़ात को दिखाती है। एक ही यात्रा की कई फ़ोटो हों, तो उन्हें एक मुलाक़ात के तहत रखें और बाकी महीनों के लिए उस समय के रिकॉर्ड देखें। [GOV.UK की गाइड](https://www.gov.uk/uk-family-visa/partner-spouse), [होम ऑफ़िस की गाइड, धारा 7.7](https://www.gov.uk/government/publications/family-life-as-a-partner-or-parent-private-life-and-exceptional-circumstance/family-life-as-a-partner-or-parent-and-exceptional-circumstances-accessible#supporting-document-tiers)

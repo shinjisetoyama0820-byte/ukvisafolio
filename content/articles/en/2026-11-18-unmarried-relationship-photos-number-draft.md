@@ -1,7 +1,7 @@
 ---
 title: "UK unmarried partner visa photos: how many should you include?"
-date: "2026-12-10"
-status: draft
+date: "2026-12-11"
+status: published
 category: guide
 lang: en
 description: "Check whether there is a minimum photo count, what to write when the date is uncertain and how photographs fit alongside other relationship evidence."
@@ -13,6 +13,7 @@ qa_citation: PASS
 qa_similarity: PASS
 qa_compliance: PASS
 qa_review: AI
+free_publish_topic_date: "2026-12-11"
 ---
 
 Neither the GOV.UK partner page nor the Home Office family life guidance sets a minimum number of relationship photos for a UK unmarried partner visa. Start with the occasion each picture helps explain. A folder full of photos from one weekend can help show that visit. To understand what happened in other months, look for records from those months. [GOV.UK relationship evidence](https://www.gov.uk/uk-family-visa/partner-spouse), [Home Office guidance, section 7.7](https://www.gov.uk/government/publications/family-life-as-a-partner-or-parent-private-life-and-exceptional-circumstance/family-life-as-a-partner-or-parent-and-exceptional-circumstances-accessible#supporting-document-tiers)

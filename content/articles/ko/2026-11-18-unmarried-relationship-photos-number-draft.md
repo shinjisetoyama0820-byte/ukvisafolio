@@ -1,7 +1,7 @@
 ---
 title: "영국 미혼 파트너 비자, 관계 증빙 사진은 몇 장? 날짜와 방문 기록 맞춰 보기"
-date: "2026-12-10"
-status: draft
+date: "2026-12-11"
+status: published
 category: guide
 lang: ko
 description: "영국 미혼 파트너 비자에 사진을 몇 장 내야 하는지, 촬영일을 모를 때 캡션을 어떻게 적고 방문 기록과 대조하는지 정리했습니다."
@@ -13,6 +13,7 @@ qa_citation: PASS
 qa_similarity: PASS
 qa_compliance: PASS
 qa_review: AI
+free_publish_topic_date: "2026-12-11"
 ---
 
 GOV.UK와 영국 내무부 심사 지침에는 미혼 파트너 비자의 관계 증빙 사진에 정해진 최소 장수가 없습니다. 사진을 정리할 때는 한 번 만났을 때 찍은 사진을 여러 장 세기보다, 각 사진이 어떤 만남을 보여 주는지부터 확인하세요. [GOV.UK 관계 증빙 안내](https://www.gov.uk/uk-family-visa/partner-spouse), [영국 내무부 심사 지침 7.7절](https://www.gov.uk/government/publications/family-life-as-a-partner-or-parent-private-life-and-exceptional-circumstance/family-life-as-a-partner-or-parent-and-exceptional-circumstances-accessible#supporting-document-tiers)
