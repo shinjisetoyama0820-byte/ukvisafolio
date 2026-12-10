@@ -38,9 +38,9 @@ Open the Family visa checklist and start with the April pictures under relations
 [[STRATOVISA_OFFER]]
 ## Get 35% off the Stratovisa service fee
 
-**For readers in the UK: ISSHONI**
+**For readers in the UK: SPECIALOFFER**
 
-[Sign up with the ISSHONI code](https://stratovisa.com/ja/signup?ref=ISSHONI)
+Enter SPECIALOFFER in the referral code field at sign-up or before paying.
 
 The checklist and document organisation tools are free, with no card needed. If you choose a paid package, check that the 35% discount is applied before you pay. It applies to the Stratovisa service fee only. UK government application fees and the immigration health surcharge (IHS) are excluded.
 [[/STRATOVISA_OFFER]]

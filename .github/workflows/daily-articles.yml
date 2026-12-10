@@ -63,7 +63,13 @@ jobs:
             else
               html="articles/$relative"
             fi
-            test -f "${html%.md}.html"
+            stem="${html%.md}"
+            html="${stem%-draft}.html"
+            if [[ ! -f "$html" ]]; then
+              printf '::error::Missing generated HTML for %s: %s\n' "$file" "$html"
+              exit 1
+            fi
+            printf 'Verified generated article: %s\n' "$html"
           done
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
