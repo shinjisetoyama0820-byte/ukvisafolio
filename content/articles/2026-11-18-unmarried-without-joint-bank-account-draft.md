@@ -1,7 +1,7 @@
 ---
 title: "【英国未婚パートナービザ】共同口座なしで生活費の分担をどう示す？"
-date: "2026-12-09"
-status: draft
+date: "2026-12-12"
+status: published
 category: guide
 lang: ja
 description: "共同口座がない二人が、家賃の請求書と個人口座の振込・入金明細を照合する方法を解説。現金払い、別居中の記録、経済要件の書類も整理します。"
@@ -13,6 +13,7 @@ qa_citation: PASS
 qa_similarity: PASS
 qa_compliance: PASS
 qa_review: AI
+free_publish_topic_date: "2026-12-12"
 ---
 
 # 【英国未婚パートナービザ】共同口座なしで生活費の分担をどう示す？

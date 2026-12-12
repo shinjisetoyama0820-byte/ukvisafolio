@@ -1,7 +1,7 @@
 ---
 title: "영국 미혼 파트너 비자, 공동계좌 없이 생활비 분담을 어떻게 보여 줄까?"
-date: "2026-12-09"
-status: draft
+date: "2026-12-12"
+status: published
 category: guide
 lang: ko
 description: "공동계좌가 없을 때 월세 청구서와 각자 계좌의 이체 내역을 맞춰 보는 방법을 소개합니다. 따로 산 기간의 기록과 재정 요건 서류도 구분합니다."
@@ -13,6 +13,7 @@ qa_citation: PASS
 qa_similarity: PASS
 qa_compliance: PASS
 qa_review: AI
+free_publish_topic_date: "2026-12-12"
 ---
 
 # 영국 미혼 파트너 비자, 공동계좌 없이 생활비 분담을 어떻게 보여 줄까?

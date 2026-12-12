@@ -1,7 +1,7 @@
 ---
 title: "UK unmarried partner visa without a joint bank account: how to document shared bills"
-date: "2026-12-09"
-status: draft
+date: "2026-12-12"
+status: published
 category: guide
 lang: en
 description: "See how to match rent, bills and reimbursements across separate accounts for a UK unmarried partner visa, and keep relationship evidence apart from income evidence."
@@ -13,6 +13,7 @@ qa_citation: PASS
 qa_similarity: PASS
 qa_compliance: PASS
 qa_review: AI
+free_publish_topic_date: "2026-12-12"
 ---
 
 # UK unmarried partner visa without a joint bank account: how to document shared bills

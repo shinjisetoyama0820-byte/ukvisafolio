@@ -1,7 +1,7 @@
 ---
 title: "英國未婚伴侶簽證沒有共同帳戶，怎麼證明分攤生活費？"
-date: "2026-12-09"
-status: draft
+date: "2026-12-12"
+status: published
 category: guide
 lang: zh-tw
 description: "沒有共同帳戶時，可以從房租帳單、個人帳戶明細和轉帳紀錄著手。用具體例子核對付款、補款與用途，並整理關係及財務證明。"
@@ -13,6 +13,7 @@ qa_citation: PASS
 qa_similarity: PASS
 qa_compliance: PASS
 qa_review: AI
+free_publish_topic_date: "2026-12-12"
 ---
 
 # 英國未婚伴侶簽證沒有共同帳戶，怎麼證明分攤生活費？
