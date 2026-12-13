@@ -1,7 +1,7 @@
 ---
 title: "【英国技能労働者ビザ】審査期間の3週間はいつから？入社日と照らす方法"
 date: "2026-12-13"
-status: draft
+status: published
 category: guide
 lang: ja
 description: "日本から申請する場合、オンライン申請日と指紋登録日が違うときはどちらから数えるのか。CoSの勤務開始日、本人確認の記録、結果通知を順に照合します。"
@@ -13,6 +13,7 @@ qa_citation: PASS
 qa_similarity: PASS
 qa_compliance: PASS
 qa_review: AI
+free_publish_topic_date: "2026-12-13"
 ---
 
 # 【英国技能労働者ビザ】審査期間の3週間はいつから？入社日と照らす方法

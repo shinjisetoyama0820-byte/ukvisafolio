@@ -1,7 +1,7 @@
 ---
 title: "Skilled Worker visa processing time in the UK: when do the 8 weeks start?"
 date: "2026-12-13"
-status: draft
+status: published
 category: guide
 lang: en
 description: "Switching or extending in the UK? Work out which date counts if you applied online before your biometrics appointment, then compare it with the start date on your CoS."
@@ -13,6 +13,7 @@ qa_citation: PASS
 qa_similarity: PASS
 qa_compliance: PASS
 qa_review: AI
+free_publish_topic_date: "2026-12-13"
 ---
 
 # Skilled Worker visa processing time in the UK: when do the 8 weeks start?

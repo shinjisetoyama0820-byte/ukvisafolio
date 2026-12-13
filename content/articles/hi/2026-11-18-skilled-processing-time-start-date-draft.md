@@ -1,7 +1,7 @@
 ---
 title: "यूके स्किल्ड वर्कर वीज़ा में कितना समय लगता है? 3 हफ़्ते कब से गिनें?"
 date: "2026-12-13"
-status: draft
+status: published
 category: guide
 lang: hi
 description: "भारत में ऑनलाइन फ़ॉर्म भरने और बायोमेट्रिक्स देने की तारीखें अलग हों तो किससे गिनें? जानें कि CoS में दर्ज जॉइनिंग डेट तक कितना समय बचता है।"
@@ -13,6 +13,7 @@ qa_citation: PASS
 qa_similarity: PASS
 qa_compliance: PASS
 qa_review: AI
+free_publish_topic_date: "2026-12-13"
 ---
 
 # यूके स्किल्ड वर्कर वीज़ा में कितना समय लगता है? 3 हफ़्ते कब से गिनें?

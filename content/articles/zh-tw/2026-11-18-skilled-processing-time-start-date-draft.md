@@ -1,7 +1,7 @@
 ---
 title: "英國技術工作簽證審核要多久？從台灣申請，3 週從哪天算？"
 date: "2026-12-13"
-status: draft
+status: published
 category: guide
 lang: zh-tw
 description: "線上送件和到簽證申請中心採集指紋相隔好幾天，該從哪天起算？依身分驗證方式找出審核起點，再對照 CoS 上的到職日。"
@@ -13,6 +13,7 @@ qa_citation: PASS
 qa_similarity: PASS
 qa_compliance: PASS
 qa_review: AI
+free_publish_topic_date: "2026-12-13"
 ---
 
 # 英國技術工作簽證審核要多久？從台灣申請，3 週從哪天算？

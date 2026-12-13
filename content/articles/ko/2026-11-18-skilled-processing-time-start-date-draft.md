@@ -1,7 +1,7 @@
 ---
 title: "영국 취업비자(Skilled Worker) 심사 기간 3주, 언제부터 계산하나요?"
 date: "2026-12-13"
-status: draft
+status: published
 category: guide
 lang: ko
 description: "한국에서 신청서를 제출한 날과 지문을 등록한 날이 다르다면 어느 날이 기준일까요? 본인 확인 방식별로 심사 시작일을 짚고 CoS에 적힌 근무 시작일과 비교해 봅니다."
@@ -13,6 +13,7 @@ qa_citation: PASS
 qa_similarity: PASS
 qa_compliance: PASS
 qa_review: AI
+free_publish_topic_date: "2026-12-13"
 ---
 
 # 영국 취업비자(Skilled Worker) 심사 기간 3주, 언제부터 계산하나요?
