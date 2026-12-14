@@ -27,9 +27,11 @@ jobs:
     if: github.ref == 'refs/heads/main' && (vars.FREE_ARTICLE_PUBLISH_ENABLED == 'true' || (github.event_name == 'workflow_dispatch' && inputs.preview))
     runs-on: ubuntu-latest
     timeout-minutes: 45
+    outputs:
+      day: ${{ steps.slot.outputs.day }}
     env:
       PREVIEW: ${{ inputs.preview }}
-      RETRY_ONLY: ${{ inputs.retry_only || github.event.schedule == '5,20,35,50 * * * *' }}
+      RETRY_ONLY: ${{ inputs.retry_only }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -39,6 +41,7 @@ jobs:
           python-version: '3.13'
       - run: python -m pip install -r requirements.txt
       - name: Select reviewed language editions
+        id: slot
         run: |
           options=()
           if [ "$PREVIEW" = true ]; then
@@ -75,3 +78,24 @@ jobs:
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git commit -m 'Publish reviewed UK VISA FOLIO topic'
           git push origin HEAD:main
+
+  verify-live:
+    needs: review-and-publish
+    if: github.event_name == 'schedule' || !inputs.preview
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify five live editions, listings and sitemap
+        env:
+          DAY: ${{ needs.review-and-publish.outputs.day }}
+        run: |
+          cd scripts
+          for attempt in 1 2 3 4 5; do
+            if python3 -c 'import os; from publication_guard import verify; verify(os.environ["DAY"])'; then
+              exit 0
+            fi
+            sleep 30
+          done
+          echo "::error::Could not confirm all five editions for $DAY"
+          exit 1

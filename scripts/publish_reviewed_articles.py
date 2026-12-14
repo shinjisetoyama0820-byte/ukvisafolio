@@ -1,8 +1,9 @@
 """Publish at most one new topic per Japan calendar day."""
 
 import argparse
+import os
 import re
-from datetime import datetime
+from datetime import datetime, timedelta
 
 from publish_daily_articles import COLLECTION, JST, PRIORITY, article_files, official
 
@@ -42,14 +43,17 @@ def choose(records, today, retry_only):
         for path, meta in published if meta.get("free_publish_topic_date")
     }
     drafts = {}
+    publication_date = today.isoformat()
     for path, meta, _ in records:
         language = path.parent.name if path.parent != COLLECTION else meta.get("lang", "ja")
-        if (ready(meta) and (path.stem, language) not in already_published
+        scheduled = str(meta.get("free_publish_topic_date") or meta.get("date"))
+        if path.stem not in active and scheduled != publication_date:
+            continue
+        if (not meta.get("editorial_extra_publication") and ready(meta) and (path.stem, language) not in already_published
                 and (str(meta.get("editorial_id", "")), language) not in existing_ids):
             drafts.setdefault(path.stem, []).append(path)
 
     selected = [(path, active[stem]) for stem, paths in drafts.items() if stem in active for path in paths]
-    publication_date = today.isoformat()
     if retry_only or publication_date in active.values():
         return selected
     candidates = (
@@ -62,6 +66,10 @@ def choose(records, today, retry_only):
     return selected
 
 
+def due_day(current):
+    return current.date() - timedelta(days=int(current.hour < 20))
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--preview", action="store_true")
@@ -69,9 +77,13 @@ def main():
     args = parser.parse_args()
     current = datetime.now(JST)
     records = list(article_files())
-    # Later checks can recover a missed daily run without starting a topic before 20:00 JST.
-    retry_only = args.retry_only and current.hour < 20
-    selected = choose(records, current.date(), retry_only)
+    # A delayed retry before 20:00 JST still belongs to the previous slot.
+    day = due_day(current)
+    if os.getenv("GITHUB_OUTPUT"):
+        with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as output:
+            print(f"day={day}", file=output)
+    selected = choose(records, day, args.retry_only)
+    print(f"Checking publication slot {day}")
     if not selected:
         print("No article is waiting to publish.")
         return
