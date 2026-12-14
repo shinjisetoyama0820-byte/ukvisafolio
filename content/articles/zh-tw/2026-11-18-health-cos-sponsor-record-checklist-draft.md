@@ -1,6 +1,6 @@
 ---
 title: "英國醫療照護工作簽證的 CoS 編號在哪裡？兩個「3 個月」怎麼算？"
-date: "2026-12-15"
+date: "2026-12-14"
 status: published
 category: guide
 lang: zh-tw

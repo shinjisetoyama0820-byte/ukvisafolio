@@ -1,6 +1,6 @@
 ---
 title: "영국 보건·돌봄 종사자 비자 신청에 쓰는 CoS 번호는 어디에 있나요?"
-date: "2026-12-15"
+date: "2026-12-14"
 status: published
 category: guide
 lang: ko

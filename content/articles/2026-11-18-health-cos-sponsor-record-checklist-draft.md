@@ -1,6 +1,6 @@
 ---
 title: "【英国ヘルスケアワークビザ】CoSの番号はどれ？割当日と勤務開始日から申請時期を確認"
-date: "2026-12-15"
+date: "2026-12-14"
 status: published
 category: guide
 lang: ja
