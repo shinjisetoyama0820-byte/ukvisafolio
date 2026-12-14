@@ -1,7 +1,7 @@
 ---
 title: "【英国ヘルスケアワークビザ】CoSの番号はどれ？割当日と勤務開始日から申請時期を確認"
-date: "2026-12-14"
-status: draft
+date: "2026-12-15"
+status: published
 category: guide
 lang: ja
 description: "英国の病院から内定が届いたら、求人番号とCoS参照番号をどう見分ける？ 2つの「3か月」の数え方、雇用契約との照合、生活費支援の確認欄を具体例で解説します。"

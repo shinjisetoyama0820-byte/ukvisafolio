@@ -1,7 +1,7 @@
 ---
 title: "英國醫療照護工作簽證的 CoS 編號在哪裡？兩個「3 個月」怎麼算？"
-date: "2026-12-14"
-status: draft
+date: "2026-12-15"
+status: published
 category: guide
 lang: zh-tw
 description: "收到英國醫院的錄取通知後，如何分辨職缺編號與 CoS 參考編號？用一組日期試算申請時間，再核對合約年薪和雇主的生活費擔保欄位。"

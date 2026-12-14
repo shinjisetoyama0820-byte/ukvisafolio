@@ -1,7 +1,7 @@
 ---
 title: "영국 보건·돌봄 종사자 비자 신청에 쓰는 CoS 번호는 어디에 있나요?"
-date: "2026-12-14"
-status: draft
+date: "2026-12-15"
+status: published
 category: guide
 lang: ko
 description: "영국 병원 채용 공고 번호와 CoS 참조번호를 구분하고, 배정일과 근무 시작일을 기준으로 신청 시기를 계산하는 방법을 예시로 살펴봅니다."

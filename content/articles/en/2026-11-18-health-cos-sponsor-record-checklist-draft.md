@@ -1,7 +1,7 @@
 ---
 title: "Health and Care Worker visa CoS number and dates explained"
-date: "2026-12-14"
-status: draft
+date: "2026-12-15"
+status: published
 category: guide
 lang: en
 description: "Which reference goes on your visa application? Match your CoS to your job offer, work out when you can apply and check whether your sponsor has certified maintenance."
