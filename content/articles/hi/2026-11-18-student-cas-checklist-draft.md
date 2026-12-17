@@ -1,7 +1,7 @@
 ---
 title: "यूके स्टूडेंट वीज़ा के लिए CAS में जमा की गई फ़ीस नहीं दिख रही है तो क्या देखें?"
 date: "2026-12-17"
-status: draft
+status: published
 free_publish_topic_date: "2026-12-17"
 category: guide
 lang: hi

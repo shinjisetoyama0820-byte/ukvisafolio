@@ -1,7 +1,7 @@
 ---
 title: "英國學生簽證的 CAS 沒列出已繳學費，怎麼核對學校收據？"
 date: "2026-12-17"
-status: draft
+status: published
 free_publish_topic_date: "2026-12-17"
 category: guide
 lang: zh-tw

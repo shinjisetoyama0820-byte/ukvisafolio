@@ -1,7 +1,7 @@
 ---
 title: "UK Student visa: what if your CAS is missing a tuition fee payment?"
 date: "2026-12-17"
-status: draft
+status: published
 free_publish_topic_date: "2026-12-17"
 category: guide
 lang: en

@@ -1,7 +1,7 @@
 ---
 title: "영국 학생비자 CAS에 납부한 학비가 빠졌다면 어떤 영수증을 확인할까?"
 date: "2026-12-17"
-status: draft
+status: published
 free_publish_topic_date: "2026-12-17"
 category: guide
 lang: ko
