@@ -781,15 +781,46 @@ for code in LANGS:
             leaf = f'articles/{item["slug"]}.html'
             update_public_html(directory / leaf, code, leaf)
 
+# Fixed pages have no publication date. Their last source revision was
+# 2026-12-09. Keep this baseline stable across rebuilds without Git history.
+static_lastmod = '2026-12-09'
+article_dates = {}
+for item in items:
+    date = iso_date(item['date'])
+    if not date:
+        raise ValueError(f"Missing publication date for {item['slug']}")
+    article_dates[item['lang'], item['slug']] = date
+
 locs = []
 for code in LANGS:
     for leaf in (('', 'articles.html', 'visa-news.html') if code == 'ko' else static_leaves):
         if (ROOT / href(code, leaf or 'index.html').lstrip('/')).is_file():
-            locs.append(absolute(code, leaf))
+            modified = static_lastmod
+            if leaf in ('articles.html', 'visa-news.html'):
+                category = 'news' if leaf == 'visa-news.html' else 'guide'
+                modified = max((article_dates[code, i['slug']] for i in items
+                                if i['lang'] == code and i['category'] == category),
+                               default=static_lastmod)
+            locs.append((absolute(code, leaf), modified))
     for item in items:
         if item['lang'] == code:
-            locs.append(absolute(code, f'articles/{item["slug"]}.html'))
-(ROOT / 'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(f'<url><loc>{esc(loc)}</loc></url>\n' for loc in locs) + '</urlset>\n', encoding='utf-8')
+            locs.append((absolute(code, f'articles/{item["slug"]}.html'), article_dates[code, item['slug']]))
+if len({url for url, _ in locs}) != len(locs):
+    raise ValueError("Duplicate sitemap URL")
+for item in items:
+    code, slug = item['lang'], item['slug']
+    leaf = 'articles/' + slug + '.html'
+    canonical = absolute(code, leaf)
+    article = (ROOT / href(code, leaf).lstrip('/')).read_text(encoding='utf-8')
+    if f'rel="canonical" href="{canonical}"' not in article:
+        raise ValueError(f"Canonical mismatch: {canonical}")
+    if article_dates[code, slug] not in article.partition('<p class="muted">')[2][:120]:
+        raise ValueError(f"Publication date mismatch: {canonical}")
+
+(ROOT / 'sitemap.xml').write_text(
+    '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+    + ''.join(f'<url><loc>{esc(loc)}</loc><lastmod>{date}</lastmod></url>\n' for loc, date in locs)
+    + '</urlset>\n', encoding='utf-8')
 (ROOT / 'robots.txt').write_text('User-agent: *\nAllow: /\nSitemap: https://ukvisafolio.com/sitemap.xml\n', encoding='utf-8')
 # A top-level 404 disables Cloudflare Pages' fallback to the Japanese home page.
 not_found = ROOT / '404.html'
