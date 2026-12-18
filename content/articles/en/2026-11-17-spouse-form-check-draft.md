@@ -1,7 +1,7 @@
 ---
 title: "UK spouse visa application: which pages of my old passports do I copy?"
 date: "2026-12-18"
-status: draft
+status: published
 free_publish_topic_date: "2026-12-18"
 category: guide
 lang: en

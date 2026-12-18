@@ -1,7 +1,7 @@
 ---
 title: "영국 배우자 비자 신청 시 구여권은 어느 면을 복사해야 할까?"
 date: "2026-12-18"
-status: draft
+status: published
 free_publish_topic_date: "2026-12-18"
 category: guide
 lang: ko

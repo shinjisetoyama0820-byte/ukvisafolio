@@ -1,7 +1,7 @@
 ---
 title: "यूके स्पाउस वीज़ा के लिए पुराने पासपोर्ट के किन पन्नों की कॉपी चाहिए?"
 date: "2026-12-18"
-status: draft
+status: published
 free_publish_topic_date: "2026-12-18"
 category: guide
 lang: hi

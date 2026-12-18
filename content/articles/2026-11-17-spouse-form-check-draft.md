@@ -1,7 +1,7 @@
 ---
 title: "【英国配偶者ビザ】旧パスポートはどのページをコピーする？旧姓と申請歴の照合方法"
 date: "2026-12-18"
-status: draft
+status: published
 free_publish_topic_date: "2026-12-18"
 category: guide
 lang: ja

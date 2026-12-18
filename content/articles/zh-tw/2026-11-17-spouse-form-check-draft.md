@@ -1,7 +1,7 @@
 ---
 title: "英國配偶簽證要影印舊護照的哪幾頁？如何核對英文姓名與申請紀錄"
 date: "2026-12-18"
-status: draft
+status: published
 free_publish_topic_date: "2026-12-18"
 category: guide
 lang: zh-tw
