@@ -1,0 +1,32 @@
+name: Same-day publication guard
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'content/articles/**/*.md'
+      - 'content/articles/*.md'
+  schedule:
+    - cron: '12 9 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  actions: write
+
+concurrency:
+  group: ukvf-evening-guard
+  cancel-in-progress: true
+
+jobs:
+  guard:
+    if: github.ref == 'refs/heads/main' && vars.FREE_ARTICLE_PUBLISH_ENABLED == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Wait for 20:00 JST, request publication and verify all editions
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/evening_guard.py
