@@ -1,7 +1,7 @@
 ---
 title: "यूके फ़ियांसे वीज़ा के लिए शादी की योजना कैसे दिखाएँ जब बुकिंग अभी पक्की न हो?"
 date: "2026-12-19"
-status: draft
+status: published
 free_publish_topic_date: "2026-12-19"
 category: guide
 lang: hi

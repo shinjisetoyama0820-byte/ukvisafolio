@@ -1,7 +1,7 @@
 ---
 title: "UK fiancé visa evidence: what does a provisional wedding booking prove?"
 date: "2026-12-19"
-status: draft
+status: published
 free_publish_topic_date: "2026-12-19"
 category: guide
 lang: en

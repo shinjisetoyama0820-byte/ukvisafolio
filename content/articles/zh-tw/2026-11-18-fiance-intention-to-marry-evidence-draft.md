@@ -1,7 +1,7 @@
 ---
 title: "英國未婚夫妻簽證｜婚禮場地只暫留檔期，怎麼證明結婚計畫？"
 date: "2026-12-19"
-status: draft
+status: published
 free_publish_topic_date: "2026-12-19"
 category: guide
 lang: zh-tw

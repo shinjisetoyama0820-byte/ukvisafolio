@@ -1,7 +1,7 @@
 ---
 title: "【英国婚約者ビザ】式場が仮予約でも結婚予定をどう示す？予約メールの読み方"
 date: "2026-12-19"
-status: draft
+status: published
 free_publish_topic_date: "2026-12-19"
 category: guide
 lang: ja

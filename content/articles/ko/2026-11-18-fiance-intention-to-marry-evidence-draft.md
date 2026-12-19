@@ -1,7 +1,7 @@
 ---
 title: "영국 약혼자 비자, 예식장 가예약 메일로 결혼 계획을 어떻게 보여 줄까요?"
 date: "2026-12-19"
-status: draft
+status: published
 free_publish_topic_date: "2026-12-19"
 category: guide
 lang: ko
