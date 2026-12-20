@@ -1,7 +1,7 @@
 ---
 title: "英國未婚伴侶簽證如何寫交往時間表？租約簽訂日和入住日不同怎麼辦？"
 date: "2026-12-20"
-status: draft
+status: published
 free_publish_topic_date: "2026-12-20"
 category: guide
 lang: zh-tw

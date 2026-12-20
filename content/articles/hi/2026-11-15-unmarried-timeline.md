@@ -1,7 +1,7 @@
 ---
 title: "यूके अनमैरिड पार्टनर वीज़ा के लिए रिश्ते की टाइमलाइन कहाँ से शुरू करें?"
 date: "2026-12-20"
-status: draft
+status: published
 free_publish_topic_date: "2026-12-20"
 category: guide
 lang: hi
