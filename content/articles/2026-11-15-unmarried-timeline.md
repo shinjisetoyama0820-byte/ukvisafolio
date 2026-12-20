@@ -1,7 +1,7 @@
 ---
 title: "【英国未婚パートナービザ】交際年表はいつから書く？契約日と入居日が違うときの整理例"
 date: "2026-12-20"
-status: published
+status: draft
 free_publish_topic_date: "2026-12-20"
 category: guide
 lang: ja
