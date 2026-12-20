@@ -1,7 +1,7 @@
 ---
 title: "영국 미혼 파트너 비자 신청 시 교제 연표는 언제부터 쓸까? 계약일과 입주일이 다를 때"
 date: "2026-12-20"
-status: draft
+status: published
 free_publish_topic_date: "2026-12-20"
 category: guide
 lang: ko

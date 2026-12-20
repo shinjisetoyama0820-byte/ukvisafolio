@@ -1,7 +1,7 @@
 ---
 title: "UK unmarried partner visa timeline: when did you start living together?"
 date: "2026-12-20"
-status: draft
+status: published
 free_publish_topic_date: "2026-12-20"
 category: guide
 lang: en
