@@ -2,7 +2,7 @@
 title: "Skilled Worker dependant visa for a UK-born child: is a short birth certificate enough?"
 date: "2026-12-21"
 free_publish_topic_date: "2026-12-21"
-status: draft
+status: published
 category: guide
 lang: en
 description: "Find the parents’ details on a full UK birth certificate, check where to order a copy and choose the application link for a child who is at home or abroad."

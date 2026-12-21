@@ -2,7 +2,7 @@
 title: "英國技術工作簽證｜在英國出生的孩子辦眷屬簽證，出生證明要申請完整版嗎？"
 date: "2026-12-21"
 free_publish_topic_date: "2026-12-21"
-status: draft
+status: published
 category: guide
 lang: zh-tw
 description: "帶孩子從台灣回英國前，先查孩子出生時是否取得英國國籍，再核對出生證明上的父母姓名。本文整理各地補發管道，以及孩子人在台灣時該看哪個申請連結。"

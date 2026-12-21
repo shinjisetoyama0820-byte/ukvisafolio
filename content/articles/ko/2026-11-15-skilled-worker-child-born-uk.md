@@ -2,7 +2,7 @@
 title: "영국 취업비자(Skilled Worker) 동반 자녀, 영국 출생증명서에 부모 이름이 없으면 어떻게 하나요?"
 date: "2026-12-21"
 free_publish_topic_date: "2026-12-21"
-status: draft
+status: published
 category: guide
 lang: ko
 description: "한국에서 영국으로 돌아갈 때 자녀의 영국 국적 여부를 확인하는 순서와 출생증명서 약식과 전체본의 차이, 출생 등록 지역별 발급처를 알아봅니다."
