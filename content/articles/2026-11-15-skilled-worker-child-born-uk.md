@@ -2,7 +2,7 @@
 title: "【英国技能労働者ビザ】英国で生まれた子の出生証明書は短縮版で足りる？"
 date: "2026-12-21"
 free_publish_topic_date: "2026-12-21"
-status: draft
+status: published
 category: guide
 lang: ja
 description: "日本から英国に戻る前に、子どもの英国籍の確認と扶養家族ビザの準備を分けます。両親の氏名が分かる完全版の見分け方と、英国での出生登録地に応じた再取得先を紹介します。"
