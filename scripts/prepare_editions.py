@@ -36,11 +36,16 @@ def ask(role, data, limit):
                    messages=[{"role":"system","content":RULES+"\n"+role+"\nReturn only JSON."},
                              {"role":"user","content":json.dumps(data, ensure_ascii=False)}])
     req = Request(ENDPOINT, data=json.dumps(payload).encode(), headers={
-        "Authorization":"Bearer "+os.environ["GH_MODEL"], "Content-Type":"application/json"})
+        "Authorization":"Bearer "+os.environ["GH_MODEL"], "Content-Type":"application/json", "Accept":"application/vnd.github+json","X-GitHub-Api-Version":"2022-11-28"})
     for i in range(3):
         try:
             with urlopen(req,timeout=120) as response:
-                result=json.load(response)["choices"][0]
+                raw=response.read()
+                print("Model response",response.status,response.url.split("?")[0][:110],response.headers.get('Content-Type'),len(raw),flush=True)
+                if not raw.lstrip().startswith(b'{'):
+                    print("Invalid model response",repr(raw[:100]))
+                    raise ValueError("Provider did not return JSON")
+                result=json.loads(raw)["choices"][0]
             if result["finish_reason"]!="stop":
                 raise ValueError("Incomplete response: "+str(result["finish_reason"]))
             return json.loads(result["message"]["content"])
