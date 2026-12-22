@@ -1,0 +1,32 @@
+name: Editorial provider check
+on: workflow_dispatch
+permissions:
+  contents: read
+  models: read
+jobs:
+  test:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Verify generation and GOV.UK access without publishing
+        env:
+          KEY: ${{ secrets.OPENAI_API_KEY }}
+          GH_MODEL: ${{ github.token }}
+        run: |
+          python3 - <<'PY'
+          from urllib.request import urlopen, Request
+          from urllib.error import HTTPError
+          import os,json
+          for key,url,data in [
+              ('KEY','https://api.openai.com/v1/responses',dict(model='gpt-5-mini',input='Return OK.',store=False,max_output_tokens=100)),
+              ('GH_MODEL','https://models.github.ai/inference/chat/completions',dict(model='openai/gpt-4.1-mini',messages=[dict(role='user',content='Return OK.')],max_tokens=10)),
+              ('GOV','https://www.gov.uk/uk-family-visa/partner-spouse',None)]:
+              try:
+                  req=Request(url,json.dumps(data).encode() if data else None,{'Authorization':'Bearer '+os.environ[key],'Content-Type':'application/json'} if data else {})
+                  with urlopen(req,timeout=60) as r: print(key,r.status)
+              except HTTPError as e:
+                  print(key,e.code)
+                  try: print(json.load(e).get('error',{}).get('code'))
+                  except Exception: pass
+          PY
