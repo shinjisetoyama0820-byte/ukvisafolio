@@ -1,23 +1,25 @@
 name: Research and prepare five editions
 on:
   schedule:
-    - cron: '17 21,2,6,9,12 * * *'
+    - cron: '17 21,2,6,8,12 * * *'
   workflow_dispatch:
 permissions:
   contents: write
   actions: write
 concurrency:
-  group: daily-article-publication
+  group: prepare-five-editions
   cancel-in-progress: false
 jobs:
   prepare:
     if: github.ref == 'refs/heads/main' && vars.FREE_ARTICLE_PUBLISH_ENABLED == 'true'
     runs-on: ubuntu-latest
-    timeout-minutes: 115
+    timeout-minutes: 130
     steps:
       - uses: actions/checkout@v4
         with:
           ref: main
+          persist-credentials: false
+          fetch-depth: 10
       - uses: actions/setup-python@v5
         with:
           python-version: '3.13'
@@ -25,7 +27,7 @@ jobs:
       - name: Research, write and independently review
         id: writing
         continue-on-error: true
-        run: python -u scripts/prepare_editions.py
+        run: timeout 115m python -u scripts/prepare_editions.py
       - name: Save only reviewed editions
         env:
           GH_TOKEN: ${{ github.token }}
@@ -35,9 +37,11 @@ jobs:
             git config user.name 'github-actions[bot]'
             git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
             git commit -m 'Queue reviewed UK VISA FOLIO language editions'
+            gh auth setup-git
+            git pull --rebase origin main
             git push origin HEAD:main
           fi
-          if [[ $(TZ=Asia/Tokyo date +%H) -ge 20 ]]; then
+          if (( 10#$(TZ=Asia/Tokyo date +%H) >= 20 )); then
             gh workflow run daily-articles.yml --ref main -f preview=false -f retry_only=false
           fi
           test "${{ steps.writing.outcome }}" = success

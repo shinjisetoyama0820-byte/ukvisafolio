@@ -10,6 +10,7 @@ from functools import lru_cache
 from urllib.request import Request, urlopen
 from urllib.error import HTTPError
 import yaml
+from editorial_quality import guard, facts, phrasing, DISCLAIMERS
 from publish_daily_articles import (article_files, eligible_articles, COLLECTION, EDITIONS,
                                     FAQ_HEADINGS, PROMO_HEADINGS, JST, official, validate)
 from publish_reviewed_articles import ready, QA_FIELDS
@@ -32,9 +33,17 @@ Write in idiomatic local language. Japanese: avoid 必須, 必要です, OISC, �
 and clearly labelled hypothetical examples from government requirements. Avoid boilerplate."""
 def ask(role, data, limit):
     from runner_model import start
+    if "seeds" in data:
+        types={"index":"integer","question":"string","slug":"string"}
+    elif "article" in data:
+        types={**dict.fromkeys(CHECKS,"boolean"),"reason":"string"}
+    else:
+        types=dict.fromkeys(("title","description","keyword","source_url","body","stratovisa_intro"),"string")
+    schema={"type":"object","properties":{k:{"type":v} for k,v in types.items()},
+            "required":list(types),"additionalProperties":False}
     start()
     payload = dict(model="local", temperature=0.2, max_tokens=limit,
-                   response_format={"type":"json_object"},
+                   response_format={"type":"json_object","schema":schema},repeat_penalty=1.05,
                    messages=[{"role":"system","content":RULES+"\n"+role+"\nReturn only JSON."},
                              {"role":"user","content":json.dumps(data, ensure_ascii=False)}])
     req=Request(ENDPOINT,data=json.dumps(payload).encode(),headers={"Content-Type":"application/json"})
@@ -92,12 +101,17 @@ def choose(records,day):
     if not seeds: raise ValueError("No Japanese seeds")
     items=inventory(records,"ja")
     choices=seeds[:22]
+    # Choose a fresh angle on the next attempt if all editions were rejected.
+    if len(choices)>1:
+        offset=(datetime.now(JST).hour//3)%len(choices)
+        choices=choices[offset:]+choices[:offset]
     plan=ask("""Select the first distinct, useful narrow document question in Japanese from an existing seed.
 Prefer spouse, fiance, unmarried, then work and student in that order. Prefer clear, current UK sources.
 Consider all existing titles. Avoid generic guides, overlap, nationality-specific issues and unrelated visas.
 Use one visa. Return {index:integer zero based,question:string,slug:short lowercase English hyphenated words}.""",
         dict(seeds=[[i,m["title"],m["source_url"]] for i,(p,m) in enumerate(choices)],
              published=[r[0] for r in items][:95],date=day),350)
+    if not 0<=int(plan["index"])<len(choices):raise ValueError("Invalid seed index")
     p,m=choices[int(plan["index"])]
     route=p.stem.split("-")[3]
     slug=plan["slug"]
@@ -120,6 +134,8 @@ def sources(plan):
 
 def validate_copy(d,code,pages):
     validate(d)
+    guard(d,code)
+    facts(d,pages)
     b=d["body"]
     if d["source_url"] not in pages or not set(re.findall(r"\]\(([^)]+)\)",b))<=set(pages):
         raise ValueError("Use supplied URLs exactly")
@@ -143,10 +159,10 @@ def offer(records,code):
 def generate(plan,code,records,base,day):
     pages=sources(plan)
     old=inventory(records,code)
-    data=dict(date=day,visa=plan["route"],topic=plan["question"],audience=EDITIONS[code],
+    data=dict(search_phrases=phrasing(plan["route"],code),date=day,visa=plan["route"],topic=plan["question"],audience=EDITIONS[code],
               official=pages,FAQ=FAQ_HEADINGS[code],prior_outline=base[:800],
               related=near(old,plan["question"])[:3])
-    prompt="""Localise the central question for the audience. Produce a publication-ready, substantial,
+    prompt="""Search phrases are vocabulary ideas only, never facts or rankings. Localise the central question for the audience. Produce a publication-ready, substantial,
 specific article. Choose a natural search phrase for a reader trying to solve this question.
 Return title, description, keyword, source_url, body, stratovisa_intro as JSON strings.
 Start body with a direct answer, no title. Use the exact keyword in title or a ## heading.
@@ -163,6 +179,7 @@ Aim 1800-2200 Japanese/Chinese characters, 750 English words or equivalent. Incl
             d=ask(prompt,data,3900)
             if code=="ja":d["title"]="【"+LABELS[plan["route"]]+"】"+re.sub(r"^【[^】]+】","",d["title"])
             d["body"]=re.sub(r"^## (?:FAQ|よくある質問|Frequently Asked Questions)\s*$","## "+FAQ_HEADINGS[code],d["body"],flags=re.M|re.I)
+            d["body"]=d["body"].replace("\\n","\n")
             validate_copy(d,code,pages)
             data["related"]=near(old,d["title"])[:3]
             review=ask("""Independently audit all claims against the supplied official text. Treat hypothetical
@@ -176,9 +193,9 @@ The verified offer and disclaimer are inserted separately. Do not require local 
             bad=[k for k in CHECKS if review.get(k) is not True]
             if bad:raise ValueError(str(bad)+" "+str(review.get("reason",""))[:440])
             first,faq=d["body"].rsplit("## "+FAQ_HEADINGS[code],1)
-            d["body"]=first.strip()+"\n\n## "+PROMO_HEADINGS[code]+"\n\n"+d["stratovisa_intro"]+"\n\n"+offer(records,code)+"\n\n## "+FAQ_HEADINGS[code]+faq
+            d["body"]=first.strip()+"\n\n## "+PROMO_HEADINGS[code]+"\n\n"+d["stratovisa_intro"]+"\n\n"+offer(records,code)+"\n\n"+DISCLAIMERS[code]+"\n\n## "+FAQ_HEADINGS[code]+faq
             return d
-        except (ValueError,KeyError,TypeError) as exc:
+        except (ValueError,KeyError,TypeError,AttributeError) as exc:
             data["revise"]=str(exc)[:500]
             print("Review",code,attempt+1,repr(data["revise"]),flush=True)
     raise ValueError("Held "+code)
@@ -209,10 +226,12 @@ def main():
             meta.update(date=day,free_publish_topic_date=day,lang=code,category="guide",status="draft",
                         qa_review="AI",audience_reviewed=True,last_verified_at=day,seed=plan["seed"],
                         generation_plan=plan,**dict.fromkeys(QA_FIELDS,"PASS"))
+            if datetime.now(JST).date().isoformat()!=day:
+                raise SystemExit("Slot ended; no publishing across midnight")
             path.parent.mkdir(exist_ok=True)
             path.write_text("---\n"+yaml.safe_dump(meta,sort_keys=False,allow_unicode=True,width=2000)+"---\n\n"+d["body"].strip()+"\n",encoding="utf8")
             done[code]=d["body"]
-            print("Reviewed",code,d["title"],flush=True)
+            print("Reviewed",code,repr(d["title"]),flush=True)
         except Exception as e:
             print("Held",code,repr(str(e)[:300]),flush=True)
             failures.append(code)

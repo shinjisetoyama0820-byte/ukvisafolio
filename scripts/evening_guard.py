@@ -29,6 +29,7 @@ def run():
         print(f"Waiting for {due.isoformat()}", flush=True)
         time.sleep((due - start).total_seconds())
 
+    next_generation = due + dt.timedelta(minutes=8)
     next_request = due
     while True:
         try:
@@ -47,6 +48,13 @@ def run():
             except (OSError, subprocess.SubprocessError) as exc:
                 print(f"::warning::Dispatch failed: {exc}", flush=True)
             next_request = current + dt.timedelta(minutes=10)
+        if current >= next_generation and current < end - dt.timedelta(minutes=18):
+            try:
+                subprocess.run(["gh", "workflow", "run", "prepare.yml", "--repo", REPO,
+                                "--ref", "main"], check=True, timeout=45)
+            except (OSError, subprocess.SubprocessError) as exc:
+                print(f"::warning::Preparation request failed: {exc}", flush=True)
+            next_generation = current + dt.timedelta(minutes=45)
         time.sleep(min(120, max(0, (end - now()).total_seconds())))
 
 

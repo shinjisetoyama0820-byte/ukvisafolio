@@ -552,6 +552,7 @@ for path, forced in source_files():
         'category': 'news' if meta.get('category') == 'news' else 'guide',
         'timestamp': badge_time(meta),
         'description': str(meta.get('description') or ''),
+        'generated': bool(meta.get('generation_plan')),
         'source': safe_url(meta.get('source_url')),
         'body': body,
     })
@@ -574,7 +575,19 @@ for item in items:
     article_html = f'<p class="muted">{esc(ui["published"])}：{esc(item["date"])} {new_badge(item["timestamp"], ui["new_label"])}</p><h1>{esc(item["title"])}</h1>{safe_body}{citation}<p class="notice">{esc(ui["change_notice"])}</p>'
     page = layout(lang, item['title'], item['description'], article_html, canonical, 'article-detail', alt_links(versions), crumb)
     page = page.replace('</head>', f'<link rel="alternate" type="text/markdown" href="{href(lang, "articles/" + item["slug"] + ".md")}"></head>', 1)
+    if item['generated']:
+        article_schema = {
+            '@context': 'https://schema.org', '@type': 'Article',
+            'headline': item['title'], 'description': item['description'],
+            'mainEntityOfPage': canonical, 'datePublished': item['date'],
+            'inLanguage': 'zh-Hant-TW' if lang == 'zh-tw' else lang,
+            'publisher': {'@type': 'Organization', 'name': 'UK VISA FOLIO'},
+            'citation': sorted(set(re.findall(r'https://www\.gov\.uk/[^\s)]+', item['body']))),
+        }
+        data = json.dumps(article_schema, ensure_ascii=False).replace('<', r'\u003c')
+        page = page.replace('</head>', '<script type="application/ld+json">' + data + '</script></head>', 1)
     out_dir = ROOT / 'articles' if lang == 'ja' else ROOT / lang / 'articles'
+
     (out_dir / f'{item["slug"]}.html').write_text(page, encoding='utf-8')
     md_header = (f'# {item["title"]}\n\n'
                  f'> {ui["md_source"]}: UK VISA FOLIO | {ui["md_canonical"]}: {canonical}\n'

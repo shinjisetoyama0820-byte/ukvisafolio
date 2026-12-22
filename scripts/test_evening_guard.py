@@ -21,7 +21,7 @@ class GuardTest(unittest.TestCase):
 
         with patch.object(guard, 'now', lambda: clock), patch.object(guard.time, 'sleep', sleep), \
                 patch.object(guard, 'verify', side_effect=[ValueError('not live')] * failures + [None]), \
-                patch.object(guard, 'dispatch', request):
+                patch.object(guard, 'dispatch', request), patch.object(guard.subprocess, 'run'):
             guard.run()
         return requests
 
