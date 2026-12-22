@@ -1,7 +1,7 @@
 name: Research and prepare five editions
 on:
   schedule:
-    - cron: '17 21,2,6,8,12 * * *'
+    - cron: '17 17,22,3,8,12 * * *'
   workflow_dispatch:
 permissions:
   contents: write
@@ -13,7 +13,7 @@ jobs:
   prepare:
     if: github.ref == 'refs/heads/main' && vars.FREE_ARTICLE_PUBLISH_ENABLED == 'true'
     runs-on: ubuntu-latest
-    timeout-minutes: 130
+    timeout-minutes: 340
     steps:
       - uses: actions/checkout@v4
         with:
@@ -24,11 +24,13 @@ jobs:
         with:
           python-version: '3.13'
       - run: python -m pip install -r requirements.txt
-      - name: Research, write and independently review
-        id: writing
-        continue-on-error: true
-        run: timeout 115m python -u scripts/prepare_editions.py
-      - name: Save only reviewed editions
+      - name: Research and review ja
+        if: ${{ !cancelled() }}
+        env:
+          EDITION: ja
+        run: timeout 62m python -u scripts/prepare_editions.py
+      - name: Save reviewed ja draft
+        if: ${{ !cancelled() }}
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
@@ -36,12 +38,99 @@ jobs:
           if ! git diff --cached --quiet; then
             git config user.name 'github-actions[bot]'
             git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-            git commit -m 'Queue reviewed UK VISA FOLIO language editions'
+            git commit -m 'Queue reviewed UK VISA FOLIO ja edition'
             gh auth setup-git
             git pull --rebase origin main
             git push origin HEAD:main
+            if (( 10#$(TZ=Asia/Tokyo date +%H) >= 20 )); then
+              gh workflow run daily-articles.yml --ref main -f preview=false -f retry_only=false
+            fi
           fi
-          if (( 10#$(TZ=Asia/Tokyo date +%H) >= 20 )); then
-            gh workflow run daily-articles.yml --ref main -f preview=false -f retry_only=false
+      - name: Research and review ko
+        if: ${{ !cancelled() }}
+        env:
+          EDITION: ko
+        run: timeout 62m python -u scripts/prepare_editions.py
+      - name: Save reviewed ko draft
+        if: ${{ !cancelled() }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add -- content/articles
+          if ! git diff --cached --quiet; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git commit -m 'Queue reviewed UK VISA FOLIO ko edition'
+            gh auth setup-git
+            git pull --rebase origin main
+            git push origin HEAD:main
+            if (( 10#$(TZ=Asia/Tokyo date +%H) >= 20 )); then
+              gh workflow run daily-articles.yml --ref main -f preview=false -f retry_only=false
+            fi
           fi
-          test "${{ steps.writing.outcome }}" = success
+      - name: Research and review en
+        if: ${{ !cancelled() }}
+        env:
+          EDITION: en
+        run: timeout 62m python -u scripts/prepare_editions.py
+      - name: Save reviewed en draft
+        if: ${{ !cancelled() }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add -- content/articles
+          if ! git diff --cached --quiet; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git commit -m 'Queue reviewed UK VISA FOLIO en edition'
+            gh auth setup-git
+            git pull --rebase origin main
+            git push origin HEAD:main
+            if (( 10#$(TZ=Asia/Tokyo date +%H) >= 20 )); then
+              gh workflow run daily-articles.yml --ref main -f preview=false -f retry_only=false
+            fi
+          fi
+      - name: Research and review hi
+        if: ${{ !cancelled() }}
+        env:
+          EDITION: hi
+        run: timeout 62m python -u scripts/prepare_editions.py
+      - name: Save reviewed hi draft
+        if: ${{ !cancelled() }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add -- content/articles
+          if ! git diff --cached --quiet; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git commit -m 'Queue reviewed UK VISA FOLIO hi edition'
+            gh auth setup-git
+            git pull --rebase origin main
+            git push origin HEAD:main
+            if (( 10#$(TZ=Asia/Tokyo date +%H) >= 20 )); then
+              gh workflow run daily-articles.yml --ref main -f preview=false -f retry_only=false
+            fi
+          fi
+      - name: Research and review zh-tw
+        if: ${{ !cancelled() }}
+        env:
+          EDITION: zh-tw
+        run: timeout 62m python -u scripts/prepare_editions.py
+      - name: Save reviewed zh-tw draft
+        if: ${{ !cancelled() }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add -- content/articles
+          if ! git diff --cached --quiet; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git commit -m 'Queue reviewed UK VISA FOLIO zh-tw edition'
+            gh auth setup-git
+            git pull --rebase origin main
+            git push origin HEAD:main
+            if (( 10#$(TZ=Asia/Tokyo date +%H) >= 20 )); then
+              gh workflow run daily-articles.yml --ref main -f preview=false -f retry_only=false
+            fi
+          fi

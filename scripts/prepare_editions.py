@@ -49,7 +49,7 @@ def ask(role, data, limit):
     req=Request(ENDPOINT,data=json.dumps(payload).encode(),headers={"Content-Type":"application/json"})
     for i in range(3):
         try:
-            with urlopen(req,timeout=720) as response:
+            with urlopen(req,timeout=2100) as response:
                 raw=response.read()
                 print("Model response",response.status,response.url.split("?")[0][:110],response.headers.get('Content-Type'),len(raw),flush=True)
                 if not raw.lstrip().startswith(b'{'):
@@ -110,7 +110,7 @@ Prefer spouse, fiance, unmarried, then work and student in that order. Prefer cl
 Consider all existing titles. Avoid generic guides, overlap, nationality-specific issues and unrelated visas.
 Use one visa. Return {index:integer zero based,question:string,slug:short lowercase English hyphenated words}.""",
         dict(seeds=[[i,m["title"],m["source_url"]] for i,(p,m) in enumerate(choices)],
-             published=[r[0] for r in items][:95],date=day),350)
+             published=[r[0] for r in items][-60:],date=day),350)
     if not 0<=int(plan["index"])<len(choices):raise ValueError("Invalid seed index")
     p,m=choices[int(plan["index"])]
     route=p.stem.split("-")[3]
@@ -129,7 +129,7 @@ def sources(plan):
             terms=[t for t in plan["stem"].split("-")[4:] if len(t)>3]
             chunks=[text[i:i+2000] for i in range(0,len(text),1700)]
             text="\n...\n".join(sorted(chunks,key=lambda v:sum(v.lower().count(t) for t in terms),reverse=True)[:2])
-        pages[url]=text[:4700]
+        pages[url]=text[:4200]
     return pages
 
 def validate_copy(d,code,pages):
@@ -174,9 +174,9 @@ Never put promotions in body. In stratovisa_intro give a short relevant example 
 in Stratovisa (checklist, format or size only); no links, pricing, advice or promises.
 Avoid raw HTML, unsupported links and fabricated statistics. Do not translate literally.
 Aim 1800-2200 Japanese/Chinese characters, 750 English words or equivalent. Include no extra fields."""
-    for attempt in range(3):
+    for attempt in range(2):
         try:
-            d=ask(prompt,data,3900)
+            d=ask(prompt,data,3500)
             if code=="ja":d["title"]="【"+LABELS[plan["route"]]+"】"+re.sub(r"^【[^】]+】","",d["title"])
             d["body"]=re.sub(r"^## (?:FAQ|よくある質問|Frequently Asked Questions)\s*$","## "+FAQ_HEADINGS[code],d["body"],flags=re.M|re.I)
             d["body"]=d["body"].replace("\\n","\n")
@@ -211,11 +211,14 @@ def main():
         p,m,_=current[0]
         if not m.get("generation_plan"):raise ValueError("Existing editorial selection, refusing duplicate")
         plan=m["generation_plan"]
+    elif os.environ.get("EDITION","ja")!="ja":
+        raise SystemExit("Waiting for a Japanese anchor")
     else:plan=choose(records,day)
     print(day,plan,flush=True)
     failures=[]
     for code in EDITIONS:
         if code in done:continue
+        if os.environ.get("EDITION") and os.environ["EDITION"]!=code:continue
         path=(COLLECTION if code=="ja" else COLLECTION/code)/(plan["stem"]+".md")
         if path.exists():raise ValueError("Unexpected file collision")
         try:
@@ -235,5 +238,6 @@ def main():
         except Exception as e:
             print("Held",code,repr(str(e)[:300]),flush=True)
             failures.append(code)
-    if failures or set(EDITIONS)-done.keys():raise SystemExit("Not all editions passed review")
+    needed={os.environ["EDITION"]} if os.environ.get("EDITION") else set(EDITIONS)
+    if failures or needed-done.keys():raise SystemExit("Some editions have not passed review")
 if __name__=="__main__":main()

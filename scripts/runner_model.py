@@ -9,6 +9,10 @@ from functools import lru_cache
 
 @lru_cache
 def start():
+    try:
+        with urlopen("http://127.0.0.1:8787/health",timeout=2) as r:
+            if r.status==200:return True
+    except OSError:pass
     root=Path(tempfile.mkdtemp())
     env={"PATH":"/usr/local/bin:/usr/bin:/bin","HOME":str(root)}
     for url,name,digest in [
