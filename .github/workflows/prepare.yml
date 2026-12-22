@@ -1,11 +1,10 @@
 name: Research and prepare five editions
 on:
   schedule:
-    - cron: '17 21,1,5,8,10,12,13 * * *'
+    - cron: '17 21,2,6,9,12 * * *'
   workflow_dispatch:
 permissions:
   contents: write
-  models: read
   actions: write
 concurrency:
   group: daily-article-publication
@@ -14,7 +13,7 @@ jobs:
   prepare:
     if: github.ref == 'refs/heads/main' && vars.FREE_ARTICLE_PUBLISH_ENABLED == 'true'
     runs-on: ubuntu-latest
-    timeout-minutes: 35
+    timeout-minutes: 115
     steps:
       - uses: actions/checkout@v4
         with:
@@ -26,8 +25,6 @@ jobs:
       - name: Research, write and independently review
         id: writing
         continue-on-error: true
-        env:
-          GH_MODEL: ${{ github.token }}
         run: python -u scripts/prepare_editions.py
       - name: Save only reviewed editions
         env:
