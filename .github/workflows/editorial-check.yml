@@ -18,8 +18,12 @@ jobs:
           from urllib.request import urlopen, Request
           from urllib.error import HTTPError
           import os,json
+          try:
+              req=Request('https://api.openai.com/v1/models',headers={'Authorization':'Bearer '+os.environ['KEY']})
+              print([m['id'] for m in json.load(urlopen(req))['data'] if m['id'].startswith('gpt-')][:40])
+          except HTTPError as e: print('list',e.code)
           for key,url,data in [
-              ('KEY','https://api.openai.com/v1/responses',dict(model='gpt-5-mini',input='Return OK.',store=False,max_output_tokens=100)),
+              ('KEY','https://api.openai.com/v1/responses',dict(model='gpt-4.1-mini',input='Search gov.uk for UK family visa and return its URL only',tools=[dict(type='web_search')],tool_choice='required',store=False,max_output_tokens=100)),
               ('GH_MODEL','https://models.github.ai/inference/chat/completions',dict(model='openai/gpt-4.1-mini',messages=[dict(role='user',content='Return OK.')],max_tokens=10)),
               ('GOV','https://www.gov.uk/uk-family-visa/partner-spouse',None)]:
               try:
