@@ -14,11 +14,17 @@ class PublicationTests(unittest.TestCase):
                  dict(meta, lang=lang or 'ja'), '') for lang in ('', 'en', 'ko', 'hi', 'zh-tw')]
 
     def test_boundary(self):
-        for hour, day, count in [(19,15,0), (20,15,5), (0,16,5), (19,16,5), (20,16,0)]:
+        for hour, day, count in [(19,15,0), (20,15,5), (0,16,0), (19,16,0), (20,16,0)]:
             slot = due_day(datetime(2026,12,day,hour,tzinfo=JST))
             result = choose(self.records(), slot, False)
             self.assertEqual(len(result), count)
             self.assertTrue(all(d == str(self.day) for _,d in result))
+
+    def test_no_stale_language(self):
+        data=self.records()
+        data[0][1]["status"]="published"
+        self.assertEqual(choose(data,date(2026,12,16),True),[])
+        self.assertIsNone(due_day(datetime(2026,12,16,0,0,tzinfo=JST)))
 
     def test_retry(self):
         data = self.records()

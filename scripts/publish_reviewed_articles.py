@@ -3,7 +3,7 @@
 import argparse
 import os
 import re
-from datetime import datetime, timedelta
+from datetime import datetime
 
 from publish_daily_articles import COLLECTION, JST, PRIORITY, article_files, official
 
@@ -43,6 +43,8 @@ def choose(records, today, retry_only):
         for path, meta in published if meta.get("free_publish_topic_date")
     }
     drafts = {}
+    if today is None:
+        return []
     publication_date = today.isoformat()
     for path, meta, _ in records:
         language = path.parent.name if path.parent != COLLECTION else meta.get("lang", "ja")
@@ -53,7 +55,7 @@ def choose(records, today, retry_only):
                 and (str(meta.get("editorial_id", "")), language) not in existing_ids):
             drafts.setdefault(path.stem, []).append(path)
 
-    selected = [(path, active[stem]) for stem, paths in drafts.items() if stem in active for path in paths]
+    selected = [(path, active[stem]) for stem, paths in drafts.items() if active.get(stem) == publication_date for path in paths]
     if retry_only or publication_date in active.values():
         return selected
     candidates = (
@@ -67,7 +69,7 @@ def choose(records, today, retry_only):
 
 
 def due_day(current):
-    return current.date() - timedelta(days=int(current.hour < 20))
+    return current.date() if current.hour >= 20 else None
 
 
 def main():
@@ -77,8 +79,10 @@ def main():
     args = parser.parse_args()
     current = datetime.now(JST)
     records = list(article_files())
-    # A delayed retry before 20:00 JST still belongs to the previous slot.
-    day = due_day(current)
+    day = current.date() if args.preview else due_day(current)
+    if day is None:
+        print("Outside the 20:00 to midnight publication window in Japan")
+        return
     if os.getenv("GITHUB_OUTPUT"):
         with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as output:
             print(f"day={day}", file=output)

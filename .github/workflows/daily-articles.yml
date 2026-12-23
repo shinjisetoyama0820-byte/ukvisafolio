@@ -3,7 +3,7 @@ name: Daily article publication
 on:
   schedule:
     - cron: '0 11 * * *'
-    - cron: '5,20,35,50 * * * *'
+    - cron: '5,20,35,50 11-14 * * *'
   workflow_dispatch:
     inputs:
       preview:
@@ -77,11 +77,12 @@ jobs:
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git commit -m 'Publish reviewed UK VISA FOLIO topic'
+          test "$(TZ=Asia/Tokyo date +%F)" = "${{ steps.slot.outputs.day }}" || exit 1
           git push origin HEAD:main
 
   verify-live:
     needs: review-and-publish
-    if: github.event_name == 'schedule' || !inputs.preview
+    if: needs.review-and-publish.outputs.day != '' && (github.event_name == 'schedule' || !inputs.preview)
     runs-on: ubuntu-latest
     timeout-minutes: 8
     steps:
