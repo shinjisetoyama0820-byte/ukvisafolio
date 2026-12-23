@@ -102,7 +102,8 @@ def choose(records,day):
         seeds=[(p,m) for p,m,_ in eligible_articles(records,[]) if official(str(m.get("source_url","")),True)]
     if not seeds: raise ValueError("No Japanese seeds")
     items=inventory(records,"ja")
-    choices=seeds[:22]
+    focused=[(p,m) for p,m in seeds if not re.search(r"fee|income|financial|savings|cost|salary|overview|complete-guide|comparison",p.stem) and "/government/publications/" not in m["source_url"]]
+    choices=(focused or seeds)[:22]
     # Choose a fresh angle on the next attempt if all editions were rejected.
     if len(choices)>1:
         offset=(datetime.now(JST).hour//3)%len(choices)
@@ -128,12 +129,14 @@ def sources(plan):
     pages={}
     for url in dict.fromkeys(urls):
         if len(pages)==2:break
-        text=read_page(url)
+        try:text=read_page(url)
+        except (OSError,ValueError):continue
         if len(text)>10000:
             terms=[t for t in plan["stem"].split("-")[4:] if len(t)>3]
             chunks=[text[i:i+2000] for i in range(0,len(text),1700)]
             text="\n...\n".join(sorted(chunks,key=lambda v:sum(v.lower().count(t) for t in terms),reverse=True)[:2])
         pages[url]=text[:4200]
+    if not pages:raise ValueError("No usable GOV.UK evidence")
     return pages
 
 def validate_copy(d,code,pages):
@@ -164,6 +167,12 @@ def compose(d,code,pages):
     # The model selects a supplied source by id, never writes the URL.
     urls=list(pages)
     d["stratovisa_intro"]=" ".join(d["stratovisa_intro"].split())
+    if code=="ja":
+        for field,val in d.items():
+            if not isinstance(val,str):continue
+            val=val.replace("必要ですか","求められますか").replace("必須ですか","求められますか")
+            val=val.replace("が必要です","が求められます").replace("は必須です","が求められます").replace("—","、")
+            d[field]=val
     body=[d["lead"].strip()]
     for i in "1234":
         key=d["evidence"+i].strip().upper()
@@ -200,7 +209,7 @@ Never put promotions in body. In stratovisa_intro give a short relevant example 
 in Stratovisa (checklist, format or size only); no links, pricing, advice or promises.
 Avoid raw HTML, unsupported links and fabricated statistics. Do not translate literally.
 Aim 1800-2200 Japanese/Chinese characters, 750 English words or equivalent. Include no extra fields."""
-    for attempt in range(2):
+    for attempt in range(3):
         try:
             d=compose(ask(prompt,data,3600),code,pages)
             if code=="ja" and any(name in d["body"]+d["title"] for key,name in LABELS.items() if key!=plan["route"]):
@@ -225,6 +234,8 @@ The verified offer and disclaimer are inserted separately. Do not require local 
             return d
         except (ValueError,KeyError,TypeError,AttributeError) as exc:
             data["revise"]=str(exc)[:500]
+            if "d" in locals() and isinstance(d,dict):
+                data["last_title"]=d.get("title","")
             print("Review",code,attempt+1,repr(data["revise"]),flush=True)
     raise ValueError("Held "+code)
 
