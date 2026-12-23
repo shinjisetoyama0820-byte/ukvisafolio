@@ -38,7 +38,9 @@ def ask(role, data, limit):
     elif "article" in data:
         types={**dict.fromkeys(CHECKS,"boolean"),"reason":"string"}
     else:
-        types=dict.fromkeys(("title","description","keyword","source_url","body","stratovisa_intro"),"string")
+        types=dict.fromkeys(["title","description","keyword","lead"]+
+            [k+str(i) for i in range(1,5) for k in ("heading","paragraph","evidence")]+
+            [k+str(i) for i in range(1,4) for k in ("question","answer")]+["stratovisa_intro"],"string")
     schema={"type":"object","properties":{k:{"type":v} for k,v in types.items()},
             "required":list(types),"additionalProperties":False}
     start()
@@ -49,7 +51,7 @@ def ask(role, data, limit):
     req=Request(ENDPOINT,data=json.dumps(payload).encode(),headers={"Content-Type":"application/json"})
     for i in range(3):
         try:
-            with urlopen(req,timeout=2100) as response:
+            with urlopen(req,timeout=1950) as response:
                 raw=response.read()
                 print("Model response",response.status,response.url.split("?")[0][:110],response.headers.get('Content-Type'),len(raw),flush=True)
                 if not raw.lstrip().startswith(b'{'):
@@ -156,27 +158,47 @@ def offer(records,code):
             if match: return match[0]
     raise ValueError("No approved regional offer")
 
+def compose(d,code,pages):
+    # The model selects a supplied source by id, never writes the URL.
+    urls=list(pages)
+    body=[d["lead"].strip()]
+    for i in "1234":
+        key=d["evidence"+i].strip().upper()
+        if key not in ("A","B") or ord(key)-65>=len(urls):raise ValueError("Cite the supplied letter A or B")
+        url=urls[ord(key)-65]
+        if i=="1":d["source_url"]=url
+        body+=["## "+d["heading"+i].strip().lstrip("# "),d["paragraph"+i].strip()+f" [GOV.UK]({url})"]
+    body+=["## "+FAQ_HEADINGS[code]]
+    for i in "123":
+        body+=["### "+d["question"+i].strip().lstrip("# "),d["answer"+i].strip()]
+    d["body"]="\n\n".join(body)
+    if norm(d["keyword"]) not in norm(d["title"]+" ".join(d["heading"+i] for i in "1234")):
+        d["keyword"]=d["heading1"]
+    return {k:d[k] for k in ("title","keyword","description","source_url","body","stratovisa_intro")}
+
 def generate(plan,code,records,base,day):
     pages=sources(plan)
     old=inventory(records,code)
     data=dict(search_phrases=phrasing(plan["route"],code),date=day,visa=plan["route"],topic=plan["question"],audience=EDITIONS[code],
-              official=pages,FAQ=FAQ_HEADINGS[code],prior_outline=base[:800],
+              official={chr(65+i):v for i,v in enumerate(pages.values())},FAQ=FAQ_HEADINGS[code],prior_outline=base[:800],
               related=near(old,plan["question"])[:3])
     prompt="""Search phrases are vocabulary ideas only, never facts or rankings. Localise the central question for the audience. Produce a publication-ready, substantial,
 specific article. Choose a natural search phrase for a reader trying to solve this question.
-Return title, description, keyword, source_url, body, stratovisa_intro as JSON strings.
-Start body with a direct answer, no title. Use the exact keyword in title or a ## heading.
-Explain what the documents actually show vs what remains unknown, one worked example with
-a changed condition, concrete steps, an exception and what to check if evidence is missing.
-Use 4-6 useful ## headings. Last ## heading exactly as FAQ supplied with 3 ### questions and answers.
-Cite exact supplied GOV.UK URLs as [descriptive text](URL) next to specific claims, at least twice.
+Return title, description, keyword, a direct answer as lead, four headed sections and three FAQs.
+Place the natural keyword in title or heading. For each i=1,2,3,4 write headingN, paragraphN, evidenceN.
+Each paragraph should have 320-450 Japanese characters or 150 English words with detailed, useful examples.
+First explain the actual rule. Second cover key evidence. Third give a clearly hypothetical worked example
+and changed condition. Fourth explain limitations and what the reader can check when something is missing.
+For evidenceN type just the letter A or B of the official excerpt that supports this section. Only use B
+if supplied. For i=1,2,3, write questionN and answerN as practical FAQs, 80-150 characters per answer.
+Plain text only: NO URLs or markdown. Official links and formatting will be inserted automatically.
 Never put promotions in body. In stratovisa_intro give a short relevant example of organising files
 in Stratovisa (checklist, format or size only); no links, pricing, advice or promises.
 Avoid raw HTML, unsupported links and fabricated statistics. Do not translate literally.
 Aim 1800-2200 Japanese/Chinese characters, 750 English words or equivalent. Include no extra fields."""
     for attempt in range(2):
         try:
-            d=ask(prompt,data,3500)
+            d=compose(ask(prompt,data,3600),code,pages)
             if code=="ja":d["title"]="【"+LABELS[plan["route"]]+"】"+re.sub(r"^【[^】]+】","",d["title"])
             d["body"]=re.sub(r"^## (?:FAQ|よくある質問|Frequently Asked Questions)\s*$","## "+FAQ_HEADINGS[code],d["body"],flags=re.M|re.I)
             d["body"]=d["body"].replace("\\n","\n")
@@ -189,7 +211,7 @@ Check for a direct answer, a natural search phrase and useful detail distinct fr
 Return JSON booleans sources, intent, language, distinct, compliance, regional, depth (true means passed)
 and reason with concise specific revisions. Check only supplied article, not the prior outline.
 The verified offer and disclaimer are inserted separately. Do not require local documents if not relevant.""",
-                {**data,"prior_outline":"","article":d},600)
+                {**data,"prior_outline":"","official":pages,"article":d},600)
             bad=[k for k in CHECKS if review.get(k) is not True]
             if bad:raise ValueError(str(bad)+" "+str(review.get("reason",""))[:440])
             first,faq=d["body"].rsplit("## "+FAQ_HEADINGS[code],1)
@@ -201,7 +223,9 @@ The verified offer and disclaimer are inserted separately. Do not require local 
     raise ValueError("Held "+code)
 
 def main():
-    day=datetime.now(JST).date().isoformat()
+    from datetime import timedelta
+    started=datetime.now(JST).date()
+    day=(started+timedelta(days=int(os.getenv("LEAD_DAYS","0")))).isoformat()
     records=list(article_files())
     current=[(p,m,b) for p,m,b in records if str(m.get("free_publish_topic_date",m.get("date")))==day
              and (m.get("status")=="published" or ready(m)) and not m.get("editorial_extra_publication")]
@@ -227,9 +251,9 @@ def main():
             d=generate(plan,code,records,anchor,day)
             meta={k:d[k] for k in ("title","description","keyword","source_url")}
             meta.update(date=day,free_publish_topic_date=day,lang=code,category="guide",status="draft",
-                        qa_review="AI",audience_reviewed=True,last_verified_at=day,seed=plan["seed"],
+                        qa_review="AI",audience_reviewed=True,last_verified_at=started.isoformat(),seed=plan["seed"],
                         generation_plan=plan,**dict.fromkeys(QA_FIELDS,"PASS"))
-            if datetime.now(JST).date().isoformat()!=day:
+            if datetime.now(JST).date()>datetime.fromisoformat(day).date():
                 raise SystemExit("Slot ended; no publishing across midnight")
             path.parent.mkdir(exist_ok=True)
             path.write_text("---\n"+yaml.safe_dump(meta,sort_keys=False,allow_unicode=True,width=2000)+"---\n\n"+d["body"].strip()+"\n",encoding="utf8")
