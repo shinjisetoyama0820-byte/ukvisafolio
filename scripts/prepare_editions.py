@@ -116,6 +116,8 @@ Use one visa. Return {index:integer zero based,question:string,slug:short lowerc
     if not 0<=int(plan["index"])<len(choices):raise ValueError("Invalid seed index")
     p,m=choices[int(plan["index"])]
     route=p.stem.split("-")[3]
+    if any(name in plan["question"] for key,name in LABELS.items() if key!=route):
+        plan["question"]=m["title"]
     slug=plan["slug"]
     if route not in PAGES or not re.fullmatch("[a-z0-9]+(?:-[a-z0-9]+){1,12}",slug): raise ValueError("Invalid plan")
     return dict(seed=p.name,route=route,question=plan["question"],stem=f"{day}-{route}-{slug}",url=m["source_url"])
@@ -161,6 +163,7 @@ def offer(records,code):
 def compose(d,code,pages):
     # The model selects a supplied source by id, never writes the URL.
     urls=list(pages)
+    d["stratovisa_intro"]=" ".join(d["stratovisa_intro"].split())
     body=[d["lead"].strip()]
     for i in "1234":
         key=d["evidence"+i].strip().upper()
@@ -182,7 +185,8 @@ def generate(plan,code,records,base,day):
     data=dict(search_phrases=phrasing(plan["route"],code),date=day,visa=plan["route"],topic=plan["question"],audience=EDITIONS[code],
               official={chr(65+i):v for i,v in enumerate(pages.values())},FAQ=FAQ_HEADINGS[code],prior_outline=base[:800],
               related=near(old,plan["question"])[:3])
-    prompt="""Search phrases are vocabulary ideas only, never facts or rankings. Localise the central question for the audience. Produce a publication-ready, substantial,
+    prompt="""Do not discuss money or salary amounts. If a financial question, focus only on documents.
+Do not include links, html, markdown or tags in any field. Explain real document details from the provided official text. Use only the language of audience in every output field except evidence. Search phrases are vocabulary ideas only, never facts or rankings. Localise the central question for the audience. Produce a publication-ready, substantial,
 specific article. Choose a natural search phrase for a reader trying to solve this question.
 Return title, description, keyword, a direct answer as lead, four headed sections and three FAQs.
 Place the natural keyword in title or heading. For each i=1,2,3,4 write headingN, paragraphN, evidenceN.
@@ -199,6 +203,8 @@ Aim 1800-2200 Japanese/Chinese characters, 750 English words or equivalent. Incl
     for attempt in range(2):
         try:
             d=compose(ask(prompt,data,3600),code,pages)
+            if code=="ja" and any(name in d["body"]+d["title"] for key,name in LABELS.items() if key!=plan["route"]):
+                raise ValueError("Wrong visa category. Use "+LABELS[plan["route"]])
             if code=="ja":d["title"]="【"+LABELS[plan["route"]]+"】"+re.sub(r"^【[^】]+】","",d["title"])
             d["body"]=re.sub(r"^## (?:FAQ|よくある質問|Frequently Asked Questions)\s*$","## "+FAQ_HEADINGS[code],d["body"],flags=re.M|re.I)
             d["body"]=d["body"].replace("\\n","\n")
@@ -225,13 +231,16 @@ The verified offer and disclaimer are inserted separately. Do not require local 
 def main():
     from datetime import timedelta
     started=datetime.now(JST).date()
-    day=(started+timedelta(days=int(os.getenv("LEAD_DAYS","0")))).isoformat()
+    day=os.environ.get("EDITORIAL_DATE") or (started+timedelta(days=int(os.getenv("LEAD_DAYS","0")))).isoformat()
+    if datetime.fromisoformat(day).date() not in (started,started+timedelta(days=1)):
+        raise SystemExit("No retrospective publication")
     records=list(article_files())
     current=[(p,m,b) for p,m,b in records if str(m.get("free_publish_topic_date",m.get("date")))==day
              and (m.get("status")=="published" or ready(m)) and not m.get("editorial_extra_publication")]
     done={language(p,m):b for p,m,b in current}
     if set(EDITIONS)<=set(done):print("Already prepared",day);return
     if current:
+        if len(set(p.stem for p,m,b in current))!=1:raise ValueError("Multiple topics for one slot")
         p,m,_=current[0]
         if not m.get("generation_plan"):raise ValueError("Existing editorial selection, refusing duplicate")
         plan=m["generation_plan"]
