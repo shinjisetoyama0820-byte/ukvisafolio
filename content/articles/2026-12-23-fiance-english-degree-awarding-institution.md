@@ -3,11 +3,11 @@ title: 【英国婚約者ビザ】英語で取った学位は卒業証書だけ�
 description: 海外のキャンパスで英語の授業を受けた場合、英語要件の確認はどこから始めるのか。学位授与機関と通学先の違い、Ecctisの過去の証明書、試験を予約する前の確認点を具体例で整理します。
 keyword: 英国婚約者ビザ
 source_url: https://www.gov.uk/uk-family-visa/knowledge-of-english
-date: '2026-12-23'
-free_publish_topic_date: '2026-12-23'
+date: "2026-12-23"
+free_publish_topic_date: "2026-12-23"
 lang: ja
 category: guide
-status: draft
+status: published
 qa_review: AI
 audience_reviewed: true
 last_verified_at: '2026-12-23'

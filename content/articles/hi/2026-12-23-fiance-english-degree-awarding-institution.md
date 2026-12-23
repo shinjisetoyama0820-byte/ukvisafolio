@@ -3,11 +3,11 @@ title: 'यूके मंगेतर वीज़ा के लिए अं�
 description: अंग्रेज़ी में पढ़ाई और अंग्रेज़ी में जारी सर्टिफिकेट का फ़र्क समझें। डिग्री देने वाली संस्था कैसे पहचानें, Ecctis का पुराना आकलन कब काम आता है और परीक्षा बुक करने से पहले क्या देखें।
 keyword: यूके मंगेतर वीज़ा
 source_url: https://www.gov.uk/uk-family-visa/knowledge-of-english
-date: '2026-12-23'
-free_publish_topic_date: '2026-12-23'
+date: "2026-12-23"
+free_publish_topic_date: "2026-12-23"
 lang: hi
 category: guide
-status: draft
+status: published
 qa_review: AI
 audience_reviewed: true
 last_verified_at: '2026-12-23'

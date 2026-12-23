@@ -3,11 +3,11 @@ title: 英國未婚夫妻簽證的英文能力證明：在海外上課，交學�
 description: 就讀地點、授予學位的機構和授課語言是三個不同的問題。從海外校區及合作學程的例子，了解何時查看 Ecctis 評估結果，以及預約英文考試前要核對哪些資料。
 keyword: 英國未婚夫妻簽證
 source_url: https://www.gov.uk/uk-family-visa/knowledge-of-english
-date: '2026-12-23'
-free_publish_topic_date: '2026-12-23'
+date: "2026-12-23"
+free_publish_topic_date: "2026-12-23"
 lang: zh-tw
 category: guide
-status: draft
+status: published
 qa_review: AI
 audience_reviewed: true
 last_verified_at: '2026-12-23'

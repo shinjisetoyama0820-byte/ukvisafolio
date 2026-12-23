@@ -3,11 +3,11 @@ title: 영국 약혼자 비자 영어 요건, 해외에서 받은 학위는 졸�
 description: 영국 밖에서 영어로 수업을 들었다면 학위 수여 기관부터 확인해 보세요. 학위증과 Ecctis 평가 결과가 각각 언제 쓰이는지, 영어 시험을 예약하기 전에는 무엇을 대조할지 사례로 살펴봅니다.
 keyword: 영국 약혼자 비자 영어 요건
 source_url: https://www.gov.uk/uk-family-visa/knowledge-of-english
-date: '2026-12-23'
-free_publish_topic_date: '2026-12-23'
+date: "2026-12-23"
+free_publish_topic_date: "2026-12-23"
 lang: ko
 category: guide
-status: draft
+status: published
 qa_review: AI
 audience_reviewed: true
 last_verified_at: '2026-12-23'

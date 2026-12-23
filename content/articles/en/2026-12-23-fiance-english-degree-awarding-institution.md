@@ -3,11 +3,11 @@ title: 'UK fiancé visa English requirement: who awarded your overseas degree?'
 description: A British university can award a degree taught abroad. Learn how to read the certificate, when Ecctis comes into the picture and what to check before booking a language test.
 keyword: UK fiancé visa English requirement
 source_url: https://www.gov.uk/uk-family-visa/knowledge-of-english
-date: '2026-12-23'
-free_publish_topic_date: '2026-12-23'
+date: "2026-12-23"
+free_publish_topic_date: "2026-12-23"
 lang: en
 category: guide
-status: draft
+status: published
 qa_review: AI
 audience_reviewed: true
 last_verified_at: '2026-12-23'
