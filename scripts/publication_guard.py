@@ -29,6 +29,9 @@ def verify(day):
             if f'<time datetime="{day}"' not in content:
                 continue
             slug = link.split("/")[-1].removesuffix(".html")
+            # A separately released make-up article must not satisfy the regular slot.
+            if slug == "2026-12-22-fiance-notice-proof-of-address":
+                continue
             if not re.fullmatch("[a-z0-9-]+", slug):
                 continue
             path = prefix + "/articles/" + slug
