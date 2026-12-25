@@ -3,11 +3,11 @@ title: "【英国配偶者ビザ】日本で結婚後、夫婦が日英で別居
 description: "日本で婚姻届を出し、一方が英国へ先に戻った夫婦向けに、婚姻日と証明書の発行日、同居期間と別居後の交流、英訳を照合する手順を紹介します。"
 keyword: "英国配偶者ビザ 日本で結婚 別居中"
 source_url: https://www.gov.uk/uk-family-visa/partner-spouse
-date: '2026-12-25'
-free_publish_topic_date: '2026-12-25'
+date: "2026-12-25"
+free_publish_topic_date: "2026-12-25"
 lang: ja
 category: guide
-status: draft
+status: published
 qa_review: AI
 audience_reviewed: true
 last_verified_at: '2026-12-25'

@@ -3,11 +3,11 @@ title: "यूके स्पाउस वीज़ा के लिए जा�
 description: "शादी के बाद आप भारत लौट आए और आपके जीवनसाथी यूके चले गए हैं तो जापान के विवाह प्रमाणपत्र, अनुवाद और संपर्क के रिकॉर्ड का मिलान कैसे करें, उदाहरण से समझें।"
 keyword: "यूके स्पाउस वीज़ा रिश्ते का सबूत"
 source_url: https://www.gov.uk/uk-family-visa/partner-spouse
-date: '2026-12-25'
-free_publish_topic_date: '2026-12-25'
+date: "2026-12-25"
+free_publish_topic_date: "2026-12-25"
 lang: hi
 category: guide
-status: draft
+status: published
 qa_review: AI
 audience_reviewed: true
 last_verified_at: '2026-12-25'

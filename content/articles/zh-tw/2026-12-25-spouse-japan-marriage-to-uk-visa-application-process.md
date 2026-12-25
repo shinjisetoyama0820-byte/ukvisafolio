@@ -3,11 +3,11 @@ title: "英國配偶簽證｜在日本結婚後分居台英兩地，怎麼證明
 description: "在日本辦完結婚登記後，一人回台、一人赴英工作。從婚姻證明的日期與認證翻譯，到同住期間的帳單和遠距聯絡紀錄，逐項核對。"
 keyword: "英國配偶簽證 遠距婚姻證明"
 source_url: https://www.gov.uk/uk-family-visa/partner-spouse
-date: '2026-12-25'
-free_publish_topic_date: '2026-12-25'
+date: "2026-12-25"
+free_publish_topic_date: "2026-12-25"
 lang: zh-tw
 category: guide
-status: draft
+status: published
 qa_review: AI
 audience_reviewed: true
 last_verified_at: '2026-12-25'

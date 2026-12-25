@@ -3,11 +3,11 @@ title: "UK spouse visa after marrying in Japan: how do we show our relationship 
 description: "If you returned to the UK for work after marrying in Japan, compare the marriage record, certified translation and evidence covering the months you lived apart."
 keyword: "UK spouse visa married in Japan living apart"
 source_url: https://www.gov.uk/uk-family-visa/partner-spouse
-date: '2026-12-25'
-free_publish_topic_date: '2026-12-25'
+date: "2026-12-25"
+free_publish_topic_date: "2026-12-25"
 lang: en
 category: guide
-status: draft
+status: published
 qa_review: AI
 audience_reviewed: true
 last_verified_at: '2026-12-25'

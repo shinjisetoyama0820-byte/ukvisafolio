@@ -3,11 +3,11 @@ title: "영국 배우자 비자, 일본에서 결혼한 뒤 한국과 영국에 
 description: "일본에서 혼인 신고를 하고 한국에서 영국 배우자 비자를 준비할 때 혼인 기록과 번역문, 함께 살던 주소와 떨어져 지낸 기간의 자료를 대조하는 방법을 알아봅니다."
 keyword: "영국 배우자 비자 별거 중 관계 증명"
 source_url: https://www.gov.uk/uk-family-visa/partner-spouse
-date: '2026-12-25'
-free_publish_topic_date: '2026-12-25'
+date: "2026-12-25"
+free_publish_topic_date: "2026-12-25"
 lang: ko
 category: guide
-status: draft
+status: published
 qa_review: AI
 audience_reviewed: true
 last_verified_at: '2026-12-25'
