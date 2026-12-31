@@ -7,7 +7,7 @@ lang: "ja"
 category: guide
 date: "2026-12-31"
 free_publish_topic_date: "2026-12-31"
-status: draft
+status: published
 last_verified_at: "2026-12-31"
 qa_review: AI
 audience_reviewed: true
