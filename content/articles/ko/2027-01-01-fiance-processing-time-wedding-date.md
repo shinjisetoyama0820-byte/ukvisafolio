@@ -7,7 +7,7 @@ lang: "ko"
 category: guide
 date: "2027-01-01"
 free_publish_topic_date: "2027-01-01"
-status: draft
+status: published
 last_verified_at: "2027-01-01"
 qa_review: AI
 audience_reviewed: true
