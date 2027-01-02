@@ -7,7 +7,7 @@ lang: en
 category: guide
 date: "2027-01-02"
 free_publish_topic_date: "2027-01-02"
-status: draft
+status: published
 last_verified_at: "2027-01-02"
 qa_review: AI
 audience_reviewed: true
